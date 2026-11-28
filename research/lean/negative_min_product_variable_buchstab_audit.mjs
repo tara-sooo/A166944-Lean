@@ -126,14 +126,16 @@ function audit(){
   for(let i=1;i<v.length;i++){const d=level(v[i-1],v[i],true);maxD=Math.max(maxD,d);const p=improved(v[i-1],v[i],b,true);minimum=minimum<p?minimum:p;coeff+=fl(mass(v[i-1],v[i])[0]*p,2n*S);}
   assert(maxD<2*b&&r<b,"beyond direct half-level, first pin isolated");
   assert(coeff>B(min)*S/1000000n,"direct phase "+dec(coeff));
+  if(l===567000)assert(coeff>48n*40n*S/1000000n,"fixed AP .27 supply");
+  if(l===594300)assert(coeff>48n*5n*S/1000000n,"fixed AP .283 supply");
   direct.push({l:l/E,r:r/E,b:b/E,coeff:dec(coeff),min:dec(minimum),maxBase:maxD/E,usable:min/1000000,mod420Lower:dec(coeff/48n)});
  }
  // Actual canonical HIGH supply with opposite rough .28975 and known phase.
- assert(direct[2].mod420Lower!==undefined,"AP supply");
  assert(190000+2*35000<270000 && 200000+2*40000<283000,"stopped HIGH hypotheses");
  const twin=[];
- for(const [theta,seed] of [[997500,1050000],[1034250,340000],[1046850,90000]]){
+ for(const [theta,seed] of [[997710,1050000],[1034250,340000],[1046850,90000]]){
    const u=ce(4n*B(E)*log(E-theta,theta)[1],B(D0));
+   assert(3n*u<2n*B(seed)*S/1000000n,"two thirds sufficient");
    twin.push({theta:theta/E,seed:seed/1000000,nonTwin:dec(u),requiredFraction:dec(ce(u*1000000n,B(seed)))});
  }
  return {statRows,ph,gap,prime2975:dec(primeLower(624750).p),primeP2_2925:dec(p2),direct,twin,pinChecks,rowWins,rowCalls,logCache:cache.size};
