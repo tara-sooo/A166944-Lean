@@ -1,0 +1,3 @@
+finite restricted alphabet on 30030 residue anchors: 3689 predicted prefixes, 31205 observed incidences, 18125 moving-macro anchors, 1156 unoccupied codes; max deterministic old branches 1
+actual unrestricted calendar: {'actual_original_revivals': 484, 'marked_moves': 8093, 'no_spatial_reuse': 27870, 'two_long_wait_sites': 564}
+two-site example (A,r,H,p,first_wait,later_gain,idle_lower,actual_idle): (18840, 83, 290, 193, 6, 6, 78, 283)
