@@ -9,7 +9,7 @@ Notation L=log R. All constants in polynomial exponents are fixed before R tends
 Let M=R^mu, F=R^sigma, D=R^(1/2-epsilon). Assume strict margins
     3mu < min(sigma, epsilon, a/2),
     mu+sigma < (1-b)/2,
-    mu<a, D<V,
+    mu<a, sigma<a, D<V,
 where Q has exponent in [a,b] with 0<a<b<1/2 and V~R/Q. For each m<=M, allow a relation B_m(u) of reduced v-residue classes modulo m for each reduced q-residue u. It may depend arbitrarily on m and u but NOT on the large modulus d. Suppose its cardinality is bounded by a fixed divisor power, or more generally
     w(m) |B_m(u)| <= tau(m)^C (2k+C)^omega_{<=W}(m),
 with W=L^10, k=O(sqrt(log L)), and at most w(m) relation instances/absolute weights of this kind at m. In the intended application the tiny-block expansion is truncated at O(log L) primes, so every such multiplicity is R^o(1) uniformly. Equivalently require this uniform subpower bound explicitly. The lemma allows arbitrary coefficients of absolute value <=1 multiplying each relation instance independently of d. Fix a relation instance and put
