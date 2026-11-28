@@ -167,8 +167,14 @@ function audit(){
   assert(coef<B(limit)*S/10000000n,"quadratic cap");
   pp.push({theta:theta/E,doubleComposite:dec(coef),usableUpper:limit/10000000,oldAllNonTwin:dec(nt),fractionOf334Seed:dec(ce(B(limit)*S,900000n))});
  }
+ // At H=R^.4999, exclude fixed-multiple least-prime strip to H'=R^.499902.
+ // Use a finer rational grid for this separate log ratio.
+ const T=1000000n,th=499900n,th2=499902n;
+ const strip=ce(4n*B(E)*log(th2*(T-th),th*(T-th2))[1],B(D0));
+ assert(strip<6n*S/100000n,"terminal strip <.00006");
+ assert(S/1000n-7300n*S/10000000n-6n*S/100000n>2n*S/10000n,"prime-containing continuation");
  assert(625000<230000+4*100000,"three pins and least .1 exceed ideal cap");
- return {st,gaps,phase,rows,pp,upCalls,upWins,lowPinCells,upGridCells,quadCells,pinChecks,logCache:cache.size};
+ return {st,gaps,phase,rows,pp,strip:dec(strip),upCalls,upWins,lowPinCells,upGridCells,quadCells,pinChecks,logCache:cache.size};
 }
 
 console.log(JSON.stringify(audit(),null,2));
