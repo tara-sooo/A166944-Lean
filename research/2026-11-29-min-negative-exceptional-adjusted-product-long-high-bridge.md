@@ -94,6 +94,16 @@ This uses the p pin, and ignores B if not fixed (its bad factors have already be
 
 In particular we have actual third HIGH p in [.24990,.24992], k=floor((log R)^(1/5)) intervening actual events and any fixed J positive polynomial-height increments. The optional quiet suffix is real. The same construction can be placed at any fixed p band strictly below 1/4, choosing the high level slightly below .5 but above twice the desired source cutoff and reducing all small parameters. The exponent rate 1/5 is conservative: this proof uses k^2=o(sqrt L), k^(3/2) log L=o(sqrt L); any fixed k=floor(L^gamma), 0<gamma<1/4, fits those inequalities. No such rate is claimed at p>=1/4 using this distribution estimate. All later heights still p+O(R^eta), not above the previous pre-third peak. The improved starting exponent and word length do not themselves prove long upward transport across a new fixed exponent.
 
-## 6. Verification and boundaries
+## 6. Boundary word length at a small fixed coefficient
+
+The proof of section2 is uniform for 1<=k<=L^(1/4): the weighted Euler moment has extra logarithm O(L^(3/8) log L)=o(sqrt L), so the exponential saving constant c' can be chosen independently of k in that range (the fixed exponent margins and C_W are held fixed). The large-conductor power bound is also uniform, and the growing tiny Selberg first moment O(k^2 log L/L) still tends to zero. The adaptive pool constants and the modulus bound log N<=C_N(k^2+k log L) can be chosen independent of the coefficient of L^(1/4). For any fixed J, choose a sufficiently small constant c_*>0 and set
+    k=floor(c_* L^(1/4)).
+The source baseline now satisfies
+    S_R >= R exp(-C_N' c_*^2 sqrt L-o(sqrt L))
+for a fixed C_N' depending on the pool and source constants, but not on c_*. Choose c_* so C_N' c_*^2<c'/4. Then the total exponential relation error is still o(S_R), the relative first-discrepancy deletions remain valid, and the same actual lower follows. In particular the growing word need not be restricted to a strictly smaller power than 1/4. This does not give an effective numerical c_*: the constants in the distribution input and pool bound have not been numerically optimized. The explicit rate floor(L^(1/5)) is independent of that choice.
+
+All subsequent prime-cofactor relative upper arguments also hold for this rate: they only require k log W/L=o(1), exp(O(k log log W))=R^o(1) and S_R=R^(1-o(1)). The relative comparison is essential because the boundary-rate source lower can be as small as R exp(-C sqrt L), even though it dominates the distribution error by the chosen coefficient.
+
+## 7. Verification and boundaries
 
 Finite executable research/lean/negative_min_exceptional_relation_bridge_audit.mjs @e37c9aecfee00fe8c4e25cc2e99ed088c747ddec, blob9958d7c65ced78c1bd32c9af175f8c89a0029944: 2412 exact primitive cancellation cases with synthetic real characters, 192 marginal and192 good-set inequalities, 2624 nonnegative reference checks, strict rational exponent budgets and long-cofactor pin identities. The synthetic characters demonstrate the algebra, not actual exceptional zeros or the exponential distribution theorem. All assertions passed, exact pinned/live readback. The distribution input is the published result identified in section1; the new relation and lower require independent specialist audit. No new Lean build, no forced large exit for the old .189 population, no first-.35/M85/twin proof. Main/core/sibling branches unchanged.
