@@ -1,0 +1,87 @@
+# Additive dictionary necessity, rank obstruction, and a direct linear witness score
+
+2026-11-29 JST · Issue #11 · continuation of 123ec469bbb7ed2f8ce3d4c67439acad339d9fd6. Paper deductions using inherited actual gateway source and ordinary fixed-dimensional upper sieve. The previous checkpoint's arbitrary frequency-rank sufficient condition has a strong obstruction: its target is impossible even without assuming finite twins. A direct old-source/terminal sieve with a corrected rank scale avoids that obstruction. No unconditional twin lower, Lean verification, specialist review, or literature priority claim.
+
+## 1. A terminal gain-cell upper (no dynamical hypotheses)
+
+Keep L=log R, ell=log L, source labels r in [R^a,R^A], a=.272685,A=.272700, actual gateway x=r(v-1)-2, where r,v are prime, v much larger than r and rv-2 rough beyond 4R^.272702. Distinct tags (r,v) determine their own actual source and clock. Let each chosen root select an arbitrary visited comparable positive center y=x-d, d>=0, in [R/2,2R]. It may select at a different time, and no word length, high count or small displacement is assumed. Write q(y)=min(lpf(y-1),lpf(y+1),sqrt(2R+1)). Fix 0<delta<a, e.g. delta=.1. Only statements about q>=R^delta use this cutoff.
+
+For a fixed (r,d) and q(y)>=R^delta, four forms in the original seed variable are
+    x+r+2=rv, x+r=rv-2, x-d-1=y-1, x-d+1=y+1.
+They are distinct: both terminal forms are <=x+1, both old forms exceed x+1, and each pair differs by 2. The progression x=-2 mod r has length O(R/r). Every form is free of all primes below a sufficiently small fixed polynomial sieve cutoff (for rv, q<r and q<v). As in the preceding four-form proof, the determinant differences have product of polynomial size in R; the singular upper factor is at most U=L^o(1), uniformly in r,d. The standard fixed-dimensional upper sieve at sufficiently small fixed polynomial level gives
+    n(r,d; q>=R^delta) <= C R U/(r L^4).                  (A1)
+This is true even if the terminal position is a twin center. The two old forms alone give n_r <= C R U/(r L^2) for all source tags at label r. The error in both estimates is absorbed per progression since A<1. These are the same old-source plus terminal-form upper-sieve mechanisms as the earlier fixed-word work (including c3a5498 section 2); (A1) treats an arbitrary selected gain cell without a word, and is not claimed as a new analytic sieve theorem.
+
+Let S be a near-density set N>=R L^(-2-o(1)) of tags whose chosen observations satisfy q>=R^delta. Let D_r be their distinct gains, m_r=|D_r|, w_r=1/r, W=sum active w_r, and S_D=sum w_r m_r. Since sum 1/r=O(1), summing (A1) gives
+    S_D >= L^(2-o(1)).                                   (A2)
+For any fixed eps>0 the proportion of roots with m_r<L^(2-eps) is <=L^(-eps+o(1)). For ANY ranking of gains shared within each r (including empirical frequency ranking after selecting the observations), the proportion of roots with rank K<=L^(2-eps) has the same upper, since there are at most that many gains per label. In particular E log(1+K/L)>= (1-o(1))ell. Conditional gain entropy also obeys
+    H(D|r) >= (2-o(1))ell.
+Proof: for each r, max conditional probability <=C R U/(r L^4 n_r), so H(D|r=r)>=log(n_r r L^4/(C R U)); average and use nonnegativity of KL divergence of the label distribution pi_r=n_r/N relative to w_r/W. This is a lower on gain entropy, not on H(tag|terminal center). Nothing here assumes finite twins.
+
+Consequently the previous unstructured rank route P10 cannot deliver its required near-density, high-roughness small upper budget: twice the excess log rank above L is already >=(2-o(1))ell, exceeding the soft non-twin exponent 1. This is a failure of that sufficient route, not a claim that the true collision entropy is large.
+
+More generally, consider P11's rank-discounted mean score on arbitrary selected witnesses (not all necessarily q>=R^delta), with base ceil(L), rank bin j, discount 2^(-j)/(j+1)^2 and sqrt(w_R). Low-roughness witnesses q<R^delta have sqrt(w_R)=O(1/(sqrt(L) log L)). On the high-roughness part, each rank bin has at most ceil(L)2^j gain cells per label, so (A1) gives at most R L^(-3+o(1))2^j such roots, while sqrt(w_R)<=1. Divide by N and sum the discounted bins:
+    mean rank-score <= O(1/(sqrt(L) log L)) + L^(-1+o(1)).
+In particular it cannot exceed L^(-1/2+eps) along unbounded slabs, even if infinitely many twins exist. This rigorously rules out the previous arbitrary-rank discounted target. The displacement-discounted P11 is NOT ruled out by this argument. The distinction is essential.
+
+## 2. Common additive dictionary forced by the difference-set hypothesis
+
+Assume the high-rough near-density set of section1 and suppose its actual gain lists meet the preceding sufficient difference-set complexity
+    C_D = sum_(r,s) |E_rs|/lcm(r,s) <= L^(2+b+o(1))
+for fixed b>=0. Here E_rs is the compatible, nonoverlap difference set of D_s-D_r as defined in P5. All gains and signed differences have size <=2R in this slab. For r!=s every difference is compatible and removing the old-form overlap values deletes at most 3. For two nonempty integer sets |D_s-D_r|>=m_s+m_r-1 (order their elements to exhibit a monotone chain). Thus
+    C_D >= 2(W-max w_r) S_D - 4W^2.                       (A3)
+Since N<=C R U W/L^2, W>=L^(-o(1)), whereas max w_r<=R^-a. Therefore S_D<=L^(2+b+o(1)). There is a genuine window between (A2) and this upper; the condition does not allow uniformly tiny unstructured gain lists.
+
+There is also a structural consequence. For each fixed eps>0, for all sufficiently large R there exists an active reference label r0 with m_r0>=L^(2-eps) and a set of other labels carrying 1-o(1) of the chosen tags such that, for each such s,
+    |D_s-D_r0| <= L^(2+b+eps+o(1)).
+Indeed pi_r<=L^o(1) w_r by the old-source upper and near-density N. Therefore the pi_r pi_s-weighted OFF-DIAGONAL mean of |D_s-D_r| is <=L^(2+b+o(1)), using the at-most-3 removed shifts. By (A2) almost all tag weight belongs to labels with m_r>=L^(2-eps); averaging finds r0 in that set whose off-diagonal mean over s is <=L^(2+b+o(1)). Its own tag weight is <=R^-a L^o(1). Markov gives the claimed other-label set (and one may restrict it to m_s>=L^(2-eps)). No assumption about the diagonal difference set was made.
+
+Take one such s0. The Ruzsa triangle inequality (elementary injection: for each difference a-a' fix a representing pair and map it together with an element of D_s0 to (a-c,c-a')) gives
+    |D_r0-D_r0| <= |D_r0-D_s0|^2/m_s0
+                 <= L^(2+2b+3eps+o(1)).
+For every good s choose maximal disjoint translates d-D_r0 with d in D_s. Their number is <= |D_s-D_r0|/m_r0 <= L^(b+2eps+o(1)); maximality implies every element of D_s lies in a translate of D_r0-D_r0. Hence a common dictionary B=D_r0-D_r0 of size <=L^(2+2b+3eps+o(1)) covers all but o(N) root tags' gain lists using at most L^(b+2eps+o(1)) label-dependent translates per list. This is an exact necessary additive structure IF the previous difference-set sufficient condition is met. It does not assert a bounded-rank generalized arithmetic progression, or prove that actual gains admit this dictionary. One may use a slow diagonal eps->0 if desired. The elementary covering conclusion avoids any deep inverse additive theorem.
+
+## 3. A direct rank criterion that is not ruled out
+
+In fact one can use gain-cell arithmetic directly, without first bounding the spatial collision entropy. Let S=sqrt(2R+1), T=sqrt(R) exp(-L^(1-xi)) with 0<xi<1, and select q(y)>=cT for fixed c>0. If y is not a twin center, at least one of y-1,y+1 has least prime factor p>=cT and p<=S. The old source r is much smaller than p. For a fixed r,d,p and sign, the two pins x=-2 mod r, x-d+sign=0 mod p are one progression modulo rp. Its length is O(R/(rp)), polynomially large since A+1/2<1. The four forms in A1 can still be sifted at a sufficiently small fixed polynomial cutoff; p is larger than that cutoff. Determinant loss is uniform, and the per-progression polynomial remainder is absorbed using 1-A-.5>0. The count is O(R U/(rp L^4)). Sum over p using the ordinary prime upper bound on the near-square interval: sum_(cT<=p<=S)1/p=O(L^-xi). Thus for non-twin witnesses
+    n_non-twin(r,d; q>=cT) <= C R U/(r L^(4+xi)).        (A4)
+If N>=R L^(-2-o(1)) such actual witnesses have S_D<=L^(2+b+o(1)), b<xi, the non-twin count is <=R L^(-2-xi+b+o(1))=o(N). Since distinct twins lie in growing slabs, this implies twin infinitude. No difference-set doubling condition is needed! The old difference-set criterion implies this weaker list-mass condition by (A3), but the converse need not hold. One need not prove the common dictionary of section2 in order to apply A4. This exposes a simpler research target: approximately L^2 to L^(2+xi) total gain values per initial label, weighted harmonically, not approximately L values and not necessarily low doubling. It is still a highly nontrivial actual trajectory abundance condition.
+
+For variable rank K use base ceil(L^2) rather than ceil(L), and bins j least with K<=ceil(L^2)2^j. For hard near-square roughness, give each witness weight beta_j=2^-j/(j+1)^2. Under finite twins, (A4) bounds the average beta_j of near-square witnesses by L^(-xi+o(1)) on near-density populations (assign zero to roots without such witness). Thus a mean >=L^(-xi+eps) would suffice, with no assumption about collision entropy or list rank tails. This allows rare high-rank witnesses and root-dependent selection. The base L^2 is required by A2.
+
+There is a soft version. Use w_R of previous paper, but truncate to q>=R^delta (zero below): w*_R(y) = 1_(q>=R^delta) (log(q)/log S)^2 / [(1+u)(1+log(1+u))^2], u=log(S/q).
+For a non-twin y in [R/2,2R], q equals the least composite-neighbor factor p<=S (if at least one neighbor is composite, its least factor is <=S, and any prime neighbor is much larger). Fix r,d,p and sign exactly as A4, now for p>=R^delta. If delta<a, p might equal r. This exceptional case must be handled: since y+sign = x-d+sign and x=-2 mod r, p=r can occur only if d=sign-2 mod r. In that case the extra p pin is redundant, so the generic rp count is unavailable. To avoid this genuine exceptional resonance, choose instead a fixed delta1 with A<delta1<1/2, e.g. delta1=.3, and truncate at R^delta1. The obstruction A1 and section1 used the smaller delta only for the ordinary four-form sieve; they remain unchanged. For the truncated soft score use delta1=.3 throughout.
+
+The prime reciprocal weighted sum is
+    sum_(R^delta1<=p<=S) w_R(p)/p = O(1/L).
+Proof: split u<1 and 2^j<=u<2^(j+1), j>=0; all primes have log p>=delta1 L, and ordinary prime upper bounds on dyadic p ranges give harmonic mass O((1+2^j)/L) in a bin. The weight is O(1/[2^j(1+j)^2]); sum the convergent series. Hence per fixed r,d
+    sum_non-twin tags w*_R(y) <= C R U/(r L^5).            (A5)
+This bound is for the truncated weight with delta1>A, not the untruncated weight in the previous paper. The error was absorbed uniformly before summation.
+
+For arbitrary gain rankings per old r, define score
+    F_r(y)= beta_(j(K_r(x-y))) w*_R(y)
+with base ceil(L^2) and beta_j as above. In each bin there are at most ceil(L^2)2^j gain cells per label, so (A5) gives on a near-density population
+    mean_non-twin F <= L^(-1+o(1)).
+Therefore a mean >=L^(-1+eps) for some fixed eps>0 over an unbounded sequence of slabs suffices for twins. It uses a LINEAR roughness score, not sqrt(w), and no collision count. It can be optimized for each actual root over visited positions given fixed per-r lists/ranking; rankings may also be chosen after observations, since the bound is uniform. No proof of the mean lower is supplied. This is the replacement for the impossible unstructured rank target in section1; it is not implied by the earlier finite entropy measurements.
+
+## 4. Test of the concentrated large-prime-sum idea
+
+Let an actual prefix from a gateway seed end in the comparable slab within O(sqrt R) ticks; initial twice-height is O(R^A). By the actual height identity, all gains and completed labels are O(sqrt R). Set high threshold Y=R^(.5+o(1)) with Y>=5 and larger than all initial r. Suppose all non-high event gains together total <=G=L^B for a fixed B, with G<Y-1. We examine prefixes with EXACTLY one or two high events (the selected prefix may end before the first high event; zero high is not constrained by this lemma). Let D=x-y be total gain, g low gain, and high p_i. Then
+    D=g+sum_i(p_i-1).
+Each high event supplies a spatial congruence at its source (the earlier total gain is the accumulated high gain plus some even low gain <=G). The two successive high labels must be distinct if there are exactly two: after label p the landing residue is 0 or 2 mod p, and subtracting an even low gain in [0,p-2] cannot give a source residue +/-1 mod p. For residue 2 the possible small residues of the low gain are 1 or 3, both odd; the excluded endpoint p-1 covers the remaining case of residue 0. This uses p>=5.
+
+One high: for fixed r,D,g, p=D-g+1 is determined. The low gain before this event has O(G+1) possibilities, and the two signs are possible. Since r!=p, the old seed and high pin specify one class modulo rp. Even ignoring the prime sieve, the number of such original tags per r,D is at most
+    O((G+1)^2 (1+R/(rY))).                               (A6)
+Two high: for fixed r,D,g,p1, the second is p2=D-g+2-p1. There are O(sqrt R) possibilities for p1; the accumulated low gain before each high event and g together have O((G+1)^3) possibilities. The two distinct p_i pins alone give a class modulo p1 p2, with O(1+R/Y^2)=R^o(1) possible seeds, even without imposing r's pin. Thus per r,D
+    O(sqrt R (G+1)^3 (1+R/Y^2)) = R^(.5+o(1)).           (A7)
+For any polylog list size m_r<=L^C, summing over at most R^A labels gives total R^(A+.5+o(1))=o(R L^-K) for every fixed K. The same exponent bound for (A6) follows either from the displayed per-cell formula with sum 1/r=O(1), or from the fixed positive lower exponent a. No near-density population can concentrate its total gain into polylog lists through one or two near-square high moves with only polylog low residual. This is an actual arithmetic obstruction to the simple deterministic large-sum idea. It does not constrain prefixes with >=3 high moves, or superpolylog low gains, or witnesses chosen BEFORE a large move.
+
+If a near-density high-rough population satisfies the list-mass target of A4 with b<xi, then almost all its tags have polylog list sizes: by n_r<=C R U/(r L^2), the tag mass of labels m_r>L^C is <=L^(2+b-C+o(1)) times N for fixed C>2+b. So A6-A7 exclude a 1- or 2-high, polylog-low subset of positive relative size on horizons O(sqrt R) in any successful such construction. In particular if choosing a threshold so that at most two high events fit the gain bound, one must exploit zero-high pre-event witnesses or a more substantial low residual rather than relying on those high events to provide compressed shifts. This is why the earlier first-large-event STOP deserves attention, but does not prove its required near-density lower.
+
+## 5. Finite actual audit
+
+[additive_dictionary_audit.mjs](additive_dictionary_audit.mjs), exact source commit dbe9689942db0a8df4941e32b731f39c78d35cf4, blob be0dac1822684e94cdd8ba8240b3ca1b594aa1db. Run node research/time-reversal/additive_dictionary_audit.mjs. Exact ECMAScript function executed in research runtime; complete source committed and compared with remote readback. No standalone Node or Lean check.
+
+Same broader finite proxy gateway band R^.22..R^.32, r=2 mod3, v=11 mod12, old roughness through 4 floor(R^.32); R=120000,480000,1920000. Actual first HIGH and plus-3 gateway checked, then first-event simulation through T=ceil(sqrt(2R+1)). 2294 actual seeds, 56812 completed moving events, 2294 selected best rough witnesses above sqrt(R)/20; 1568 frequency-rank checks, 12 rank-bin capacity checks, 595 one-high and 97 two-high prefixes with low budget G=min(Y-2,floor(L²)), Y=ceil(T/5), 595 and 194 respective congruence checks; 1270 cover-membership and 16 triangle inequality checks. All assertions passed. Finite rank-bin bound uses the exact measured cell cap max r*n(r,d), NOT the asymptotic sieve constant. Finite reference dictionary selected by minimizing tag-weighted cross cost among labels with at least median list size; this is a diagnostic, not the asymptotic existence proof. Largest proxy slab: 1647 seeds, 9 active labels, reference r=29, reference gain list184, dictionary1191, largest cover count2, 381 one-high cells and59 two-high cells, largest cell count3 and2 respectively. Low budgets and high threshold ensure high labels distinct in tested two-high prefixes. These counts do not establish gain list bounds at asymptotic scale, an actual mean-score lower, or a source lower for the exact narrow band.
+
+Next: investigate actual first-large-event pre-stop displacement lists with the corrected L² rank base and direct terminal sieve; seek low-rank abundance of actual q>=R^.3 witnesses weighted by A5, rather than the impossible P11 arbitrary-rank target or post-high one/two-event deterministic sums. Consider using richer medium-scale trajectories or new algebraic structure for >=3 highs; no claim that such a route must work. Preserve the previous displacement-discounted P11 and pair-pruning results, which are not refuted. Both twin infinitude and original A166944 target remain open. No main/sibling changes.
