@@ -15,7 +15,7 @@ function runAudit(){
  function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){let r=a%b;a=b;b=r}return a}
  function oddPart(x){while(x>0&&x%2===0)x/=2;return x}
  const lit=(x,t)=>{let odd=mod(t,2),m=t-(odd?2:0),d=oddPart(gcd(x+(odd?-1:1),m));return d>1?spf[d]:1};
- const results=[],totals={sourceCandidates:0,actualGatewaySeeds:0,completedEvents:0,rootWitnesses:0,independentTickChecks:0,seedPairChecks:0,shiftedFormsChecks:0,crtChecks:0,listPotentialPairs:0,collisionChecks:0,entropyChecks:0,kernelChecks:0,translatedListChecks:0};
+ const results=[],totals={sourceCandidates:0,actualGatewaySeeds:0,completedEvents:0,rootWitnesses:0,independentTickChecks:0,seedPairChecks:0,shiftedFormsChecks:0,crtChecks:0,listPotentialPairs:0,collisionChecks:0,entropyChecks:0,kernelChecks:0,translatedListChecks:0,unifiedCapacityChecks:0,tubeChecks:0};
  for(let R of [120000,480000,1920000,7680000]){
   let L=Math.log(R),Dbase=L*L,S=Math.sqrt(2*R+1),T=Math.ceil(S),rlo=Math.ceil(R**.22),rhi=Math.floor(R**.32),cut=4*rhi;
   const seeds=[];
@@ -59,6 +59,16 @@ function runAudit(){
    if(a.r===b.r)ck(d%a.r===0&&d!==0,"same prime shift");
    else{ck(mod(a.x0+2,a.r)===0&&mod(a.x0+d+2,b.r)===0,"distinct-prime CRT pins");totals.crtChecks++}
   }
+  const tube=[];
+  for(let G of [Math.floor(L),Math.floor(Dbase/2),Math.floor(Dbase),Math.floor(2*Dbase)]){
+   let bad=new Set(),close=0;
+   for(let [i,j,d] of pairs)if(d<=G){bad.add(i);bad.add(j);close++}
+   ck(bad.size<=2*close,"tube removal charge");
+   let keep=seeds.filter((_,i)=>!bad.has(i));
+   for(let i=1;i<keep.length;i++)ck(keep[i].x0-G>keep[i-1].x0,"disjoint spatial tubes");
+   totals.tubeChecks+=keep.length;
+   tube.push({G,close,removed:bad.size,retained:keep.length});
+  }
   const cumulative=new Float64Array(capD+1);for(let i=1;i<=capD;i++)cumulative[i]=cumulative[i-1]+shiftCount[i];
   let allNonTwin=0;for(let x=2*Math.ceil((R-2*T-3*rhi-20)/2);x<=2*R;x+=2)if(spf[x-1]!==x-1||spf[x+1]!==x+1)allNonTwin+=weight(x);
   const maps={};
@@ -81,11 +91,11 @@ function runAudit(){
     for(let e of [-2,0,2])d.delete(r-s+e);
     diffs.set(r+":"+s,d);weightedDiff+=d.size/(r*s);
    }
-   let crossCap=0;
+   let crossCap=0,samePairCap=0,sameWeightedDiff=0;for(let [r,u] of byR){let dd=new Set();for(let a of u.ds)for(let b of u.ds)if(a!==b&&mod(b-a,r)===0)dd.add(b-a);sameWeightedDiff+=dd.size/r;diffs.set(r+':'+r,dd)}
    for(let [i,j,d] of pairs){
     if(d>maxD)continue;
     let a=seeds[i],b=seeds[j],ca=a.obs[name].x===b.obs[name].x;
-    if(a.r===b.r){if(ca)realSame+=2}
+    if(a.r===b.r){let potential=diffs.get(a.r+':'+b.r).has(d);if(potential)samePairCap+=2;if(ca){ck(potential,'same-label CRT difference');realSame+=2}}
     else{
      let potential=diffs.get(a.r+":"+b.r).has(d);
      if(potential){crossCap+=2;totals.listPotentialPairs++}
@@ -94,7 +104,7 @@ function runAudit(){
    }
    ck(realPairs===realCross+realSame,"real collision decomposition");
    ck(N+realSame<=sameCap&&realCross<=crossCap,"list collision capacity");
-   let listCap=sameCap+crossCap,intervalCap=B0*N+2*cumulative[maxD];
+   let unifiedCap=N+samePairCap+crossCap;ck(N+realPairs<=unifiedCap,'unified lcm collision capacity');totals.unifiedCapacityChecks++;let listCap=Math.min(sameCap,N+samePairCap)+crossCap,intervalCap=B0*N+2*cumulative[maxD];
    ck(N+realPairs<=listCap&&N+realPairs<=intervalCap,"both capacities");
    let entropyBound=0,Hj=0,mink=0;
    for(let [j,b] of bins){
@@ -108,9 +118,9 @@ function runAudit(){
    ck(actualNorm<=mink*mink+1e-8&&kernel<=directKernel+1e-8&&directKernel<=support+1e-8&&jensen<=support+1e-8,"weighted support");
    totals.kernelChecks+=4;
    for(let [r,u] of byR){let moved=new Map();for(let d of u.ds){let c=mod(d+r*1234567,r);moved.set(c,(moved.get(c)||0)+1)}ck(Math.max(...moved.values())===u.B,"translation invariant residue cost");totals.translatedListChecks++}
-   maps[name]={distinct:groups.size,twins:twinCount,maxFiber,meanD:meanD/N,maxD,meanQ:meanQ/N,meanPenalty:sumCost/N,actualEntropy:H,intervalEntropyBound:Math.log(intervalCap/N),listEntropyBound:Math.log(listCap/N),binnedEntropyBound:entropyBound,binEntropy:Hj,distinctOffsets:distinctOffsets.size,totalList,maxList,maxResidue,weightedDiff,crossCap,sameCap,support,jensen,kernel,directKernel,meanScore:sumScore/N};
+   maps[name]={distinct:groups.size,twins:twinCount,maxFiber,meanD:meanD/N,maxD,meanQ:meanQ/N,meanPenalty:sumCost/N,actualEntropy:H,intervalEntropyBound:Math.log(intervalCap/N),listEntropyBound:Math.log(listCap/N),binnedEntropyBound:entropyBound,binEntropy:Hj,distinctOffsets:distinctOffsets.size,totalList,maxList,maxResidue,weightedDiff,sameWeightedDiff,unifiedCap,crossCap,sameCap,samePairCap,support,jensen,kernel,directKernel,meanScore:sumScore/N};
   }
-  results.push({R,T,rlo,rhi,cut,N,B0,anchorsWithNearRough:seeds.filter(a=>a.hasRough).length,capD,distinctLabelCount:new Set(seeds.map(a=>a.r)).size,maxPositiveShiftCount:Math.max(0,...shiftCount.slice(1)),pairCount:pairs.length,nonTwinCapacity:allNonTwin,maps});
+  results.push({R,T,rlo,rhi,cut,N,B0,anchorsWithNearRough:seeds.filter(a=>a.hasRough).length,capD,distinctLabelCount:new Set(seeds.map(a=>a.r)).size,maxPositiveShiftCount:Math.max(0,...shiftCount.slice(1)),pairCount:pairs.length,tube,nonTwinCapacity:allNonTwin,maps});
  }
  return {totals,results};
 }
