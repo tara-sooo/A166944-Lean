@@ -15,7 +15,7 @@ function runAudit(){
  function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){let r=a%b;a=b;b=r}return a}
  function oddPart(x){while(x>0&&x%2===0)x/=2;return x}
  const lit=(x,t)=>{let odd=mod(t,2),m=t-(odd?2:0),d=oddPart(gcd(x+(odd?-1:1),m));return d>1?spf[d]:1};
- const results=[],totals={sourceCandidates:0,actualGatewaySeeds:0,completedEvents:0,rootWitnesses:0,independentTickChecks:0,seedPairChecks:0,shiftedFormsChecks:0,crtChecks:0,listPotentialPairs:0,collisionChecks:0,entropyChecks:0,kernelChecks:0,translatedListChecks:0,unifiedCapacityChecks:0,tubeChecks:0};
+ const results=[],totals={sourceCandidates:0,actualGatewaySeeds:0,completedEvents:0,rootWitnesses:0,independentTickChecks:0,seedPairChecks:0,shiftedFormsChecks:0,crtChecks:0,listPotentialPairs:0,collisionChecks:0,entropyChecks:0,kernelChecks:0,translatedListChecks:0,unifiedCapacityChecks:0,tubeChecks:0,rankBinChecks:0,rankEntropyChecks:0,rankKernelChecks:0,rankFrequencyChecks:0};
  for(let R of [120000,480000,1920000,7680000]){
   let L=Math.log(R),Dbase=L*L,S=Math.sqrt(2*R+1),T=Math.ceil(S),rlo=Math.ceil(R**.22),rhi=Math.floor(R**.32),cut=4*rhi;
   const seeds=[];
@@ -118,7 +118,31 @@ function runAudit(){
    ck(actualNorm<=mink*mink+1e-8&&kernel<=directKernel+1e-8&&directKernel<=support+1e-8&&jensen<=support+1e-8,"weighted support");
    totals.kernelChecks+=4;
    for(let [r,u] of byR){let moved=new Map();for(let d of u.ds){let c=mod(d+r*1234567,r);moved.set(c,(moved.get(c)||0)+1)}ck(Math.max(...moved.values())===u.B,"translation invariant residue cost");totals.translatedListChecks++}
-   maps[name]={distinct:groups.size,twins:twinCount,maxFiber,meanD:meanD/N,maxD,meanQ:meanQ/N,meanPenalty:sumCost/N,actualEntropy:H,intervalEntropyBound:Math.log(intervalCap/N),listEntropyBound:Math.log(listCap/N),binnedEntropyBound:entropyBound,binEntropy:Hj,distinctOffsets:distinctOffsets.size,totalList,maxList,maxResidue,weightedDiff,sameWeightedDiff,unifiedCap,crossCap,sameCap,samePairCap,support,jensen,kernel,directKernel,meanScore:sumScore/N};
+   // Rank offsets independently for each old prime r by actual frequency.
+   let freq=new Map(),ranks=new Map(),rankBins=new Map(),rankMass=new Map(),meanRankLog=0,offsetH=0,excess=0,rankNum=0;
+   for(let a of seeds){let m=freq.get(a.r);if(!m){m=new Map();freq.set(a.r,m)}let d=a.obs[name].d;m.set(d,(m.get(d)||0)+1)}
+   for(let [r,m] of freq){let rr=new Map(),nr=byR.get(r).N;[...m.entries()].sort((a,b)=>b[1]-a[1]||a[0]-b[0]).forEach(([d,c],i)=>{let k=i+1;ck(k*c<=nr,"rank-frequency inequality");totals.rankFrequencyChecks++;rr.set(d,k)});ranks.set(r,rr)}
+   const rankBase=Math.ceil(L),rankDiscount=j=>2**(-j)/(j+1)**2;
+   for(let a of seeds){
+    let o=a.obs[name],k=ranks.get(a.r).get(o.d),j=0;while(k>rankBase*2**j)j++;
+    let p=freq.get(a.r).get(o.d)/byR.get(a.r).N;meanRankLog+=Math.log(k)/N;offsetH-=Math.log(p)/N;excess+=Math.max(0,Math.log(k)-Math.log(rankBase))/N;
+    let b=rankBins.get(j);if(!b){b={N:0,groups:new Map(),lists:new Map()};rankBins.set(j,b)}b.N++;
+    b.groups.set(o.x,(b.groups.get(o.x)||0)+1);let dl=b.lists.get(a.r);if(!dl){dl=new Set();b.lists.set(a.r,dl)}dl.add(o.d);
+    let w=rankDiscount(j);rankNum+=w*Math.sqrt(o.w);rankMass.set(o.x,(rankMass.get(o.x)||0)+w);
+   }
+   let rankBound=0,rankHj=0,rankMink=0;
+   for(let [j,b] of rankBins){
+    let dif=new Map();
+    for(let [r,A] of b.lists)for(let [s,B] of b.lists){let D=new Set();ck(A.size<=rankBase*2**j&&B.size<=rankBase*2**j,"rank list size");for(let d of A)for(let e of B)if(r!==s||d!==e)D.add(e-d);dif.set(r+":"+s,D)}
+    let cnt=0;
+    for(let [i,k,d] of pairs){let A=seeds[i],B=seeds[k];if(dif.get(A.r+":"+B.r)?.has(d))cnt+=2}
+    let cap=b.N+cnt,norm=[...b.groups.values()].reduce((s,m)=>s+m*m,0);ck(norm<=cap,"rank bin pair capacity");totals.rankBinChecks++;
+    let f=b.N/N;rankHj-=f*Math.log(f);rankBound+=f*Math.log(cap/b.N);rankMink+=rankDiscount(j)*Math.sqrt(cap);
+   }
+   rankBound+=rankHj;ck(H<=rankBound+1e-9&&meanRankLog<=offsetH+1e-9,"rank entropy");totals.rankEntropyChecks+=2;
+   let rankNorm=[...rankMass.values()].reduce((s,m)=>s+m*m,0),rankKernel=rankNum**2/rankMink**2;
+   ck(rankNorm<=rankMink**2+1e-8&&rankKernel<=rankNum**2/rankNorm+1e-8&&rankNum**2/rankNorm<=support+1e-8,"rank kernel");totals.rankKernelChecks+=3;
+   maps[name]={rankEntropyBound:rankBound,rankBinEntropy:rankHj,meanRankLog,offsetEntropy:offsetH,rankExcess:excess,rankKernel,distinct:groups.size,twins:twinCount,maxFiber,meanD:meanD/N,maxD,meanQ:meanQ/N,meanPenalty:sumCost/N,actualEntropy:H,intervalEntropyBound:Math.log(intervalCap/N),listEntropyBound:Math.log(listCap/N),binnedEntropyBound:entropyBound,binEntropy:Hj,distinctOffsets:distinctOffsets.size,totalList,maxList,maxResidue,weightedDiff,sameWeightedDiff,unifiedCap,crossCap,sameCap,samePairCap,support,jensen,kernel,directKernel,meanScore:sumScore/N};
   }
   results.push({R,T,rlo,rhi,cut,N,B0,anchorsWithNearRough:seeds.filter(a=>a.hasRough).length,capD,distinctLabelCount:new Set(seeds.map(a=>a.r)).size,maxPositiveShiftCount:Math.max(0,...shiftCount.slice(1)),pairCount:pairs.length,tube,nonTwinCapacity:allNonTwin,maps});
  }
