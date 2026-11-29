@@ -1,0 +1,3 @@
+restricted CRT {'disjoint_codes': 266, 'forbidden_early_residues': 130, 'literal_events': 4054, 'retained_residues': 1080}
+finite actual HIGH proxy {'both_exits': 809, 'control_idle_ge_4': 21, 'idle_at_least_25': 1280, 'initial_rough_control': 25, 'new_height_record': 1265, 'product_exit': 936, 'rank_exit': 814, 'roots': 1280}
+example (birth,r, first uses [tick,p,d,D,suffix gain,arrival h,landing h,peak], max idle,final qmin) (18960, 67, [(9, 7, 1, 3, 6, 67, 73, 99), (15, 17, 1, 9, 22, 73, 71, 99), (28, 167, 2, 54, 190, 75, 0, 99), (43, 11, 6, 972, 214, 3, 3, 99), (53, 19, 2, 5832, 234, 3, 3, 99)], 518, 18539)
