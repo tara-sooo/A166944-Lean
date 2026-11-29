@@ -1,0 +1,3 @@
+post-landing clock and spatial restrictions {'identities': 20160, 'positive_collisions': 200}
+canonical integer proxies {'literal_births': 9, 'mirror_exits': 8, 'mirror_moves': 88, 'post_competitors': 1, 'two_true_waits': 8}
+first reproducible example (1951, 4, 61, 91, 2013, 12, 303, 1704) v=v0+n*M, M=4*product(odd primes<=401)
