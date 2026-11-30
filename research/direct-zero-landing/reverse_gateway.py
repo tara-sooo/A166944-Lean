@@ -99,6 +99,14 @@ def audit(a):
     return n
 
 
+def debt_step(x,q,a,b,window):
+    y=x-q+1
+    t=a+2*q*((b-y//2-a+2*q-1)//(2*q))
+    while (W:=window(x,t,q)) is None:
+        t+=2*q
+    return W[0]+x//2
+
+
 def minimum_word_height(p,labels):
     """Lower bound, not exact word feasibility: relax each height set to a ray."""
     ps,gates,window,forward=make_model(p)
@@ -106,12 +114,27 @@ def minimum_word_height(p,labels):
     for q in reversed(labels):
         x=y+q-1
         a=dict(gates(x))[q]
-        t=a+2*q*((b-y//2-a+2*q-1)//(2*q))
-        while (W:=window(x,t,q)) is None:
-            t+=2*q
-        b=W[0]+x//2
+        b=debt_step(x,q,a,b,window)
         y=x
     return y,b
+
+
+def scalar_closure(p,cap):
+    """Ray-relaxed lower envelope over all spatial words, None for no path."""
+    ps,gates,window,forward=make_model(p)
+    b=[0];last=0;roots=[];maxlow=0
+    for x in range(2,cap+1,2):
+        if x-last>p:break
+        vals=[debt_step(x,q,a,b[(x-q+1)//2],window) for q,a in gates(x)
+              if b[(x-q+1)//2] is not None]
+        h=min(vals,default=None);b.append(h)
+        if h is None:continue
+        last=x
+        if h<=3:
+            maxlow=x
+            if x%6==0 and x+1>=p*p and min((r for r,a in gates(x)),default=0)==p:
+                roots.append((x,h))
+    return b,last,maxlow,roots,cap-last>=p
 
 
 def main():
@@ -143,5 +166,13 @@ def main():
     labels=[17,3,7,5,11,13,11,7,17,3,5,3,13,17,13,7,17,3,5,11,17,5,7,3,5,3,3,17,3,13,5,17,5,7,5,3,17,5,11,7,17,3,13,5,17,3,11,7,17]
     assert minimum_word_height(17,labels)==(390,399)
     print('spatial-only A390 word requires initial height >=399')
+    for p in (17,23,29,37,47,53):
+        b,last,maxlow,roots,closed=scalar_closure(p,40000)
+        assert closed
+        print('scalar',p,last,maxlow,len(roots), 'b390',b[195])
+        if p==17:assert b[195]==127
+        if p==29:
+            assert b[23]==0 and make_model(p)[3](46,-23)[0]==42
+            print('ray false positive: p29 x46 H0, actual terminal42')
 
 if __name__=='__main__':main()
