@@ -1,0 +1,372 @@
+{
+  "crt": [
+    {
+      "B": [
+        5
+      ],
+      "M": [],
+      "H": [
+        7,
+        11,
+        13
+      ],
+      "k": 3,
+      "h": 3,
+      "N": 5005,
+      "bound": 4.262391401359327,
+      "leaves": 278,
+      "repeats": 29,
+      "newPins": 402,
+      "weight": 0.13506493506493564,
+      "exact": 676,
+      "brute": 676,
+      "actual": 460,
+      "actualRepeat": 364
+    },
+    {
+      "B": [
+        5
+      ],
+      "M": [],
+      "H": [
+        7,
+        11,
+        13
+      ],
+      "k": 6,
+      "h": 2,
+      "N": 5005,
+      "bound": 18.167980458381926,
+      "leaves": 0,
+      "repeats": 49,
+      "newPins": 162,
+      "weight": 0,
+      "exact": 0,
+      "brute": 0,
+      "actual": 0,
+      "actualRepeat": 0
+    },
+    {
+      "B": [
+        5
+      ],
+      "M": [
+        7
+      ],
+      "H": [
+        11,
+        13,
+        17
+      ],
+      "k": 3,
+      "h": 3,
+      "N": 85085,
+      "bound": 3.0695593562432797,
+      "leaves": 244,
+      "repeats": 4,
+      "newPins": 390,
+      "weight": 0.0253393665158372,
+      "exact": 860,
+      "brute": 860,
+      "actual": 806,
+      "actualRepeat": 204
+    },
+    {
+      "B": [
+        5
+      ],
+      "M": [
+        7
+      ],
+      "H": [
+        11,
+        13,
+        17
+      ],
+      "k": 5,
+      "h": 2,
+      "N": 85085,
+      "bound": 6.483259318847466,
+      "leaves": 0,
+      "repeats": 4,
+      "newPins": 150,
+      "weight": 0,
+      "exact": 0,
+      "brute": 0,
+      "actual": 0,
+      "actualRepeat": 0
+    }
+  ],
+  "slabs": [
+    {
+      "X": 240000,
+      "N": 40001,
+      "w": 1385,
+      "V": 17,
+      "Y": 23,
+      "Z": 151,
+      "R": 120,
+      "k": 3,
+      "h": 3,
+      "H": 816,
+      "starts": 6334,
+      "sparse": 6334,
+      "dense": 0,
+      "repeated": 637,
+      "maxLen": 16,
+      "maxRun": 1140,
+      "maxBlock": 534,
+      "maxS": 11.351406035805539,
+      "checks": 19002,
+      "shadow": 142914,
+      "sumPaid": 3350898,
+      "sumD": 13817298,
+      "maxPaid": 1296,
+      "maxRest": 402,
+      "maxDense": 0,
+      "localChecks": 2000,
+      "example": {
+        "start": 1248,
+        "end": 1158,
+        "word": [
+          29,
+          23,
+          29
+        ],
+        "gaps": [
+          0,
+          0,
+          6
+        ],
+        "span": 90
+      }
+    },
+    {
+      "X": 960000,
+      "N": 160001,
+      "w": 2771,
+      "V": 17,
+      "Y": 23,
+      "Z": 251,
+      "R": 180,
+      "k": 4,
+      "h": 4,
+      "H": 1728,
+      "starts": 20243,
+      "sparse": 20243,
+      "dense": 0,
+      "repeated": 3338,
+      "maxLen": 19,
+      "maxRun": 1476,
+      "maxBlock": 888,
+      "maxS": 11.351406035805539,
+      "checks": 80972,
+      "shadow": 570672,
+      "sumPaid": 18640140,
+      "sumD": 98039376,
+      "maxPaid": 2550,
+      "maxRest": 726,
+      "maxDense": 0,
+      "localChecks": 2000,
+      "example": {
+        "start": 2502,
+        "end": 2346,
+        "word": [
+          41,
+          23,
+          41,
+          23
+        ],
+        "gaps": [
+          0,
+          0,
+          18,
+          6
+        ],
+        "span": 156
+      }
+    },
+    {
+      "X": 960000,
+      "N": 160001,
+      "w": 2771,
+      "V": 17,
+      "Y": 23,
+      "Z": 251,
+      "R": 180,
+      "k": 4,
+      "h": 2,
+      "H": 1728,
+      "starts": 20243,
+      "sparse": 151,
+      "dense": 20092,
+      "repeated": 3338,
+      "maxLen": 19,
+      "maxRun": 1476,
+      "maxBlock": 888,
+      "maxS": 11.351406035805539,
+      "checks": 80972,
+      "shadow": 8412,
+      "sumPaid": 95268,
+      "sumD": 98039376,
+      "maxPaid": 456,
+      "maxRest": 726,
+      "maxDense": 1428,
+      "localChecks": 2000,
+      "example": {
+        "start": 2502,
+        "end": 2346,
+        "word": [
+          41,
+          23,
+          41,
+          23
+        ],
+        "gaps": [
+          0,
+          0,
+          18,
+          6
+        ],
+        "span": 156
+      }
+    },
+    {
+      "X": 6000000,
+      "N": 1000001,
+      "w": 6928,
+      "V": 29,
+      "Y": 31,
+      "Z": 607,
+      "R": 240,
+      "k": 5,
+      "h": 5,
+      "H": 4240,
+      "starts": 184629,
+      "sparse": 184629,
+      "dense": 0,
+      "repeated": 35504,
+      "maxLen": 30,
+      "maxRun": 5436,
+      "maxBlock": 2400,
+      "maxS": 20.798635060887605,
+      "checks": 923145,
+      "shadow": 4612764,
+      "sumPaid": 285704754,
+      "sumD": 1279153332,
+      "maxPaid": 5502,
+      "maxRest": 2100,
+      "maxDense": 0,
+      "localChecks": 2000,
+      "example": {
+        "start": 6108,
+        "end": 5850,
+        "word": [
+          31,
+          59,
+          53,
+          31,
+          43
+        ],
+        "gaps": [
+          0,
+          0,
+          30,
+          12,
+          0
+        ],
+        "span": 258
+      }
+    },
+    {
+      "X": 6000000,
+      "N": 1000001,
+      "w": 6928,
+      "V": 29,
+      "Y": 31,
+      "Z": 607,
+      "R": 240,
+      "k": 5,
+      "h": 3,
+      "H": 4240,
+      "starts": 184629,
+      "sparse": 1922,
+      "dense": 182707,
+      "repeated": 35504,
+      "maxLen": 30,
+      "maxRun": 5436,
+      "maxBlock": 2400,
+      "maxS": 20.798635060887605,
+      "checks": 923145,
+      "shadow": 170652,
+      "sumPaid": 3411552,
+      "sumD": 1279153332,
+      "maxPaid": 1350,
+      "maxRest": 2100,
+      "maxDense": 5328,
+      "localChecks": 2000,
+      "example": {
+        "start": 6108,
+        "end": 5850,
+        "word": [
+          31,
+          59,
+          53,
+          31,
+          43
+        ],
+        "gaps": [
+          0,
+          0,
+          30,
+          12,
+          0
+        ],
+        "span": 258
+      }
+    },
+    {
+      "X": 6000000,
+      "N": 1000001,
+      "w": 6928,
+      "V": 29,
+      "Y": 67,
+      "Z": 1009,
+      "R": 240,
+      "k": 3,
+      "h": 3,
+      "H": 3750,
+      "starts": 92326,
+      "sparse": 92326,
+      "dense": 0,
+      "repeated": 1724,
+      "maxLen": 13,
+      "maxRun": 4578,
+      "maxBlock": 2718,
+      "maxS": 20.798635060887605,
+      "checks": 276978,
+      "shadow": 4698864,
+      "sumPaid": 275229492,
+      "sumD": 1279153332,
+      "maxPaid": 6540,
+      "maxRest": 2040,
+      "maxDense": 0,
+      "localChecks": 2000,
+      "example": {
+        "start": 53490,
+        "end": 53220,
+        "word": [
+          89,
+          67,
+          89
+        ],
+        "gaps": [
+          0,
+          0,
+          24
+        ],
+        "span": 270
+      }
+    }
+  ]
+}
