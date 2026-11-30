@@ -1,0 +1,171 @@
+{
+  "pairs": [
+    {
+      "X": 60000,
+      "Y": 71,
+      "Z": 350,
+      "R": 24,
+      "N": 10001,
+      "first": 1608,
+      "tags": 256,
+      "distinctSources": 79,
+      "maxMultiplicity": 5,
+      "repeat": 0,
+      "roughChecks": 5656,
+      "example": {
+        "a": 12372,
+        "x": 12372,
+        "y": 12282,
+        "p": 89,
+        "q": 71,
+        "u": 173,
+        "v": 139,
+        "L": 0,
+        "h": 1,
+        "sigma": 1,
+        "tau": -1
+      }
+    },
+    {
+      "X": 240000,
+      "Y": 151,
+      "Z": 700,
+      "R": 48,
+      "N": 40001,
+      "first": 5436,
+      "tags": 805,
+      "distinctSources": 184,
+      "maxMultiplicity": 9,
+      "repeat": 0,
+      "roughChecks": 34587,
+      "example": {
+        "a": 38190,
+        "x": 38190,
+        "y": 38010,
+        "p": 181,
+        "q": 191,
+        "u": 199,
+        "v": 211,
+        "L": 0,
+        "h": -1,
+        "sigma": -1,
+        "tau": 1
+      }
+    },
+    {
+      "X": 960000,
+      "Y": 307,
+      "Z": 1400,
+      "R": 60,
+      "N": 160001,
+      "first": 16844,
+      "tags": 1964,
+      "distinctSources": 419,
+      "maxMultiplicity": 11,
+      "repeat": 0,
+      "roughChecks": 153649,
+      "example": {
+        "a": 123678,
+        "x": 123678,
+        "y": 123312,
+        "p": 337,
+        "q": 317,
+        "u": 389,
+        "v": 367,
+        "L": 30,
+        "h": -29,
+        "sigma": -1,
+        "tau": -1
+      }
+    },
+    {
+      "X": 960000,
+      "Y": 61,
+      "Z": 181,
+      "R": 24,
+      "N": 160001,
+      "first": 27158,
+      "tags": 4526,
+      "distinctSources": 1423,
+      "maxMultiplicity": 5,
+      "repeat": 0,
+      "roughChecks": 90362,
+      "example": {
+        "a": 4818,
+        "x": 4818,
+        "y": 4758,
+        "p": 61,
+        "q": 67,
+        "u": 71,
+        "v": 79,
+        "L": 0,
+        "h": -1,
+        "sigma": -1,
+        "tau": 1
+      }
+    },
+    {
+      "X": 960000,
+      "Y": 101,
+      "Z": 307,
+      "R": 48,
+      "N": 160001,
+      "first": 30892,
+      "tags": 6136,
+      "distinctSources": 1416,
+      "maxMultiplicity": 9,
+      "repeat": 0,
+      "roughChecks": 190672,
+      "example": {
+        "a": 18210,
+        "x": 18210,
+        "y": 18078,
+        "p": 131,
+        "q": 101,
+        "u": 179,
+        "v": 139,
+        "L": 0,
+        "h": 1,
+        "sigma": 1,
+        "tau": -1
+      }
+    },
+    {
+      "X": 6000000,
+      "Y": 701,
+      "Z": 5000,
+      "R": 90,
+      "N": 1000001,
+      "first": 93066,
+      "tags": 9810,
+      "distinctSources": 1715,
+      "maxMultiplicity": 16,
+      "repeat": 0,
+      "roughChecks": 1641495,
+      "example": {
+        "a": 657720,
+        "x": 657720,
+        "y": 656838,
+        "p": 811,
+        "q": 701,
+        "u": 937,
+        "v": 811,
+        "L": 72,
+        "h": -73,
+        "sigma": -1,
+        "tau": 1
+      }
+    }
+  ],
+  "local": {
+    "total": 2860,
+    "good": 2456,
+    "bad": 404
+  },
+  "hyperbola": {
+    "tests": 12540,
+    "maxNormalizedError": 0.012760281118337654,
+    "kChecks": 125,
+    "maxKRatio": 0.42119189196810414
+  }
+}
