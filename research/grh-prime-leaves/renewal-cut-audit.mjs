@@ -35,7 +35,7 @@ function audit(X, z, U, qlo, qhi, K) {
     if(![-2,-1,0,1,2].every(j=>rough(b+j,q)))continue;
     tags.push(b);
   }
-  const thresholds=[U*U,U*U*U], survival=thresholds.map(()=>Array(K+1).fill(0)), firstLabels={};
+  const thresholds=[Math.floor(U**1.2),Math.floor(U**1.4)], survival=thresholds.map(()=>Array(K+1).fill(0)), firstLabels={};
   let wordChecks=0, forcedPinChecks=0, fullWords=0;
   for(const B of tags){
     let b=B, labels=[], shifts=[], pins=[];
@@ -97,6 +97,36 @@ const configs=[[300000,43,7,29,43,5],[1000000,61,11,41,61,5],[3000000,97,13,61,9
 const results=configs.map(a=>audit(...a));
 console.log(JSON.stringify(results,null,2));
 
+function denseCutAudit(X) {
+ const max=Math.floor((X+12000)/6), sp=new Int32Array(6*max+2);
+ for(let p=2;p<sp.length;p++)if(!sp[p]){sp[p]=p;if(p*p<sp.length)for(let j=p*p;j<sp.length;j+=p)if(!sp[j])sp[j]=p;}
+ const first=Math.ceil(X/6), F=new Int32Array(max+1);
+ for(let i=1;i<=max;i++){let q=Math.min(sp[6*i-1],sp[6*i+1]);F[i]=i-(q%6===1?q-1:q+1)/6;}
+ const m=new Float64Array(max+1), root=new Float64Array(max+1);
+ for(let i=first;i<=max;i++)m[i]=1;
+ for(let i=max;i>=1;i--){if(F[i])m[F[i]]+=m[i];else root[i]=m[i];}
+ const result=[];
+ for(const t of [first,first+10,first+50,first+100,first+200,first+500,first+1000]){
+  if(t>max)continue;
+  const naive=new Map(),naiveRoot=new Map();
+  for(let seed=t;seed<=max;seed++){
+    let i=seed;
+    while(i>=t && F[i] && F[i]>=t)i=F[i];
+    const map=F[i]===0?naiveRoot:naive;
+    map.set(i,(map.get(i)||0)+1);
+  }
+  let W=0,E=0,R=0,RE=0,J=0;
+  for(let i=t;i<=max;i++){
+    if(!F[i]){if(root[i]!== (naiveRoot.get(i)||0))throw Error("dense naive root mismatch");R+=root[i];RE+=root[i]*(root[i]-1);}
+    else if(F[i]<t){if(m[i]!== (naive.get(i)||0))throw Error("dense naive edge mismatch");W+=m[i];E+=m[i]*(m[i]-1);J++;}
+  }
+  if(W+R!==max-t+1)throw Error("dense conservation");
+  result.push({cut:6*t,tags:max-t+1,edgeCount:J,crossingMass:W,crossingOrderedPairs:E,rootMass:R,rootOrderedPairs:RE});
+ }
+ return result;
+}
+console.log(JSON.stringify({denseIndependent:denseCutAudit(1000000)},null,2));
+
 // Observed in chat ECMAScript runtime (not a Node process):
 /*
 [
@@ -114,24 +144,24 @@ console.log(JSON.stringify(results,null,2));
     "forcedPinChecks": 36,
     "fullWords": 6,
     "thresholds": [
-      49,
-      343
+      10,
+      15
     ],
     "survival": [
       [
         6,
-        1,
-        0,
-        0,
-        0,
-        0
+        6,
+        6,
+        6,
+        6,
+        6
       ],
       [
         6,
-        0,
-        0,
-        0,
-        0,
+        5,
+        3,
+        3,
+        1,
         0
       ]
     ],
@@ -156,25 +186,25 @@ console.log(JSON.stringify(results,null,2));
     "forcedPinChecks": 72,
     "fullWords": 9,
     "thresholds": [
-      121,
-      1331
+      17,
+      28
     ],
     "survival": [
       [
         14,
+        9,
         5,
-        1,
-        1,
-        0,
-        0
+        3,
+        2,
+        2
       ],
       [
         14,
+        6,
         2,
-        0,
-        0,
-        0,
-        0
+        2,
+        2,
+        1
       ]
     ],
     "firstLabelDistinct": 10,
@@ -198,24 +228,24 @@ console.log(JSON.stringify(results,null,2));
     "forcedPinChecks": 130,
     "fullWords": 18,
     "thresholds": [
-      169,
-      2197
+      21,
+      36
     ],
     "survival": [
       [
         25,
-        8,
-        1,
-        0,
-        0,
-        0
+        22,
+        13,
+        11,
+        7,
+        4
       ],
       [
         25,
-        4,
-        0,
-        0,
-        0,
+        15,
+        5,
+        3,
+        1,
         0
       ]
     ],
@@ -227,4 +257,71 @@ console.log(JSON.stringify(results,null,2));
     "maxTagMassInRootsAboveCut": 25
   }
 ]
+{
+  "denseIndependent": [
+    {
+      "cut": 1000002,
+      "tags": 2000,
+      "edgeCount": 9,
+      "crossingMass": 49,
+      "crossingOrderedPairs": 1144,
+      "rootMass": 1951,
+      "rootOrderedPairs": 336364
+    },
+    {
+      "cut": 1000062,
+      "tags": 1990,
+      "edgeCount": 7,
+      "crossingMass": 59,
+      "crossingOrderedPairs": 1372,
+      "rootMass": 1931,
+      "rootOrderedPairs": 335984
+    },
+    {
+      "cut": 1000302,
+      "tags": 1950,
+      "edgeCount": 7,
+      "crossingMass": 25,
+      "crossingOrderedPairs": 180,
+      "rootMass": 1925,
+      "rootOrderedPairs": 335970
+    },
+    {
+      "cut": 1000602,
+      "tags": 1900,
+      "edgeCount": 3,
+      "crossingMass": 5,
+      "crossingOrderedPairs": 4,
+      "rootMass": 1895,
+      "rootOrderedPairs": 335212
+    },
+    {
+      "cut": 1001202,
+      "tags": 1800,
+      "edgeCount": 7,
+      "crossingMass": 31,
+      "crossingOrderedPairs": 218,
+      "rootMass": 1769,
+      "rootOrderedPairs": 331222
+    },
+    {
+      "cut": 1003002,
+      "tags": 1500,
+      "edgeCount": 6,
+      "crossingMass": 143,
+      "crossingOrderedPairs": 5590,
+      "rootMass": 1357,
+      "rootOrderedPairs": 290848
+    },
+    {
+      "cut": 1006002,
+      "tags": 1000,
+      "edgeCount": 5,
+      "crossingMass": 52,
+      "crossingOrderedPairs": 740,
+      "rootMass": 948,
+      "rootOrderedPairs": 261276
+    }
+  ]
+}
 */
