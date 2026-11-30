@@ -1,0 +1,330 @@
+{
+  "phase": {
+    "triples": 13824,
+    "minUncovered": 1,
+    "exact": 2592,
+    "idealFourCover": true
+  },
+  "close": [
+    {
+      "base": [
+        5,
+        7,
+        11
+      ],
+      "high": [
+        20011,
+        20021,
+        20023
+      ],
+      "X": 3000000,
+      "P": 2310,
+      "baseD": 60,
+      "baseB": 10,
+      "D": 20082,
+      "B": 14,
+      "windows": 1600,
+      "minGap": 6094
+    },
+    {
+      "base": [
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "high": [
+        20047,
+        20051,
+        20063
+      ],
+      "X": 3000000,
+      "P": 510510,
+      "baseD": 162,
+      "baseB": 24,
+      "D": 20154,
+      "B": 24,
+      "windows": 1600,
+      "minGap": 5090
+    },
+    {
+      "base": [
+        5,
+        7
+      ],
+      "high": [
+        20089,
+        20101,
+        20107
+      ],
+      "X": 1800000,
+      "P": 210,
+      "baseD": 24,
+      "baseB": 5,
+      "D": 20148,
+      "B": 10,
+      "windows": 1600,
+      "minGap": 7206
+    }
+  ],
+  "birth": [
+    {
+      "X": 60000,
+      "w": 693,
+      "M": 12,
+      "Y": 31,
+      "N": 10001,
+      "events": 9219,
+      "elem": 166680,
+      "D": 1958682,
+      "Dll": 375978,
+      "lower": 931308,
+      "births": 347,
+      "birthMass": 4943,
+      "birthDrift": 258648,
+      "captureMass": 2858,
+      "captureDrift": 57390,
+      "finalLightMass": 2200,
+      "finalLightDrift": 59940,
+      "finalHeavyMass": 7801,
+      "lightCaptureMove": 411456,
+      "heavyMove": 1171248,
+      "captureLongMass": 24,
+      "maxLLLoad": 21,
+      "shortRepeatLL": 22470,
+      "shortRepeatCap": 108438,
+      "longLL": 1512,
+      "portChecks": 1187,
+      "maxPorts": 3,
+      "zeroMass": 135
+    },
+    {
+      "X": 240000,
+      "w": 1386,
+      "M": 30,
+      "Y": 101,
+      "N": 40001,
+      "events": 37543,
+      "elem": 880734,
+      "D": 13817298,
+      "Dll": 4297338,
+      "lower": 6470160,
+      "births": 477,
+      "birthMass": 17014,
+      "birthDrift": 2692068,
+      "captureMass": 9699,
+      "captureDrift": 628254,
+      "finalLightMass": 13288,
+      "finalLightDrift": 977016,
+      "finalHeavyMass": 26713,
+      "lightCaptureMove": 3514608,
+      "heavyMove": 6005352,
+      "captureLongMass": 10,
+      "maxLLLoad": 56,
+      "shortRepeatLL": 136152,
+      "shortRepeatCap": 1359984,
+      "longLL": 39714,
+      "portChecks": 2060,
+      "maxPorts": 2,
+      "zeroMass": 238
+    },
+    {
+      "X": 960000,
+      "w": 2772,
+      "M": 100,
+      "Y": 251,
+      "N": 160001,
+      "events": 152188,
+      "elem": 4852122,
+      "D": 98039376,
+      "Dll": 57486462,
+      "lower": 44242356,
+      "births": 398,
+      "birthMass": 46704,
+      "birthDrift": 28902276,
+      "captureMass": 18403,
+      "captureDrift": 4328700,
+      "finalLightMass": 94894,
+      "finalLightDrift": 24255486,
+      "finalHeavyMass": 65107,
+      "lightCaptureMove": 19004910,
+      "heavyMove": 21548004,
+      "captureLongMass": 0,
+      "maxLLLoad": 188,
+      "shortRepeatLL": 686880,
+      "shortRepeatCap": 19522998,
+      "longLL": 739890,
+      "portChecks": 4518,
+      "maxPorts": 2,
+      "zeroMass": 465
+    },
+    {
+      "X": 960000,
+      "w": 2772,
+      "M": 400,
+      "Y": 251,
+      "N": 160001,
+      "events": 152188,
+      "elem": 4852122,
+      "D": 98039376,
+      "Dll": 97254048,
+      "lower": 44242356,
+      "births": 13,
+      "birthMass": 5875,
+      "birthDrift": 12864660,
+      "captureMass": 273,
+      "captureDrift": 40686,
+      "finalLightMass": 153853,
+      "finalLightDrift": 84348702,
+      "finalHeavyMass": 6148,
+      "lightCaptureMove": 785328,
+      "heavyMove": 0,
+      "captureLongMass": 0,
+      "maxLLLoad": 606,
+      "shortRepeatLL": 1099374,
+      "shortRepeatCap": 82377540,
+      "longLL": 3046188,
+      "portChecks": 4518,
+      "maxPorts": 2,
+      "zeroMass": 465
+    },
+    {
+      "X": 960000,
+      "w": 346,
+      "M": 50,
+      "Y": 101,
+      "N": 160001,
+      "events": 149156,
+      "elem": 3230556,
+      "D": 44346072,
+      "Dll": 26045910,
+      "lower": 19988502,
+      "births": 942,
+      "birthMass": 55094,
+      "birthDrift": 14571438,
+      "captureMass": 19466,
+      "captureDrift": 1957632,
+      "finalLightMass": 85441,
+      "finalLightDrift": 9516840,
+      "finalHeavyMass": 74560,
+      "lightCaptureMove": 8302566,
+      "heavyMove": 9997596,
+      "captureLongMass": 0,
+      "maxLLLoad": 94,
+      "shortRepeatLL": 602262,
+      "shortRepeatCap": 9206316,
+      "longLL": 324276,
+      "portChecks": 7665,
+      "maxPorts": 2,
+      "zeroMass": 68
+    }
+  ],
+  "band": [
+    {
+      "X": 240000,
+      "base": [
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "Y": 19,
+      "Z": 101,
+      "N": 40001,
+      "three": 3211,
+      "four": 3471,
+      "events": 47573,
+      "checks": 14483,
+      "maxPrefix": 402,
+      "maxWord": 7,
+      "example": {
+        "a": 2538,
+        "word": [
+          43,
+          19,
+          23,
+          41
+        ],
+        "sites": [
+          2538,
+          2490,
+          2460,
+          2418
+        ]
+      }
+    },
+    {
+      "X": 960000,
+      "base": [
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "Y": 19,
+      "Z": 151,
+      "N": 160001,
+      "three": 15855,
+      "four": 21908,
+      "events": 233196,
+      "checks": 91143,
+      "maxPrefix": 552,
+      "maxWord": 7,
+      "example": {
+        "a": 2538,
+        "word": [
+          43,
+          19,
+          23,
+          41
+        ],
+        "sites": [
+          2538,
+          2490,
+          2460,
+          2418
+        ]
+      }
+    },
+    {
+      "X": 960000,
+      "base": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29
+      ],
+      "Y": 31,
+      "Z": 173,
+      "N": 160001,
+      "three": 12046,
+      "four": 12357,
+      "events": 175015,
+      "checks": 50583,
+      "maxPrefix": 942,
+      "maxWord": 6,
+      "example": {
+        "a": 4860,
+        "word": [
+          43,
+          61,
+          67,
+          31
+        ],
+        "sites": [
+          4860,
+          4818,
+          4758,
+          4680
+        ]
+      }
+    }
+  ]
+}
