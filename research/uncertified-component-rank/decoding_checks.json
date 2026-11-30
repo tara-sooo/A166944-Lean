@@ -1,0 +1,495 @@
+{
+  "exact": [
+    {
+      "H": 5,
+      "R": 66,
+      "S": 3,
+      "X": 1,
+      "bound_before_normalizing": "2/5",
+      "checks": {
+        "heavy_nodes": 0,
+        "light_incidences": 10,
+        "reverse_queries": 6
+      },
+      "expected": {
+        "D": "2048/3125",
+        "D_list": "34/125",
+        "P_star": "0",
+        "Z_unc": "2048/3125",
+        "artificial": "14/125"
+      },
+      "mark_subsets": 4096
+    },
+    {
+      "H": 5,
+      "R": 60,
+      "S": 3,
+      "X": 1,
+      "bound_before_normalizing": "8/25",
+      "checks": {
+        "heavy_nodes": 0,
+        "light_incidences": 8,
+        "reverse_queries": 4
+      },
+      "expected": {
+        "D": "1499/3125",
+        "D_list": "34/125",
+        "P_star": "151/625",
+        "Z_unc": "2681352/9765625",
+        "artificial": "9/125"
+      },
+      "mark_subsets": 2048
+    }
+  ],
+  "kernel": {
+    "K_04": "877/2048",
+    "largest_path_04": "1/4",
+    "row0": "4093/4096",
+    "steps": 12
+  },
+  "slabs": [
+    {
+      "H": 530.31704155,
+      "J": 1,
+      "N": 1001,
+      "R": 6000,
+      "T": 23,
+      "U": 7,
+      "arithmetic": {
+        "bounded_carry_visits": 19,
+        "double_identities": 712
+      },
+      "choice": {
+        "X": 24,
+        "candidate_edges": 58,
+        "far": 41,
+        "marked_near": 47,
+        "near_seed_sites": 253,
+        "short": 69
+      },
+      "draws": 256,
+      "exact_d": 0.0214362646,
+      "heavy_lists": {
+        "D": 110,
+        "D_list": 69,
+        "H": 7,
+        "S": 40,
+        "X": 5,
+        "heavy_nodes": 0,
+        "light_incidences": 1627,
+        "other": 41,
+        "reverse_queries": 553,
+        "seed": 6819,
+        "unlisted_example": {
+          "common_labels": [
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43,
+            47
+          ],
+          "heavy": 66,
+          "heavy_mark": 8622,
+          "heavy_stationary": true,
+          "heavy_word_length": 31,
+          "light": 7,
+          "light_root": 8676,
+          "light_word_length": 33,
+          "listed_heavy_roots": [
+            8088
+          ],
+          "p": 79,
+          "y": 8088
+        }
+      },
+      "physical_counterexample": {
+        "M": 11774,
+        "M_previous": 11802,
+        "birth": 11898,
+        "clock": -5827,
+        "e": 5,
+        "end": 11700,
+        "g": 0,
+        "j_previous": 10,
+        "least_source_factor": 3,
+        "p": 73,
+        "previous": 7,
+        "previous_clock": -5829,
+        "q": 29,
+        "source": 11804,
+        "terminal_j": 2,
+        "wait": 2
+      },
+      "repeated_edge": {
+        "edge": [
+          [
+            11,
+            11198
+          ],
+          [
+            31,
+            11160
+          ]
+        ],
+        "first": [
+          43,
+          11310,
+          -5544,
+          -5518
+        ],
+        "second": [
+          47,
+          11328,
+          -5544,
+          -5518
+        ]
+      },
+      "root_decodes": 1001,
+      "sample_d": 0.0165558517,
+      "sample_normalized_Z": 0.0144863702,
+      "se_normalized_Z": 0.0054105342,
+      "seed": 100281,
+      "total_Z": 7,
+      "w": 5,
+      "z": 109
+    },
+    {
+      "H": 814.2563574,
+      "J": 1,
+      "N": 4001,
+      "R": 24000,
+      "T": 23,
+      "U": 7,
+      "arithmetic": {
+        "bounded_carry_visits": 90,
+        "double_identities": 3238
+      },
+      "choice": {
+        "X": 24,
+        "candidate_edges": 151,
+        "far": 208,
+        "marked_near": 140,
+        "near_seed_sites": 1071,
+        "short": 194
+      },
+      "draws": 256,
+      "exact_d": 0.0264395051,
+      "heavy_lists": {
+        "D": 402,
+        "D_list": 198,
+        "H": 7,
+        "S": 40,
+        "X": 5,
+        "heavy_nodes": 2,
+        "light_incidences": 7401,
+        "other": 204,
+        "reverse_queries": 3218,
+        "seed": 24819,
+        "unlisted_example": {
+          "common_labels": [
+            5,
+            7,
+            11,
+            13,
+            17,
+            29
+          ],
+          "heavy": 92,
+          "heavy_mark": 46260,
+          "heavy_stationary": true,
+          "heavy_word_length": 43,
+          "light": 7,
+          "light_root": 45618,
+          "light_word_length": 15,
+          "listed_heavy_roots": [
+            45180
+          ],
+          "p": 199,
+          "y": 45180
+        }
+      },
+      "physical_counterexample": {
+        "M": 35742,
+        "M_previous": 35776,
+        "birth": 37242,
+        "clock": -17242,
+        "e": 21,
+        "end": 35280,
+        "g": 0,
+        "j_previous": 49,
+        "least_source_factor": 7,
+        "p": 167,
+        "previous": 13,
+        "previous_clock": -17249,
+        "q": 37,
+        "source": 35778,
+        "terminal_j": 17,
+        "wait": 7
+      },
+      "repeated_edge": {
+        "edge": [
+          [
+            7,
+            36246
+          ],
+          [
+            31,
+            36208
+          ]
+        ],
+        "first": [
+          31,
+          36300,
+          -18074,
+          -18071
+        ],
+        "second": [
+          37,
+          36372,
+          -18074,
+          -18071
+        ]
+      },
+      "root_decodes": 667,
+      "sample_d": 0.0182843901,
+      "sample_normalized_Z": 0.0143095227,
+      "se_normalized_Z": 0.0034476418,
+      "seed": 118281,
+      "total_Z": 18,
+      "w": 5,
+      "z": 219
+    },
+    {
+      "H": 1182.94583797,
+      "J": 1,
+      "N": 16001,
+      "R": 96000,
+      "T": 23,
+      "U": 7,
+      "arithmetic": {
+        "bounded_carry_visits": 513,
+        "double_identities": 15683
+      },
+      "choice": {
+        "X": 24,
+        "candidate_edges": 0,
+        "far": 0,
+        "marked_near": 7,
+        "near_seed_sites": 5386,
+        "short": 1
+      },
+      "draws": 256,
+      "exact_d": 0.0244725493,
+      "heavy_lists": {
+        "D": 1690,
+        "D_list": 780,
+        "H": 7,
+        "S": 40,
+        "X": 5,
+        "heavy_nodes": 13,
+        "light_incidences": 31101,
+        "other": 910,
+        "reverse_queries": 14473,
+        "seed": 96819,
+        "unlisted_example": {
+          "common_labels": [
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31,
+            37,
+            43,
+            47,
+            67,
+            71,
+            73,
+            109,
+            139
+          ],
+          "heavy": 202,
+          "heavy_mark": 172194,
+          "heavy_stationary": true,
+          "heavy_word_length": 69,
+          "light": 2,
+          "light_root": 172428,
+          "light_word_length": 76,
+          "listed_heavy_roots": [
+            169752
+          ],
+          "p": 269,
+          "y": 169752
+        }
+      },
+      "physical_counterexample": {
+        "M": 173958,
+        "M_previous": 174034,
+        "birth": 176400,
+        "clock": -85320,
+        "e": 9,
+        "end": 173430,
+        "g": 0,
+        "j_previous": 242,
+        "least_source_factor": 5,
+        "p": 419,
+        "previous": 7,
+        "previous_clock": -85321,
+        "q": 79,
+        "source": 174036,
+        "terminal_j": 21,
+        "wait": 1
+      },
+      "repeated_edge": {
+        "edge": [
+          [
+            13,
+            113464
+          ],
+          [
+            23,
+            113436
+          ]
+        ],
+        "first": [
+          23,
+          113550,
+          -56665,
+          -56647
+        ],
+        "second": [
+          29,
+          113592,
+          -56665,
+          -56647
+        ]
+      },
+      "root_decodes": 616,
+      "sample_d": 0.0239693282,
+      "sample_normalized_Z": 0.0187711607,
+      "se_normalized_Z": 0.0024294624,
+      "seed": 190281,
+      "total_Z": 65,
+      "w": 5,
+      "z": 438
+    },
+    {
+      "H": 1646.80391024,
+      "J": 1,
+      "N": 64001,
+      "R": 384000,
+      "T": 23,
+      "U": 7,
+      "arithmetic": {
+        "bounded_carry_visits": 2093,
+        "double_identities": 69839
+      },
+      "choice": {
+        "X": 24,
+        "candidate_edges": 1,
+        "far": 0,
+        "marked_near": 15,
+        "near_seed_sites": 22458,
+        "short": 1
+      },
+      "draws": 256,
+      "exact_d": 0.0229995022,
+      "heavy_lists": {
+        "D": 7188,
+        "D_list": 3231,
+        "H": 7,
+        "S": 40,
+        "X": 5,
+        "heavy_nodes": 92,
+        "light_incidences": 129369,
+        "other": 3957,
+        "reverse_queries": 62627,
+        "seed": 384819,
+        "unlisted_example": {
+          "common_labels": [
+            5,
+            7,
+            11,
+            13,
+            19,
+            79,
+            83
+          ],
+          "heavy": 245,
+          "heavy_mark": 640812,
+          "heavy_stationary": true,
+          "heavy_word_length": 52,
+          "light": 9,
+          "light_root": 639360,
+          "light_word_length": 16,
+          "listed_heavy_roots": [
+            637938
+          ],
+          "p": 773,
+          "y": 637938
+        }
+      },
+      "physical_counterexample": {
+        "M": 542676,
+        "M_previous": 542724,
+        "birth": 547530,
+        "clock": -268835,
+        "e": 3,
+        "end": 542538,
+        "g": 6,
+        "j_previous": 360,
+        "least_source_factor": 7,
+        "p": 557,
+        "previous": 7,
+        "previous_clock": -268842,
+        "q": 41,
+        "source": 542718,
+        "terminal_j": 61,
+        "wait": 1
+      },
+      "repeated_edge": {
+        "edge": [
+          [
+            17,
+            395624
+          ],
+          [
+            23,
+            395600
+          ]
+        ],
+        "first": [
+          23,
+          395670,
+          -197778,
+          -197775
+        ],
+        "second": [
+          23,
+          395808,
+          -197676,
+          -197662
+        ]
+      },
+      "root_decodes": 604,
+      "sample_d": 0.0224140341,
+      "sample_normalized_Z": 0.0141721023,
+      "se_normalized_Z": 0.0012057257,
+      "seed": 478281,
+      "total_Z": 141,
+      "w": 5,
+      "z": 876
+    }
+  ]
+}
