@@ -111,3 +111,8 @@ Sources: prior project artifacts (read 2026-12-01 JST)
 - Reset greedy forest: https://github.com/tara-sooo/A166944-Lean/blob/b9032f055f83175d0fdc7be110ceda66ddc0fa04/research/record-greedy-basins/README.md (stage insertion, conductor and predecessor geometry).
 - Locality continuation: https://github.com/tara-sooo/A166944-Lean/blob/b9032f055f83175d0fdc7be110ceda66ddc0fa04/research/record-greedy-basins/locality-and-compressed-words.md.
 - Round 13/14: https://github.com/tara-sooo/A166944-Lean/blob/80f9879c06587740ac0faa0a8275b3d7997a6832/research/uncertified-component-rank/README.md (ancestor rank and remaining heavy inflow difficulty).
+
+
+## Continuation — formation of giant ancestral groups (2026-12-01)
+
+See [formation.md](formation.md) for the subsequent independent paper derivation: elementary receiver-tree/first-heavy exposure ledger, three-prime phase packing and separated supports, eight-form subcritical first-four discovery bound, five-form modular hyperbola first-two bound up to the square-root band, and noncircular upper bounds for single-band small-low-support ancestry. See [formation-audit.mjs](formation-audit.mjs), [formation-audit-results.json](formation-audit-results.json), [formation-hyperbola-audit.mjs](formation-hyperbola-audit.mjs), [formation-hyperbola-results.json](formation-hyperbola-results.json) for executed finite audits. Earlier displacement results above are retained unchanged. Unrestricted mixed-scale/high-conductor formation, amplification of rare receiver paths and twin infinitude remain open; no Lean verification or literature priority claim.
