@@ -132,6 +132,19 @@ For gamma<=1/2, dense term identically zero. If D_[Y,Z_min] is a positive fracti
 
 This does not control the total low/intermediate transport or the full polynomial transport. In particular replacing n_(V,Y) by D_(V,Y)/(V-1) makes the coefficient (Z_max/V)t/ell, which is huge. There is no justified sum over adjacent tiers turning (15) into D=o(NX). The averaging only removes the upper endpoint costs, not the lower-event toll. The result controls mixed-scale high current conditional on either the number of lower events or the dense contribution; it does not require a fixed forbidden band in the actual paths.
 
+
+### 7.1 Finite hierarchy without gaps in the target subexponential spectrum
+
+Fix a finite increasing exponent list 0<beta_0<gamma_1<...<gamma_m<1 and use one common base V=L^b with 0<b<beta_0. At tier i choose the mesh of section 7 with upper exponent gamma_i and c=1/2, minimum Z_i^- and maximum Z_i^+. Set Y_1=exp(L^beta_0) and for i>=2 set Y_i=Z_{i-1}^- (use half-open target bands to avoid double counting exact endpoints). This constant factor in log Y_i does not change lambda(Y_i)=(min(gamma_{i-1},eta_i)+o(1))ell. Choose fixed eta_i<1-gamma_i, and product budget of section 5 at each tier. All individual meshes have union shadows o(X); their finite combined union is o(X). Each tier can select its own upper cutoff Z_i^* by (14) for the SAME actual full forest. The target bands [Y_i,Z_i^-) now cover one continuous subexponential spectrum [Y_1,Z_m^-) with NO gaps. Summing (15) yields the joint necessary transport inequality
+
+    D_[Y_1,Z_m^-)
+       <= o(NX) + C sum_{i=1}^m (Z_i^++1)(t/ell) sum_tags n_(V,Y_i)
+                + sum_{i:gamma_i>1/2} D_dense,[Y_i,Z_i^*].
+
+For gamma_i<=1/2 the corresponding dense term is absent. All n_(V,Y_i) count actual elementary nonbase events, not hypothetical independent histories. Under complete collapse the complementary current outside this continuous spectrum plus the displayed middle-event toll and dense terms must be >=(1/2-o(1))NX. This makes the inter-tier connection explicit, but the lower-count tolls are cumulative and need not be small in actual distance units. The inequality is not a global contraction.
+
+The geometric endpoint estimate itself does not depend on the subexponential regime: for any mesh of integer log cutoffs j and any K_j<=Kmax, its mean upper-interruption toll is O(Kmax D/|J|) by (13). For a polynomial log-cutoff mesh [alpha L, alpha' L] with fixed 0<alpha<alpha'<1/2 and Kmax=O(ell), the mean is o(NX). Thus endpoint costs are not the obstruction to concatenating short polynomial blocks. The missing estimate is the full-edge current within such blocks, not their boundary remainder. This last observation does NOT extend the full-shadow theorem to polynomial cutoffs.
+
 ## 8. Dense discovery first-passage bounds at the higher subexponential scales
 
 For gamma>1/2 choose the previous A=L^(1-epsilon), 0<epsilon<1-gamma, u in [cL^gamma,L^gamma], and g0<gamma fixed in the tilt (4). Choose eta<min(1-gamma,gamma) as above. Let
