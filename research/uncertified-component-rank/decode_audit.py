@@ -6,11 +6,11 @@ from collections import Counter, defaultdict
 from fractions import Fraction
 from heapq import heappop, heappush
 from itertools import combinations
-from math import expm1, fsum, log, log1p, sqrt
+from math import comb, expm1, fsum, log, log1p, sqrt
 from random import Random
 import json
 
-from rank_audit import Components, compressed, full_slab, sink
+from rank_audit import Components, compressed, full_slab, occupancy, sink
 
 
 def reverse(y, word):
@@ -228,6 +228,82 @@ def kernel_control():
                 row0=str(sum(kernel[0,b] for b in terminals)))
 
 
+
+def optimal_and_seed_counts(tree, marks, X, S, w):
+    """Full-rank oracles on an actual mark set, independent of arithmetic word edits."""
+    roots, data = tree.roots, tree.data
+    count = [int(x in marks) for x in roots]
+    optimal = 0
+    for light, heavy, *_ in tree.nodes:
+        k = count[light]
+        count.append(k + count[heavy])
+        if not (k and count[heavy]):
+            continue
+        if tree.size[light] > S:
+            optimal += 1
+        else:
+            checks = min(tree.size[heavy], k * X)
+            chosen = tree.order[tree.tin[heavy]:tree.tin[heavy]+checks]
+            optimal += int(any(roots[i] in marks for i in chosen))
+    old, arrivals, _ = occupancy(data, w, marks)
+    return optimal, len(old & {y for _, _, y, _ in arrivals})
+
+
+def residence_sizes(data, w):
+    mass = {x:1 for x in data["initial"]}
+    early = None
+    incoming = Counter()
+    for p, group in data["stages"]:
+        if p > w and early is None:
+            early = mass.copy()
+        for x, y, _ in group:
+            m = mass.pop(x)
+            mass[y] = mass.get(y, 0) + m
+            if p > w:
+                incoming[y] += m
+    return (mass if early is None else early), incoming
+
+
+def optimal_expectation(tree, H, X, S):
+    rho = Fraction(H-1,H)
+    missed = Fraction(0)
+    for light, heavy, *_ in tree.nodes:
+        a, b = tree.size[light], tree.size[heavy]
+        if a > S:
+            continue
+        missed += sum(comb(a,k)*Fraction(1,H)**k*rho**(a-k)
+                      * (rho**min(b,k*X)-rho**b) for k in range(1,a+1))
+    return missed
+
+
+def arithmetic_ingress(tree, H, eta, w):
+    lower = H / log(tree.data["R"])**eta
+    upper = H * log(tree.data["R"])**eta
+    n = tree.N
+    clipped = flux = pcost = true_rank = 0.0
+    bighit = lambda m: -expm1(m * log1p(-1/H))
+    for left, right, _, _, stationary in tree.nodes:
+        a, b = tree.size[left], tree.size[right]
+        rank = bighit(a) * bighit(b) * H/n
+        true_rank += rank
+        if b >= lower and a <= upper:
+            clipped += (min(H,a)/n)*(min(H,b)/H)
+        if stationary and a <= H <= b:
+            flux += a/n
+            pcost += rank
+    endpoint = fsum(m/H+expm1(m*log1p(-1/H)) for m in tree.data["mass"].values())*H/n
+    assert abs(true_rank-endpoint)<1e-10
+    c0 = -expm1(-1)
+    assert c0*c0*clipped<=true_rank+1e-12
+    assert true_rank<=clipped+lower/H+H/(int(upper)+1)+1e-12
+    assert c0*c0*flux<=pcost+1e-12 and pcost<=flux+1e-12
+    seed, incoming = residence_sizes(tree.data,w)
+    seed_cost = fsum(bighit(s)*bighit(incoming[y]) for y,s in seed.items())*H/n
+    return dict(H=round(H,8),eta=eta,J=round(clipped,10),D=round(true_rank,10),
+                stationary_flux=round(flux,10),stationary_rank=round(pcost,10),
+                seed_rank=round(seed_cost,10))
+
+
 def exact(R,H,T,U,X,S):
     data=full_slab(R,True); tree=MergeTree(data)
     table,checks=tree.prepare(X,S)
@@ -238,13 +314,19 @@ def exact(R,H,T,U,X,S):
         old,_=compressed(data,3,T,U,1,marks)
         total,covered,_=tree.marked_test(marks,table)
         assert total==old["D"]
+        optimal,direct_seed=optimal_and_seed_counts(tree,marks,X,S,3)
         wt=(H-1)**(N-len(marks))
-        for key,value in dict(D=total,D_list=covered,P_star=old["P_star"],
+        for key,value in dict(D=total,D_list=covered,D_optimal=optimal,seed_rank=direct_seed,P_star=old["P_star"],
                               Z_unc=old["Z_unc"],artificial=old["artificial"]).items():
             sums[key]+=wt*value
     means={k:Fraction(v,denom) for k,v in sums.items()}
     predicted=sum(Fraction(m,H)-1+Fraction(H-1,H)**m for m in data["mass"].values())
     assert means["D"]==predicted
+    assert means["D"]-means["D_optimal"]==optimal_expectation(tree,H,X,S)
+    assert means["D_optimal"]>=means["D_list"]
+    rho=Fraction(H-1,H)
+    seeds,incoming=residence_sizes(data,3)
+    assert means["seed_rank"]==sum((1-rho**m)*(1-rho**incoming[y]) for y,m in seeds.items())
     sharper=checks["heavy_nodes"]+Fraction(checks["light_incidences"]*X,H**2)
     assert means["D_list"]<=sharper
     return dict(R=R,H=H,X=X,S=S,mark_subsets=1<<N,checks=checks,
@@ -291,7 +373,7 @@ def run(R):
                 exact_d=round(exact_d,10),sample_d=round(fsum(ds)/256*H/N,10),
                 sample_normalized_Z=round(mu*H/N,10),
                 se_normalized_Z=round(sqrt(fsum((v-mu)**2 for v in zs)/(256*255))*H/N,10),
-                total_Z=sum(zs),arithmetic=allmarks["checks"],
+                total_Z=sum(zs),ingress=[arithmetic_ingress(tree,h,0.1,w) for h in (H,7)],arithmetic=allmarks["checks"],
                 physical_counterexample=allmarks["large_carry_example"],
                 repeated_edge=allmarks["reused_edge_example"],root_decodes=decoded,
                 heavy_lists=dict(H=7,X=5,S=40,seed=819+R,D=d,D_list=covered,
