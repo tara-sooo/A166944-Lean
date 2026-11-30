@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from fractions import Fraction
 from heapq import heappop, heappush
 from itertools import combinations
-from math import comb, expm1, fsum, log, log1p, sqrt
+from math import comb, expm1, fsum, log, log1p, prod, sqrt
 from random import Random
 import json
 
@@ -343,6 +343,59 @@ def sparse_sample(roots,H,rng):
         ans.add(roots[i])
 
 
+
+def periodic_and_crt_checks(data):
+    observed = {}
+    for w in (5,7,11):
+        primes = [q for q in range(3,w+1,2) if data["cal"].least(q)==q]
+        period = 4*prod(primes)
+        parent = {x:y for p,rows in data["stages"] if p<=w for x,y,_ in rows}
+        shifts = {}
+        repeats = 0
+        for a in data["initial"]:
+            y=a
+            while y in parent:
+                y=parent[y]
+            key=a%period
+            if key in shifts:
+                repeats+=1
+                assert shifts[key]==a-y
+            shifts[key]=a-y
+        observed[w]=dict(period=period,repeated_phase_checks=repeats)
+    under = Counter()
+    over = Counter()
+    groups = defaultdict(set)
+    for _, rows in data["stages"]:
+        for _, _, events in rows:
+            seq=[e for e in events if e[0]>3]
+            for m in (2,3):
+                for start in range(len(seq)-m+1):
+                    block=seq[start:start+m]
+                    labels=tuple(e[0] for e in block)
+                    if len(set(labels))!=m or len({q.bit_length() for q in labels})!=1:
+                        continue
+                    offsets=[0]
+                    for left,right in zip(block,block[1:]):
+                        gap=left[1]+left[3]-right[5]
+                        assert gap in (0,2,4)
+                        offsets.append(offsets[-1]+right[0]-1+gap+right[3]-left[3])
+                    residue,modulus=0,2
+                    for q,offset in zip(labels,offsets):
+                        residue+=modulus*((offset-residue)*pow(modulus,-1,q)%q)
+                        modulus*=q
+                    first=block[0][1]
+                    assert first%modulus==residue
+                    if modulus//2<=data["R"]:
+                        groups[modulus,residue].add(first)
+                        under[m]+=1
+                    else:
+                        over[m]+=1
+    for (modulus,residue),values in groups.items():
+        assert len(values)<=1+(2*data["R"]-residue)//modulus
+    return dict(periodic_shifts=observed,crt_windows_within_R=dict(under),
+                crt_windows_over_R=dict(over),bounded_modulus_classes=len(groups))
+
+
 def run(R):
     data=full_slab(R)
     roots=data["initial"]; N=len(roots); H=log(R)**2.9
@@ -373,7 +426,9 @@ def run(R):
                 exact_d=round(exact_d,10),sample_d=round(fsum(ds)/256*H/N,10),
                 sample_normalized_Z=round(mu*H/N,10),
                 se_normalized_Z=round(sqrt(fsum((v-mu)**2 for v in zs)/(256*255))*H/N,10),
-                total_Z=sum(zs),ingress=[arithmetic_ingress(tree,h,0.1,w) for h in (H,7)],arithmetic=allmarks["checks"],
+                total_Z=sum(zs),max_heavy_child=max((tree.size[b] for _,b,*_ in tree.nodes),default=0),
+                max_endpoint_mass=max(data["mass"].values()),finite_arithmetic=periodic_and_crt_checks(data),
+                ingress=[arithmetic_ingress(tree,h,0.1,w) for h in (H,7)],arithmetic=allmarks["checks"],
                 physical_counterexample=allmarks["large_carry_example"],
                 repeated_edge=allmarks["reused_edge_example"],root_decodes=decoded,
                 heavy_lists=dict(H=7,X=5,S=40,seed=819+R,D=d,D_list=covered,
