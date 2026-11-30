@@ -1,0 +1,157 @@
+[
+  {
+    "X": 60000,
+    "V": 11,
+    "Y": 67,
+    "limit": 20,
+    "slack": 1,
+    "cnt": {
+      "smallStop": 1498,
+      "medium": 4499,
+      "conductor": 3702,
+      "veto": 0,
+      "firstHigh": 1112,
+      "secondHigh": 104,
+      "regularPair": 104,
+      "regularSingle": 197
+    },
+    "maxProduct": 66,
+    "maxLowDrift": 12,
+    "nontrivial": 0,
+    "example": {
+      "a": 12372,
+      "s": 12372,
+      "p": 89,
+      "y": 12282,
+      "q": 71,
+      "P": 6,
+      "L": 0,
+      "lowD": 0,
+      "W": 3.2345263277862317,
+      "discoveries": []
+    }
+  },
+  {
+    "X": 240000,
+    "V": 17,
+    "Y": 101,
+    "limit": 100,
+    "slack": 1,
+    "cnt": {
+      "smallStop": 7259,
+      "medium": 19556,
+      "conductor": 11276,
+      "veto": 0,
+      "firstHigh": 6166,
+      "secondHigh": 937,
+      "regularPair": 937,
+      "regularSingle": 972
+    },
+    "maxProduct": 546,
+    "maxLowDrift": 48,
+    "nontrivial": 483,
+    "example": {
+      "a": 18210,
+      "s": 18210,
+      "p": 131,
+      "y": 18078,
+      "q": 101,
+      "P": 6,
+      "L": 0,
+      "lowD": 0,
+      "W": 5.037666018644942,
+      "discoveries": []
+    }
+  },
+  {
+    "X": 960000,
+    "V": 17,
+    "Y": 251,
+    "limit": 500,
+    "slack": 1,
+    "cnt": {
+      "smallStop": 25862,
+      "medium": 105970,
+      "conductor": 24396,
+      "veto": 0,
+      "firstHigh": 15253,
+      "secondHigh": 1495,
+      "regularPair": 1495,
+      "regularSingle": 2277
+    },
+    "maxProduct": 2730,
+    "maxLowDrift": 114,
+    "nontrivial": 993,
+    "example": {
+      "a": 151842,
+      "s": 151842,
+      "p": 317,
+      "y": 151518,
+      "q": 277,
+      "P": 30,
+      "L": 6,
+      "lowD": 6,
+      "W": 4.698161703500452,
+      "discoveries": [
+        5
+      ]
+    }
+  },
+  {
+    "X": 240000,
+    "V": 13,
+    "Y": 101,
+    "limit": 1,
+    "slack": 0.01,
+    "cnt": {
+      "smallStop": 0,
+      "medium": 0,
+      "conductor": 8000,
+      "veto": 32000,
+      "firstHigh": 0,
+      "secondHigh": 0,
+      "regularPair": 0,
+      "regularSingle": 0
+    },
+    "maxProduct": 0,
+    "maxLowDrift": 0,
+    "nontrivial": 0,
+    "example": null
+  },
+  {
+    "X": 960000,
+    "V": 13,
+    "Y": 251,
+    "limit": 10000,
+    "slack": 1,
+    "cnt": {
+      "smallStop": 26294,
+      "medium": 129615,
+      "conductor": 0,
+      "veto": 0,
+      "firstHigh": 15565,
+      "secondHigh": 1622,
+      "regularPair": 1622,
+      "regularSingle": 2469
+    },
+    "maxProduct": 30030,
+    "maxLowDrift": 114,
+    "nontrivial": 1131,
+    "example": {
+      "a": 95478,
+      "s": 95478,
+      "p": 307,
+      "y": 95130,
+      "q": 251,
+      "P": 4290,
+      "L": 42,
+      "lowD": 42,
+      "W": 6.784818611901456,
+      "discoveries": [
+        13,
+        11,
+        5
+      ]
+    }
+  }
+]
