@@ -33,7 +33,7 @@ function crt(B,M,H,k,h){
 }
 function slab(X,V,Y,Z,R,k,h){
  const N=X/6+1,w=Math.floor(Math.sqrt(8*X)),spf=new Int32Array(X+2);
- for(let i=2;i<=X+1;i++)if(!spf[i]){spf[i]=i;if(i*i<=X+1)for(let j=i*i;j<=X+1;j+=i)spf[j]=i}
+ for(let i=2;i<=X+1;i++)if(!spf[i]){spf[i]=i;if(i*i<=X+1)for(let j=i*i;j<=X+1;j+=i)if(!spf[j])spf[j]=i}
  const p=new Int32Array(N),edge=new Int32Array(N),lo=new Int32Array(N),link=new Int32Array(N),len=new Int32Array(N),run=new Float64Array(N),end=new Int32Array(N),ok=new Uint8Array(N),diff=new Int32Array(N+1);
  const H=k*(Z+1+R),A=4*(Math.sqrt(R)+1)*Math.log(R+2);
  let starts=0,sparse=0,dense=0,repeated=0,maxLen=0,maxRun=0,maxBlock=0,maxS=0,checks=0,example=null;
