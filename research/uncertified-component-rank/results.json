@@ -1,0 +1,710 @@
+{
+  "exact": {
+    "H": 5,
+    "R": 66,
+    "all_marks": {
+      "A": 8,
+      "D": 8,
+      "D_w": 0,
+      "P_star": 0,
+      "Z_after_dynamic": 8,
+      "Z_unc": 8,
+      "added_rank": 0,
+      "artificial": 2,
+      "birth_tokens": 21,
+      "checks": {
+        "double_identities": 6
+      },
+      "dynamic_links": 0,
+      "dynamic_only_vertices": 0,
+      "graph_components": 11,
+      "large_carry_example": null,
+      "paid_links": 0,
+      "quiet_vertices": 4,
+      "remaining_rank": 10,
+      "reused_edge_example": null,
+      "sinks": 13
+    },
+    "expected": {
+      "D": "2048/3125",
+      "P_star": "0",
+      "Z_unc": "2048/3125",
+      "artificial": "14/125",
+      "far": "1423/3125",
+      "short": "1/5"
+    },
+    "mark_subsets": 4096,
+    "roots": 12
+  },
+  "slabs": [
+    {
+      "J": 1,
+      "N": 1001,
+      "R": 6000,
+      "T": 23,
+      "U": 7,
+      "all_mark_graph": {
+        "A": 507,
+        "D": 907,
+        "D_w": 400,
+        "P_star": 33,
+        "Z_after_dynamic": 473,
+        "Z_unc": 474,
+        "added_rank": 1,
+        "artificial": 91,
+        "birth_tokens": 1111,
+        "checks": {
+          "bounded_carry_visits": 19,
+          "double_identities": 712
+        },
+        "dynamic_links": 1,
+        "dynamic_only_vertices": 5,
+        "graph_components": 513,
+        "large_carry_example": {
+          "M": 11774,
+          "M_previous": 11802,
+          "birth": 11898,
+          "clock": -5827,
+          "e": 5,
+          "end": 11700,
+          "g": 0,
+          "j_previous": 10,
+          "least_source_factor": 3,
+          "p": 73,
+          "previous": 7,
+          "previous_clock": -5829,
+          "q": 29,
+          "source": 11804,
+          "terminal_j": 2,
+          "wait": 2
+        },
+        "paid_links": 33,
+        "quiet_vertices": 159,
+        "remaining_rank": 564,
+        "reused_edge_example": {
+          "edge": [
+            [
+              11,
+              11198
+            ],
+            [
+              31,
+              11160
+            ]
+          ],
+          "first": [
+            43,
+            11310,
+            -5544,
+            -5518
+          ],
+          "second": [
+            47,
+            11328,
+            -5544,
+            -5518
+          ]
+        },
+        "sinks": 604
+      },
+      "clock_checks": {
+        "independent_clock_paths": 910,
+        "macro_paths": 910,
+        "moving_events": 3516
+      },
+      "final_sinks": 94,
+      "fine_max_degree": 9,
+      "fine_vertices": 2072,
+      "full_ports": 69,
+      "trials": [
+        {
+          "A": 95,
+          "D": 110,
+          "D_w": 15,
+          "H": 7,
+          "P_star": 12,
+          "Z_after_dynamic": 83,
+          "Z_unc": 83,
+          "added_rank": 0,
+          "artificial": 39,
+          "birth_tokens": 343,
+          "checks": {
+            "bounded_carry_visits": 11,
+            "double_identities": 374
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 3,
+          "graph_components": 209,
+          "marks": 168,
+          "paid_links": 12,
+          "quiet_vertices": 98,
+          "remaining_rank": 122,
+          "seed": 6819,
+          "short_rank": [
+            {
+              "far": 87,
+              "radius": 2,
+              "short": 23
+            },
+            {
+              "far": 55,
+              "radius": 4,
+              "short": 55
+            }
+          ],
+          "sinks": 248
+        },
+        {
+          "A": 14,
+          "D": 16,
+          "D_w": 2,
+          "H": 32,
+          "P_star": 2,
+          "Z_after_dynamic": 12,
+          "Z_unc": 12,
+          "added_rank": 0,
+          "artificial": 11,
+          "birth_tokens": 97,
+          "checks": {
+            "bounded_carry_visits": 8,
+            "double_identities": 139
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 2,
+          "graph_components": 72,
+          "marks": 43,
+          "paid_links": 2,
+          "quiet_vertices": 45,
+          "remaining_rank": 23,
+          "seed": 6819,
+          "short_rank": [
+            {
+              "far": 13,
+              "radius": 2,
+              "short": 3
+            },
+            {
+              "far": 9,
+              "radius": 4,
+              "short": 7
+            }
+          ],
+          "sinks": 83
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 530.3170416,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 0,
+          "birth_tokens": 4,
+          "checks": {},
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 0,
+          "graph_components": 4,
+          "marks": 2,
+          "paid_links": 0,
+          "quiet_vertices": 2,
+          "remaining_rank": 0,
+          "seed": 6819,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 4
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 530.3170416,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 0,
+          "birth_tokens": 7,
+          "checks": {
+            "bounded_carry_visits": 2,
+            "double_identities": 13
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 1,
+          "graph_components": 7,
+          "marks": 3,
+          "paid_links": 0,
+          "quiet_vertices": 6,
+          "remaining_rank": 0,
+          "seed": 7031,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 7
+        }
+      ],
+      "w": 5,
+      "z": 109
+    },
+    {
+      "J": 1,
+      "N": 4001,
+      "R": 24000,
+      "T": 23,
+      "U": 7,
+      "all_mark_graph": {
+        "A": 2126,
+        "D": 3726,
+        "D_w": 1600,
+        "P_star": 155,
+        "Z_after_dynamic": 1966,
+        "Z_unc": 1971,
+        "added_rank": 5,
+        "artificial": 432,
+        "birth_tokens": 4529,
+        "checks": {
+          "bounded_carry_visits": 90,
+          "double_identities": 3238
+        },
+        "dynamic_links": 5,
+        "dynamic_only_vertices": 28,
+        "graph_components": 1971,
+        "large_carry_example": {
+          "M": 35742,
+          "M_previous": 35776,
+          "birth": 37242,
+          "clock": -17242,
+          "e": 21,
+          "end": 35280,
+          "g": 0,
+          "j_previous": 49,
+          "least_source_factor": 7,
+          "p": 167,
+          "previous": 13,
+          "previous_clock": -17249,
+          "q": 37,
+          "source": 35778,
+          "terminal_j": 17,
+          "wait": 7
+        },
+        "paid_links": 155,
+        "quiet_vertices": 749,
+        "remaining_rank": 2398,
+        "reused_edge_example": {
+          "edge": [
+            [
+              7,
+              36246
+            ],
+            [
+              31,
+              36208
+            ]
+          ],
+          "first": [
+            31,
+            36300,
+            -18074,
+            -18071
+          ],
+          "second": [
+            37,
+            36372,
+            -18074,
+            -18071
+          ]
+        },
+        "sinks": 2403
+      },
+      "clock_checks": {
+        "independent_clock_paths": 20,
+        "macro_paths": 3728,
+        "moving_events": 14873
+      },
+      "final_sinks": 275,
+      "fine_max_degree": 8,
+      "fine_vertices": 8332,
+      "full_ports": 312,
+      "trials": [
+        {
+          "A": 370,
+          "D": 402,
+          "D_w": 32,
+          "H": 7,
+          "P_star": 56,
+          "Z_after_dynamic": 312,
+          "Z_unc": 314,
+          "added_rank": 2,
+          "artificial": 145,
+          "birth_tokens": 1290,
+          "checks": {
+            "bounded_carry_visits": 43,
+            "double_identities": 1563
+          },
+          "dynamic_links": 2,
+          "dynamic_only_vertices": 14,
+          "graph_components": 775,
+          "marks": 557,
+          "paid_links": 56,
+          "quiet_vertices": 444,
+          "remaining_rank": 457,
+          "seed": 24819,
+          "short_rank": [
+            {
+              "far": 354,
+              "radius": 2,
+              "short": 48
+            },
+            {
+              "far": 230,
+              "radius": 4,
+              "short": 172
+            }
+          ],
+          "sinks": 920
+        },
+        {
+          "A": 49,
+          "D": 51,
+          "D_w": 2,
+          "H": 32,
+          "P_star": 13,
+          "Z_after_dynamic": 36,
+          "Z_unc": 36,
+          "added_rank": 0,
+          "artificial": 37,
+          "birth_tokens": 352,
+          "checks": {
+            "bounded_carry_visits": 18,
+            "double_identities": 596
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 6,
+          "graph_components": 266,
+          "marks": 123,
+          "paid_links": 14,
+          "quiet_vertices": 191,
+          "remaining_rank": 73,
+          "seed": 24819,
+          "short_rank": [
+            {
+              "far": 49,
+              "radius": 2,
+              "short": 2
+            },
+            {
+              "far": 44,
+              "radius": 4,
+              "short": 7
+            }
+          ],
+          "sinks": 303
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 814.2563574,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 1,
+          "birth_tokens": 19,
+          "checks": {
+            "double_identities": 50
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 0,
+          "graph_components": 18,
+          "marks": 6,
+          "paid_links": 0,
+          "quiet_vertices": 11,
+          "remaining_rank": 1,
+          "seed": 24819,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 19
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 814.2563574,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 0,
+          "birth_tokens": 9,
+          "checks": {
+            "double_identities": 4
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 0,
+          "graph_components": 9,
+          "marks": 4,
+          "paid_links": 0,
+          "quiet_vertices": 2,
+          "remaining_rank": 0,
+          "seed": 25031,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 9
+        }
+      ],
+      "w": 5,
+      "z": 219
+    },
+    {
+      "J": 1,
+      "N": 16001,
+      "R": 96000,
+      "T": 23,
+      "U": 7,
+      "all_mark_graph": {
+        "A": 8686,
+        "D": 15086,
+        "D_w": 6400,
+        "P_star": 877,
+        "Z_after_dynamic": 7777,
+        "Z_unc": 7809,
+        "added_rank": 32,
+        "artificial": 1900,
+        "birth_tokens": 18295,
+        "checks": {
+          "bounded_carry_visits": 513,
+          "double_identities": 15683
+        },
+        "dynamic_links": 32,
+        "dynamic_only_vertices": 107,
+        "graph_components": 7709,
+        "large_carry_example": {
+          "M": 173958,
+          "M_previous": 174034,
+          "birth": 176400,
+          "clock": -85320,
+          "e": 9,
+          "end": 173430,
+          "g": 0,
+          "j_previous": 242,
+          "least_source_factor": 5,
+          "p": 419,
+          "previous": 7,
+          "previous_clock": -85321,
+          "q": 79,
+          "source": 174036,
+          "terminal_j": 21,
+          "wait": 1
+        },
+        "paid_links": 881,
+        "quiet_vertices": 3227,
+        "remaining_rank": 9677,
+        "reused_edge_example": {
+          "edge": [
+            [
+              13,
+              113464
+            ],
+            [
+              23,
+              113436
+            ]
+          ],
+          "first": [
+            23,
+            113550,
+            -56665,
+            -56647
+          ],
+          "second": [
+            29,
+            113592,
+            -56665,
+            -56647
+          ]
+        },
+        "sinks": 9609
+      },
+      "clock_checks": {
+        "independent_clock_paths": 90,
+        "macro_paths": 15094,
+        "moving_events": 65306
+      },
+      "final_sinks": 915,
+      "fine_max_degree": 8,
+      "fine_vertices": 33671,
+      "full_ports": 1668,
+      "trials": [
+        {
+          "A": 1562,
+          "D": 1690,
+          "D_w": 128,
+          "H": 7,
+          "P_star": 319,
+          "Z_after_dynamic": 1235,
+          "Z_unc": 1243,
+          "added_rank": 8,
+          "artificial": 761,
+          "birth_tokens": 5192,
+          "checks": {
+            "bounded_carry_visits": 277,
+            "double_identities": 7813
+          },
+          "dynamic_links": 8,
+          "dynamic_only_vertices": 69,
+          "graph_components": 2869,
+          "marks": 2261,
+          "paid_links": 322,
+          "quiet_vertices": 1973,
+          "remaining_rank": 1996,
+          "seed": 96819,
+          "short_rank": [],
+          "sinks": 3630
+        },
+        {
+          "A": 230,
+          "D": 235,
+          "D_w": 5,
+          "H": 32,
+          "P_star": 71,
+          "Z_after_dynamic": 159,
+          "Z_unc": 159,
+          "added_rank": 0,
+          "artificial": 163,
+          "birth_tokens": 1456,
+          "checks": {
+            "bounded_carry_visits": 121,
+            "double_identities": 2950
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 38,
+          "graph_components": 1063,
+          "marks": 500,
+          "paid_links": 73,
+          "quiet_vertices": 979,
+          "remaining_rank": 322,
+          "seed": 96819,
+          "short_rank": [],
+          "sinks": 1226
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 1182.945838,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 0,
+          "birth_tokens": 48,
+          "checks": {
+            "bounded_carry_visits": 1,
+            "double_identities": 93
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 0,
+          "graph_components": 48,
+          "marks": 15,
+          "paid_links": 0,
+          "quiet_vertices": 39,
+          "remaining_rank": 0,
+          "seed": 96819,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 48
+        },
+        {
+          "A": 0,
+          "D": 0,
+          "D_w": 0,
+          "H": 1182.945838,
+          "P_star": 0,
+          "Z_after_dynamic": 0,
+          "Z_unc": 0,
+          "added_rank": 0,
+          "artificial": 0,
+          "birth_tokens": 40,
+          "checks": {
+            "bounded_carry_visits": 9,
+            "double_identities": 127
+          },
+          "dynamic_links": 0,
+          "dynamic_only_vertices": 4,
+          "graph_components": 40,
+          "marks": 13,
+          "paid_links": 0,
+          "quiet_vertices": 48,
+          "remaining_rank": 0,
+          "seed": 97031,
+          "short_rank": [
+            {
+              "far": 0,
+              "radius": 2,
+              "short": 0
+            },
+            {
+              "far": 0,
+              "radius": 4,
+              "short": 0
+            }
+          ],
+          "sinks": 40
+        }
+      ],
+      "w": 5,
+      "z": 438
+    }
+  ]
+}
