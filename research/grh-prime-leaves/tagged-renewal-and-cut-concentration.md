@@ -1,0 +1,84 @@
+# GRH lane V — first-passage cut energy and an actual tagged renewal law
+2026-12-01 JST. Paper-level arguments, not Lean checked. Dirichlet GRH only. No claim of literature novelty or twin-prime proof. Continues lane IV, commit 59a40ae661c3a0442df445ba59f3520f2eaf447c. Sources: S1,S2 below. Two complementary advances: (A) quantify the long-range mergers that finite twins would force, (B) use GRH with a phase-observable Fourier sieve to prove finite-dimensional first-passage laws on the actual prime tags (not an independent reseeding model).
+
+## 1. Exact cut flux and first-merger energy
+Use the lane I clock-reset F on positive multiples of 6, with twin-to-zero edges removed; p(B)=min(lpf(B-1),lpf(B+1)), d(q)=q-1 or q+1 for q=1 or 5 mod6. Restrict vertices to B<=2X. For any finite tag set C, let m(B) be the number of original tags whose actual path visits B. In decreasing order, m(B)=1_C(B)+sum_{A:F(A)=B}m(A). Roots have no outgoing edge. For a cut t let J(t) count non-root edges F(B)<t<=B, W(t)=sum of their m(B), E(t)=sum of their m(B)(m(B)-1), and R(t), R2(t) sum root masses and their ordered-pair counts at roots >=t. Then
+    W(t)+R(t)=# {B in C:B>=t}.
+    E(t)+R2(t)=sum_{B>=t} [m(B)(m(B)-1)-sum_{A:F(A)=B}m(A)(m(A)-1)].
+The summand is nonnegative, counts ordered pairs first merging at B (including a tag born there), and telescopes. Proof: each tag above t either ends at a root above t or crosses exactly one edge; a pair that first merges above t stays merged and contributes once to a common crossing or a root. Also W(t)^2<=J(t)(E(t)+W(t)). These are exact identities, not assumptions about distribution of occupied edges.
+
+## 2. Average capacity of a cut
+Take t in [X,5X/4]; only sources B in [X,2X] can contribute. For a dyadic label band Q<=q<2Q, q<=sqrt(2X+1) on non-root edges. A fixed prime q imposes one of two pins B=+/-1 mod q; B=0 mod6. Both B+/-1 have no prime factor below q. Sieve on the resulting AP mod 6q through min(q/2,X^delta) with a sufficiently small fixed delta, level X^a (e.g. a=1/8 with delta sufficiently small). For large q the free AP length is >>sqrt X, local density two residues, and log of cutoff is comparable to log q. Upper fundamental lemma gives O(X/(q(log q)^2)) sources, uniformly; small fixed q are absorbed. Prime counting and summing yield O(X/(log Q)^3) sources in the band (for Q>=5). Each edge crosses an interval of length <=2Q+1. Thus
+    integral_{X}^{5X/4} J_Q(t) dt << X Q/(log Q)^3.
+Summing dyadic Q<=sqrt(2X+1) gives average J(t) << sqrt X/(log X)^3. The same bound for discrete lattice cuts follows by counting at most d(q)/6+1 cut indices. A fixed positive fraction of cuts has J(t)<=C sqrt X/log^3 X by Markov.
+
+## 3. Long-distance mergers forced by finite twins
+Use lane II polynomial five-form prime-sided seeds C* in [3X/2,2X] (fixed small z=X^delta), N=|C*| as order X/log^5 X under GRH. One may discard o(N) non-leaves. If twins finite, for sufficiently large X all tags cross every cut under consideration, R(t)=0. At the good cuts,
+    E(t) >= N^2/J(t)-N >> X^(3/2)/log^7 X.
+At least N/2 tags travel on edges of mass >=N/(2J(t)) >> sqrt X/log^2 X, since lighter edges carry at most N/2 total. For any interval of length R>=X^(1/4) within the seed slab, the five-form rough integer upper sieve (no prime condition needed) gives O(R/log^5 X), choosing delta small enough for this length. Consequently the number of ordered distinct seed pairs of separation <=R is O(N R/log^5 X). Set R=c sqrt X log^3 X with sufficiently small fixed c. At most half the lower bound for E(t) can come from such near pairs. Thus at each good cut at least
+    >> X^(3/2)/log^7 X
+ordered pairs of true prime tags already merged at a positive vertex >=t, with initial separation >=c sqrt X log^3 X. At least one path of each pair must have travelled that far before first merging, hence at least >>log^3 X individual non-root firings (all jumps <=sqrt(2X+1)+1). This uses the actual tag flow and not an independent-seed assumption. It is a necessary consequence of finite twins, not a bound ruling those mergers out.
+
+## 4. Large-conductor Fourier sieve for phase-dependent shifts
+A new population is used for the exact renewal law. Fix 1/2<theta<1, 0<a0<b0<=1, 0<rho<1, 0<eta<(1-rho)/2. Take
+    z=exp(log^theta X), U=rho log X, P=prod_{r<=U prime}r=X^(rho+o(1)),
+    D=X^eta, W=z^(a0/2).
+Let I be a macroscopic subinterval of [X,2X], length H comparable to X. Prescribe q1 prime in [z^a0,z^b0]. C_q consists of B=12 mod30 in I, B=-1 mod q1, B-1 prime, and all B+j for -2<=j<=2 free of primes 7<=r<=z except the forced q1 on B+1. q1>U and q1<=z, so p(B)=q1, and B is non-twin. Initial admissible phases A modulo P satisfy B=12 mod30 and avoid 0,+/-1,+/-2 mod r for 7<=r<=U. |A| as order P/(log U)^5. Fix p=B-1 as the prime variable. The prime is in the reduced residues modulo every modulus used below, since all its prime factors exceed the constituent modulus primes for large X.
+
+For a modulus M<=X^C and function g on its reduced residues, GRH and normalized character Fourier expansion yield
+    sum_{p in I-1 prime} log p g(p mod M)
+      = H/phi(M) sum g + O_C(sqrt X log^2 X ||g_hat||_1),
+    ||g_hat||_1 <= (sum |g|^2)^(1/2).
+This follows from the uniform twisted prime sum (S1), removing prime powers, Parseval and Cauchy-Schwarz. It is the number of supported residues to the power 1/2, not the number itself, in the error. In the applications here g depends on phase a in A, has weight 0<=f(a)<=1, and outside P has prescribed residues at forced primes and at most C_k^omega(d) CRT residues from d, with squarefree d<=D. Thus ||g_hat||_1<=sqrt(P) C_k^(omega(d)/2). Summing with universal fundamental-lemma weights |lambda_d^+/-|<=1 gives remainder
+    O_k(X^(1/2+rho/2+eta+o(1)))=O(X^(1-c))
+for fixed parameters and fixed k. The local density at unforced r>U has form nu_r(a)/(r-1), 0<=nu_r<=C_k, and is uniformly of bounded sieve dimension. The fundamental lemma (S2, Thm 3.6(a), universal weights for bounded dimension) has relative error o(1), since log D/log z -> infinity. It applies to each phase's main Euler product with the SAME sieve weights; multiplying by f(a) and summing phase main terms is valid even for an arbitrary phase family. This step does not rely on a free integer variable of length H/(Pq1d) being large per phase.
+For C_q (no extra history), the prime-weighted main term for f is
+    H/(phi(P)(q1-1)) * sum_{a in A} f(a) *
+      prod_{U<r<=z,r!=q1}(1-4/(r-1)).
+Removing log p weights (log p=log X+O(1)) gives |C_q| as order H/(q1 log X (log z)^4), uniformly q1. Moreover the normalized phase distribution converges in total variation to uniform on A: the estimate is uniform over all f in [0,1], with an additive o(|C_q|) error. This covers P=X^(rho+o(1)) for ANY rho<1, in particular rho>1/2, beyond single-residue GRH main-term dominance. It is an aggregate law, not pointwise prime equidistribution in tiny residue classes.
+
+## 5. Exact phase-history representation
+Compress every maximal <=U low run; as in lanes II-IV, the least eligible label on a canonical residue s in [0,P) divisible by 6 yields a step <=s (q<=s+1, equality q=s+1 has d=q-1=s). Low runs stop at a phase without small labels and have displacement <P, completely determined by phase. Fire q1, compress, and repeat; let Q_j be the high label at the j-th macro vertex, with Q_1=q1. For a fixed history h of k firings (q1 fixed, all other Q_j in (U,W]) and one choice of actual divisible side for each, the successive high vertices are exactly B-D_j(a), D_1=0, each D_j determined by initial phase a and ordered labels. All displacements increase by at least U-1 per macro step. For fixed k, D_j<=k(P+z+1)=o(X), so positive vertices and no root termination in the bounded history. The last endpoint after firing and compression is also positive and high (it may be a twin root, whose label is then >W).
+On each phase the history is equivalent to:
+* initial C_q roughness and prime condition;
+* one residue pin at each distinct forced label prime (inconsistent repetitions excluded), with all forced-prime roughness requirements and the condition p unit checked exactly;
+* avoidance of the residues arising from the two forms at each high source for unforced primes strictly below its specified label. Small primes <=U already checked by phase compression.
+There are at most 4+2(k-1) forbidden nonzero classes for p at any unforced prime >U. A pin is unique for an actual label q>U because the two side forms differ by 2. Thus distinct feasible histories do not overlap as sets of actual seeds. All compatible pins outside P specify one reduced p residue modulo the squarefree product Q of distinct forced primes (including q1). For each a the main weight is
+    M_h(a)= H/(phi(P) phi(Q)) * prod_{U<r<=z,r not dividing Q}(1-nu_r(a)/(r-1)),
+with M_h(a)=0 for incompatible a. Arbitrary f(a) is allowed, including a function defined by the compressed low-run distance. Section 4 gives the weighted log-prime count = (1+O(o(1))) sum f(a) M_h(a) + O(X^(1-c)), uniformly over histories and f. The multiplicative error may be understood as a two-sided bound even when main weight zero. Total number of histories of bounded length k for fixed q1 is at most (2W)^k=X^o(1), so aggregate absolute remainders are o(|C_q| log X). This is an actual tagged law with repetitions checked, not a Markov assumption on merged vertices.
+
+## 6. Terminal high-label survival law
+For the endpoint after firing h and low compression, impose Q_{k+1}>V, U<=V<=W. This adds two translated rough forms at primes U<r<=V. As integer offsets these two forms are distinct from all previous forms, including p (positive separation from all prior high vertices >U-1). The product Delta(a) of the nonzero pairwise offset differences has absolute value <=X^O_k(1). At a noncollision unforced r, two distinct nonzero vetoes are added, so relative Euler factor equals
+    1-2/(r-1-nu_r(a)) = (1-1/r)^2(1+O_k(1/r^2)).
+At collisions the ratio differs from (1-1/r)^2 by at most a factor 1+O_k(1/r). Uniformly,
+    sum_{r>U, r|Delta(a)} 1/r <= log|Delta(a)|/(U log U)=O_k(1/loglog X).
+Hence if V is below EVERY forced label, the relative main weight after adding terminal roughness is
+    (1+o(1)) (log U/log V)^2
+uniformly in compatible a,h and V (Mertens and U->infty). If V is not below every forced label, the same expression gives an upper bound: forced primes <=V are checked, giving either incompatibility or no additional restriction, and omitting at most k primes >U costs 1+O(k/U). There is no lower bound in this latter case.
+Apply the SAME Fourier sieve to terminal restrictions, now at most 4+2k forbidden residues. For any collection of bounded histories and any f_h(a) in [0,1], sum the estimates. Let N_h be the true prime tag count (or log-weighted count) with that history and weight. We obtain
+    terminal-tail weighted count <= (1+o(1))(log U/log V)^2 * sum N_h + o(|C_q|),
+and equality with an additive o(|C_q|) if V below every forced label in the collection. The o(|C_q|) is uniform over collections and phase weights; division by an individual history's tiny mass is NOT justified. This is enough for conditional laws on events with positive limiting population fraction. In particular V=W gives o(|C_q|) for a renewed label >W, since log U/log W ->0. The histories can be restricted to all labels <=W at each of any fixed number of stages with o(|C_q|) total loss. Reaching a twin root within such a prefix is also covered by the >W tail.
+
+## 7. Consequences: record-low multi-stage first-passage law
+Fix k and real constants t1>=t2>=...>=tk>1. For Q_2,...,Q_{k+1} in the true macro path, uniformly in q1,
+    Pr_{B in C_q}(Q_{j+1}>U^t_j for all 1<=j<=k)
+      -> product_{j=1}^k t_j^(-2).
+Proof by induction: discard o(1) tails >W; all prior forced labels on surviving histories exceed the next threshold (including q1); section 6 equality applies to the entire collection; start from section 4. The same proof works with an initial phase family of positive limiting measure or in an absolute joint estimate with bounded phase weights. In particular for fixed t>1, if tau_t is the first j>=1 with Q_{j+1}<=U^t,
+    Pr(tau_t>k) -> t^(-2k).
+This is an exact limiting geometric survival law at each fixed depth, rather than the previous upper-bound union over possible histories. It describes original tags through their actual trajectory, even if paths merge, and does not assert independent successive labels or conditional uniformity after encountering a smaller forced label. By taking k sufficiently large and then X large, tau_t is tight; a diagonal argument allows some slowly growing k(X) without an explicit rate, but no growing-dimension sieve claim is made. Since rho is arbitrary in (0,1), for any fixed gamma>0 choose rho<min(gamma,1); for any fixed k the total displacement is O_k(P+z)=o(X^gamma). It follows that a proportion 1-o(1) encounters a renewed high label in (U,U^t] within distance X^gamma of its initial point. This conclusion is about a first hit, not the number of such hits over a full descent.
+
+## 8. Feed the renewal population into the cut argument
+Summing C_q over q1 in [z^a0,z^b0] gives a disjoint population C with
+    N as order X/(log X (log z)^4).
+All but o(N) are full reverse leaves: no incoming q'<=z is possible (forced q1 divides B+1, not the inverse pin forms B or B+/-2). For q'>z up to 2sqrt X use AP mod 30 q1 q' and seven-form sieve through z^a0/2 (or any fixed lower exponent of z), giving upper count per q' << X/(q1 q' (log z)^7) times (loglog X)^O(1) singular loss. The q' reciprocal sum is O(loglog X). Relative to C_q this is O(log X (loglog X)^O(1)/(log z)^3)=o(1) by theta>1/2. Thus the tag renewal law also holds after deleting non-leaves. In any polynomial-length interval R>=X^(1/4) the five initial forms are rough through z^a0/2, so ordinary five-form sieve bounds the number of seeds by O(R/(log z)^5).
+Under finite twins repeat the cut-energy argument for C in [3X/2,2X]. For a positive proportion of cuts, E(t)>>N^2 log^3 X/sqrt X, and at least a fixed fraction of that lower bound consists of ordered pairs separated initially by
+    R=c (N log^3 X/sqrt X) (log z)^5
+      as order sqrt X (log X)^(2+theta)
+with c sufficiently small (use close-pair upper N*O(R/(log z)^5)). The same holds on any subpopulation retaining 1-o(1) of C, e.g. one that has encountered a high label in (U,U^t] within X^gamma for gamma<1/2. Therefore the finite-twin forced long-range mergers must still occur even in the genuine, isolated renewal-selected population, well beyond its controlled first-passage span.
+The new law gives no upper bound on those long-range mergers. The needed next estimate is an upper bound for tagged first-merger energy at the scale N^2 log^3 X/sqrt X, or a true long-time renewal theorem with accumulated forced labels and mass; fixed-history laws alone cannot be iterated after conditioning on an unbounded adaptive transcript.
+
+## 9. Verification and provenance
+Exact finite audit [renewal-cut-audit.mjs](renewal-cut-audit.mjs), commit e9064ec75816f3addb15b49cf8e99bc7ce17feef, blob 0dddfd6478f0f0c69f05dd5897ae383f2421fd78, exact remote readback. Executed its source in the chat ECMAScript runtime (not Node or Lean). Run node research/grh-prime-leaves/renewal-cut-audit.mjs. X=300k,1M,3M; 716669 low compression comparisons, 238 history and pin checks each, 179169 cut checks with exact mass and ordered-pair identities. Prescribed-tag sample sizes 6,14,25; all of these tags terminate at roots above the tested low cut (so no observed nonzero tagged crossing there). Additional dense lattice-seed experiment at X=1M checks seven cuts against naive independent individual trajectories, with nonzero crossing mass and pair energy (e.g. t=1003002: 143 crossing tags, 5590 ordered pairs, 1357 root tags). This is a finite verification of deterministic identities, not an asymptotic test of the geometric law or the finite-twin assumption.
+
+[S1] K. S. Kedlaya, Analytic Number Theory, chapter 10 §§10.1–10.3, explicit formula (10.2.1) and GRH conditional bound, https://kskedlaya.org/ant/chap-errorbounds2.html ; re-opened 2026-12-01. Uniform O(sqrt X log^2 X) for polynomial moduli follows by zero-counting in explicit formula, including principal term and removing prime powers; companion lane I source https://kskedlaya.org/18.785/bombieri.pdf. A uniform X^(1/2+epsilon) twisted error with arbitrarily small fixed epsilon also suffices here because eta<(1-rho)/2 has strict slack.
+[S2] Kevin Ford, Sieve Methods, Spring 2023, Theorem 3.6(a), printed p.38, https://ford126.web.illinois.edu/sieve2023.pdf ; PDF page inspected 2026-12-01. Supports bounded-dimension universal sieve coefficients, level D, and relative fundamental-lemma error tending to zero when log D/log z tends to infinity. All dimensions in the Fourier renewal theorem are fixed for fixed k.
