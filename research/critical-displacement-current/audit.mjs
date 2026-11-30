@@ -64,5 +64,5 @@ function audit(X,w,K,M) {
   for(let i=0;i<N;i++)check(hist[i]===mass[i],"independent endpoint recurrence");
   return {X,w,K,M,N,events,repeats,long,local,smallConductors,phaseShort,phaseRepeatLong,maxMass,zeroMass:mass[0],D,L,E,S,clip,base,phaseLong,phaseBase,finalShortMass,endMoment,normalized:D/(N*X)};
 }
-const args = [[60000,87,4,12],[240000,173,4,20],[960000,346,4,50],[960000,346,8,50],[960000,29,1,5],[3000,200,1,4]];
+const args = [[60000,87,4,12],[240000,173,4,20],[960000,346,4,50],[960000,346,8,50],[960000,29,1,5],[3000,200,1,4],[60000,693,4,12],[240000,1386,4,20],[960000,2772,4,50],[960000,2772,8,50],[960000,2772,2,100]];
 console.log(JSON.stringify(args.map(a=>audit(...a)),null,2));
