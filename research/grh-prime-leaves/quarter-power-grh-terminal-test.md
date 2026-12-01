@@ -1,0 +1,34 @@
+# A quarter-power GRH test for surviving long-distance ancestry
+
+2026-12-01 JST. This applies [the rare-list root inequality](rare-birth-block-recovery-and-root-counts.md) at an arbitrarily deep actual terminal using a different starting population. The purpose is to bring the analytic error down to the order of the crossing capacity at the square-root cut. The GRH transfer and its error below are proved; the geometric lower bound needed for twin infinitude is open.
+
+## Encode the whole initial sieve in the period
+
+Let L=log X, z=sqrt(log L), and P=prod_{p<=z}p=L^o(1) for large X. Use B=12 mod 30 and no factor 7<=p<=z of any B+j, -2<=j<=2. Include all such origins in the slab [3X/2,2X] irrespective of their incoming edges, using the birth-child convention if needed. R is this rough population, C its subset with B-1 prime, N=|C|. Unlike the denser-sieve lane XVII parameter z=exp(L^.05), all of this new roughness is exactly a set of admissible classes modulo P. Every such class a has (a-1,P)=1. The amounts satisfy |R| asymp X/(log z)^5, N asymp X/[L(log z)^4]. Indeed the admissible fraction is 1/30 times prod_{7<=p<=z}(1-5/p); the prime ratio is P/[phi(P)(L+O(1))]. The estimates below also give the second mass assertion. This population suffices for a genuine large record, although its probability measure differs from that of lane XVII.
+
+On complete intervals [b,b+h) with h=X^(1/2+o(1)), split by these phases. Write r_c,n_c for integer and prime counts and lambda_b=P/[phi(P)log(b-1)]. The prime form is B-1. Up to harmless endpoint terms, on **every** spatial translate,
+    sum_c |n_c-lambda_b r_c| / N << L^(2+o(1)) sqrt(P/h).               (1)
+Averaged over a uniform translate of the spatial grid, the RHS is
+    L^(1+o(1)) sqrt(P/h).                                              (2)
+The common normalization N is for the entire slab. Full cells in an arbitrary subset can be retained. The error O(h) from the two incomplete end intervals, even divided by N, is negligible at these scales. The slowly varying local logarithm must be retained to achieve this accuracy.
+
+Here are details of the uniform assertion. On modulus P, let E_a(u,d)=psi(u+d;P,a)-psi(u;P,a)-d/phi(P) for reduced a. By Prachar's GRH estimate (1.1)–(1.4) in [Goldston–Yildirim](https://doi.org/10.4153/CJM-1998-031-9), the sum over a of the integral over a dyadic interval u~X of |E_a(u,d)|^2 is O(X d L^2), for 1<=d<=4h. The same bound holds over any comparable range needed after translating the base. For j from 0 up to O(log h), at dyadic length d=2^j there are O(h/d) intervals [u+kd,u+(k+1)d] that may occur in a binary decomposition of a prefix of length at most 2h. Each prefix needs at most one per scale. Cauchy followed by summation over all these alternatives and integration gives
+    sum_a integral_{u~X} sup_{0<=t<=2h} |E_a(u,t)|^2 du << X h L^4.
+For fractional t, the remaining piece of length <1 contributes at most O(L) for each a at each u, even after maximization. Its total squared contribution is O(X P L^2), absorbed since P<=h. For each fixed grid block [b,b+h], take u in [b-h,b]; its error is the difference of two prefix errors from u. These intervals of possible u are disjoint over b. After integrating and dividing by h,
+    sum_{b,a}|E_a(b,h)|^2 << X L^4.
+The shift by one to the prime coordinate is immaterial. Cauchy over O(XP/h) interval/phase cells now gives X L^2 sqrt(P/h) for weighted counts. Divide by log(b-1) to remove the log prime weight. Globally the prime powers cost O(sqrt X L^2) in weighted counts, and the relative variation of a log weight on one interval is O(h/(XL)). Ordinary integer counts per cell are h/P+O(1), hence their weighted comparison costs O((XP/h) max lambda_b). These errors and endpoint changes are all negligible in (1). Division by N proves (1), with factors (log z)^O(1) absorbed by L^o(1). The same proof, without the maximal step, directly integrates |E_a(b,h)|^2 over translated starts, with bound O(Xh L^2). Averaging over a shift of length h divides by h and saves two logarithms in the squared error. Cauchy and unweighting prove (2). These estimates detect one prime at the origin only.
+
+## Combine fine cells, the actual rough rank and the low cut
+
+Let H=2h. Retain every other complete H-block and use its index for the birth label j. For a fixed cut y in [Y,5Y/4], Y=floor(sqrt(2X+1))+2, let each terminal list the single j holding most of its rough origins, ties by increasing j. Choose y by the [averaged crossing count](square-root-tail-cut.md), giving at most J<<X^(1/4)/L^3 exits. The choice of y uses raw edges and can be made before selecting a grid shift. Tests using local cohorts before this terminal may also be intersected with list membership. The true prime mass of any birth block has the cap M<<NH/X: the one prime form is sieved up to H^kappa, the other four through z, using an ordinary fixed-dimensional upper sieve. These constants are uniform in shift.
+
+For each retained fine phase-cell let r_c^+ be the number of its rough origins on the terminal list (or passing its restricted test). With the shift s indicated, put
+    Q_s = sum_{c retained} (lambda_b r_c - (r_c-r_c^+))_+.
+Let p_X be the probability for a uniform origin in the entire new prime population C that its path reaches a twin root at or above y. Cell capacity, the Lipschitz positive part and the list counting argument give the exact lower estimate
+    N p_X >= Q_s - sum_{c retained}|n_c-lambda_b r_c| - J M.
+The complementary half of the birth blocks can always be ignored, and no comparison of different terminal rankings under different shifts is required.
+
+* For any prescribed translate take h=floor(sqrt(X)L^(10/3)). The GRH error in (1) and the exit term JM/N are each at most X^(-1/4)L^(1/3+o(1)). A geometric lower Q_s/N >= X^(-1/4)L^(1/3+eps), for fixed eps>0 on unbounded scales, gives p_X >= (1-o(1))Q_s/N.
+* Allow a uniform shift modulo 2H (including the guard parity), h=floor(sqrt(X)L^(8/3)). Apply the same inequality on each shift and average it. The cells before guarding are just the h-grid, so (2) bounds the averaged absolute error even though the success test and ranking may themselves vary with s. Now BOTH errors are at most X^(-1/4)L^(-1/3+o(1)). In particular, **an averaged geometric lower E_s Q_s/N >= X^(-1/4) on an unbounded sequence would imply p_X >= (1-o(1))X^(-1/4) there**, and hence twin infinitude. A threshold X^(-1/4)L^(-1/3+eps) is also sufficient.
+
+The root lower records are strict since y>=floor(sqrt(2X+1))+2. The analytic uncertainty is smaller than the example target X^(-1/4); the sign and size of the actual rough-cell quantity Q_s are not established at that scale. Equidistribution of one prime in cells cannot determine which future terminal receives mixed origins inside a cell. Replacing the arithmetic forest with independently resampled prime residues would change r_c^+ and invalidate this implication.
