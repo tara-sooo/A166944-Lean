@@ -115,7 +115,7 @@ function lattice(){
  ok(diag===D.length*pair.filter(a=>prime(a)&&prime(a+2)).length,"pin twin count");
  return {checks,phase,X,H,A,C,multipliers:D.length,free,pin,diag,w};
 }
-console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,23)],Fourier:[fourier(128,11),fourier(256,17),fourier(512,23)],lattice:lattice()},null,2));
+console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,23),small(60000,7)],Fourier:[fourier(128,11),fourier(256,17),fourier(512,23)],lattice:lattice()},null,2));
 
 // Actual execution in chat ECMAScript runtime (not Node/Lean):
 /*
@@ -635,6 +635,105 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           ],
           "B4": [
             0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "X": 60000,
+      "H": 7,
+      "Y": 420000,
+      "z": 15,
+      "m": 6,
+      "multipliers": 2,
+      "pins": 3488,
+      "off": 45732,
+      "quotientChecks": 3488,
+      "gateChecks": 98440,
+      "phaseChecks": 17440,
+      "localChecks": 2,
+      "identityChecks": 2,
+      "Tw1": 753,
+      "Tw0": 6899,
+      "weightedOff": 579.7132867132867,
+      "weightedResidual": 109.4965034965035,
+      "weightedMain": 63.79020979020976,
+      "quarterChecks": 98440,
+      "fourFactorSides": 412,
+      "quarterIdentityChecks": 4,
+      "records": [
+        {
+          "p": 11,
+          "R": [
+            23075,
+            1889
+          ],
+          "A": [
+            [
+              9032,
+              9037
+            ],
+            [
+              898,
+              898
+            ]
+          ],
+          "T": [
+            3505,
+            400
+          ],
+          "C": [
+            40841,
+            5513
+          ],
+          "C4": [
+            1035071,
+            125969
+          ],
+          "C4true": [
+            1063695,
+            125969
+          ],
+          "B4": [
+            211,
+            0
+          ]
+        },
+        {
+          "p": 13,
+          "R": [
+            22657,
+            1599
+          ],
+          "A": [
+            [
+              8889,
+              8874
+            ],
+            [
+              769,
+              768
+            ]
+          ],
+          "T": [
+            3394,
+            353
+          ],
+          "C": [
+            38263,
+            5085
+          ],
+          "C4": [
+            1000053,
+            112059
+          ],
+          "C4true": [
+            1024997,
+            112059
+          ],
+          "B4": [
+            201,
             0
           ]
         }
