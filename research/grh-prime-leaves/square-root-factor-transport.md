@@ -2,6 +2,16 @@
 
 Research branch `research/min-grh-prime-leaves`, following [the strict-record law](prime-sweep-record-law.md), base `01b8203a80f83a4b293e2ba615615b85d12191ef`. 2026-12-01 JST. Paper derivations and finite diagnostics have separate status. The target is Dirichlet GRH implying infinitely many twin primes.
 
+The main quantitative conclusion concerns individual actual trajectories. For each fixed m and epsilon, at least X^(1-epsilon) true leaves exhibit m different square-root-exceeding prime factors on one side within distance X^epsilon. Farther down, each seed that fails to make a square-root-exceeding **label update** must visit at least a constant times X^(1/4) sqrt(log X) positions where two such factors would immediately give that update. Their joint frequency with the visitation weights remains open.
+
+| Derivation | Result |
+| --- | --- |
+| This note | Exact terminal detector and two-sided interior factor mass at an early actual stop |
+| [Polynomial records](polynomial-record-factor-replacement.md) | GRH cofactor bounds, replacements on one real path, prescribed increasing records and retention of genuine leaves |
+| [Failure and merging](square-root-tail-cut.md) | X^(1/4)-scale crossing capacity and a bound for pairs sharing a large prime in their early paths |
+| [Exact tests in a lower strip](square-root-trial-strip.md) | Quantitative sufficient joint-hit rate, still valid after a long repeated-label history |
+| [Python audit](square_root_factor_audit.py) and [results](square-root-factor-results.json) | Independent finite root checks, real replacement and merger witnesses, cut and strip counts |
+
 ## Exact detector before the final update
 
 Use the fixed-7 seeds of lane X, uniform on the finite set C, with B in [3X/2,2X]. Put M=2X+1, Y=sqrt(M), and let S_y=R_y(B-6), including absorption at 0. For either sign define
