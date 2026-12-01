@@ -10,9 +10,28 @@ function run(X){
  for(let n=2;n<=top;n++){let a=n/sp[n];om[n]=om[a]+1;lp[n]=Math.max(sp[n],lp[a])}
  const q=b=>Math.min(sp[b-1],sp[b+1]),Y=Math.sqrt(2*X+1),mods=[2,3,4,5],T=Math.floor(Y*20),K=Math.ceil((3*T+1)/Y);
  let gateTests=0,rootGates=0,markedTests=0,doubleTests=0;
+ const T2=Math.floor(Math.min(Y*400,X/2)),K2=Math.ceil((3*T2+1)/Y),broad=mods.map(r=>({r,m:4*r,composite:0,double:0,maxQ:0}));
+ let ieChecks=0,ieTerms=0;
+ for(let n=X;n<X+5000;n++)for(let alpha of [.26,.4,.51]){
+  let a=n,large=[],v=X**alpha;
+  while(a>1){let p=sp[a];if(p>v)large.push(p);while(a%p===0)a/=p}
+  let sum=0;for(let mask=0;mask<2**large.length;mask++){
+   let k=0,d=1;for(let i=0;i<large.length;i++)if(mask>>i&1){k++;d*=large[i]}
+   ok(n%d===0&&om[n]===om[d]+om[n/d],"multiplicative divisor decomposition");sum+=(-1)**k;ieTerms++;
+  }
+  ok(sum===Number(lp[n]<=v),"largest-factor inclusion-exclusion");ieChecks++;
+ }
  const caps=mods.map(m=>({m,composite:0,double:0,compositeLength:0,doubleLength:0,maxCompositeQ:0,maxDoubleQ:0}));
  for(let b=6;b<=2*X;b+=6){
   let p=q(b),twin=p===b-1;
+  if(b>=T2&&b<=3*T2&&!twin){
+   let marked=[-1,1].filter(e=>lp[b+e]>Y);
+   for(let a of broad){let allowed=e=>om[b+e]%a.m<2||om[b+e]%a.m>a.r;
+    let comp=marked.filter(e=>allowed(e)&&sp[b+e]!==b+e);
+    for(let e of comp){let c=(b+e)/lp[b+e];ok(om[c]>=a.r&&BigInt(p)**BigInt(a.r)<=BigInt(c)&&c<=K2,"broad cofactor gate");a.composite++;a.maxQ=Math.max(a.maxQ,p)}
+    if(marked.length===2&&allowed(-1)&&allowed(1)){ok(comp.length>0&&BigInt(p)**BigInt(a.r)<=BigInt(K2),"broad double");a.double++}
+   }
+  }
   for(let m of mods){
    gateTests++;
    if(om[b-1]%m===1&&om[b+1]%m===1&&BigInt(p)**BigInt(m+1)>BigInt(b+1)){ok(twin,"exact twin gate");rootGates++}
@@ -54,7 +73,7 @@ function run(X){
   }
  }
  let full=[...cells.values()].reduce((a,c)=>({n:a.n+c.n,both:a.both+c.both,sides:a.sides+c.sides}),{n:0,both:0,sides:0});
- return {X,Y,T,K,gateTests,rootGates,markedTests,doubleTests,caps,steps,repeat,translated,distinctOffsets,cells:cells.size,full,shiftTests,avoidedPins};
+ return {X,Y,T,K,T2,K2,broad,ieChecks,ieTerms,gateTests,rootGates,markedTests,doubleTests,caps,steps,repeat,translated,distinctOffsets,cells:cells.size,full,shiftTests,avoidedPins};
 }
 console.log(JSON.stringify([run(300000),run(1000000),run(3000000)],null,2));
 
@@ -66,6 +85,40 @@ console.log(JSON.stringify([run(300000),run(1000000),run(3000000)],null,2));
     "Y": 774.5973147384387,
     "T": 15491,
     "K": 60,
+    "T2": 150000,
+    "K2": 581,
+    "broad": [
+      {
+        "r": 2,
+        "m": 8,
+        "composite": 13684,
+        "double": 4471,
+        "maxQ": 23
+      },
+      {
+        "r": 3,
+        "m": 12,
+        "composite": 1117,
+        "double": 339,
+        "maxQ": 7
+      },
+      {
+        "r": 4,
+        "m": 16,
+        "composite": 0,
+        "double": 0,
+        "maxQ": 0
+      },
+      {
+        "r": 5,
+        "m": 20,
+        "composite": 0,
+        "double": 0,
+        "maxQ": 0
+      }
+    ],
+    "ieChecks": 15000,
+    "ieTerms": 32201,
     "gateTests": 400000,
     "rootGates": 21320,
     "markedTests": 259,
@@ -126,6 +179,40 @@ console.log(JSON.stringify([run(300000),run(1000000),run(3000000)],null,2));
     "Y": 1414.2139159264414,
     "T": 28284,
     "K": 61,
+    "T2": 500000,
+    "K2": 1061,
+    "broad": [
+      {
+        "r": 2,
+        "m": 8,
+        "composite": 54279,
+        "double": 17225,
+        "maxQ": 31
+      },
+      {
+        "r": 3,
+        "m": 12,
+        "composite": 5910,
+        "double": 1725,
+        "maxQ": 7
+      },
+      {
+        "r": 4,
+        "m": 16,
+        "composite": 178,
+        "double": 38,
+        "maxQ": 5
+      },
+      {
+        "r": 5,
+        "m": 20,
+        "composite": 0,
+        "double": 0,
+        "maxQ": 0
+      }
+    ],
+    "ieChecks": 15000,
+    "ieTerms": 32397,
     "gateTests": 1333332,
     "rootGates": 59480,
     "markedTests": 457,
@@ -186,6 +273,40 @@ console.log(JSON.stringify([run(300000),run(1000000),run(3000000)],null,2));
     "Y": 2449.489946907315,
     "T": 48989,
     "K": 60,
+    "T2": 979795,
+    "K2": 1200,
+    "broad": [
+      {
+        "r": 2,
+        "m": 8,
+        "composite": 103405,
+        "double": 31306,
+        "maxQ": 31
+      },
+      {
+        "r": 3,
+        "m": 12,
+        "composite": 11705,
+        "double": 3175,
+        "maxQ": 7
+      },
+      {
+        "r": 4,
+        "m": 16,
+        "composite": 382,
+        "double": 89,
+        "maxQ": 5
+      },
+      {
+        "r": 5,
+        "m": 20,
+        "composite": 0,
+        "double": 0,
+        "maxQ": 0
+      }
+    ],
+    "ieChecks": 15000,
+    "ieTerms": 32094,
     "gateTests": 4000000,
     "rootGates": 151660,
     "markedTests": 712,
