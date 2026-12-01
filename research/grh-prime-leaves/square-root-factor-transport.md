@@ -19,3 +19,31 @@ For any earlier cutoff v, the exact finite identity
     E G = E A_e(S_v) + E sum_{v<q<=Y, q prime} (A_e(S_q)-A_e(S_{q^-}))
 
 holds with no independence assumption, including sweeps that reach zero. The changes are signed and only nonzero on actual stage activations. An estimate of net loss from a positive initial mass, strictly smaller than that mass on an unbounded sequence, would prove the target. In fact any nonempty gate on unbounded X suffices for infinitude, even when its probability tends to zero. The cutoff-dependent endpoint in this telescoping sum is the arithmetic difficulty.
+
+## A GRH estimate at the low cutoff
+
+Write L=log X, fix 1/2<theta<1, z0=exp(L^theta), v=L^(1/2), and P=prod_{p<=v}p. The seeds are B=12 mod 30, B=-1 mod 7, B-1 prime, and the five B+j (-2<=j<=2) have no factors in [7,z0] except the allowed 7 on B+1. For e=±1 let H_e(s)=L^(-1) sum_{Y<p<=2X+1, p|s+e} log p. At S=S_v the following holds under Dirichlet GRH:
+
+    E H_e(S) = 1/2+o(1).
+    Pr(for BOTH signs, S+e has a prime factor in
+       [X^(1/2+eta), X^(1-eta)]) >= c
+
+for some absolute positive c,eta (with theta fixed) and all large X. These are factors of the two actual integers at the stopped vertex. The firing label is the *least* factor of their product.
+
+Here are details of the estimates, also preparing a polynomial-record application. On any admissible seed phase a mod P, write S=B-D(a). Multiples of P are uncrossable by labels <=v: from 6-lattice distance h>=0 above a multiple, a crossing with 0<=h<d(p) would require h=±1 mod p. The first nonnegative multiple of 6 with this property is d(p), for p>=5. Thus 6<=D(a)<=6+P and both S+e are units mod P. There are asymp P/(log v)^5 admissible seed phases. Each has mass comparable to
+
+    U = X/P * (log v/L) * (log v/log z0)^4.
+
+Indeed the prime B-1 has a reduced AP and the four other initial forms are sifted above v. The GRH prime number theorem in a reduced AP of polynomial modulus gives absolute remainder X^(1/2+o(1)), uniformly (also for a fixed dyadic subinterval). The fixed-dimensional fundamental lemma with level exp(L^((1+theta)/2)) has relative error o(1) in its Euler main term. Summing over its squarefree divisors costs at most level times a fixed power of log X, by the divisor bound on average. All relative estimates below may be made per phase, including phases of small absolute frequency.
+
+Put n=S+e. We have log n=L+O(1). Fix eps>0. For v<p<=Q=X^(1/2-eps) use the same sieve with the extra congruence p|n. Outside forbidden residues the conditional density is 1/(p-nu_p) times 1+o(1), in the Euler main term: nu_p counts distinct forbidden residues of B, including the prime-variable nonunit (at most five). At a forbidden pin the count is zero. Such collisions divide the product of the nonzero differences between the tested form and the initial offsets. Its log is O(log X), so the total lost sum of log p/p at collision primes >v is O(L/v)=o(L). The total absolute GRH remainder after all these pins, including log weights, is <=X^(1-eps+o(1))=o(U). Mertens' prime sum therefore gives normalized expected contribution log Q/L+o(1).
+
+For Q<p<=Y the upper sieve on the progression mod Pp gives count <=C U/p (free length >=X^(1/2-o(1))). Retain prime B-1 by sifting it to X^kappa, with small fixed kappa, and the four initial forms to z0. Relative to a product with distinct roots, exceptional primes r>v dividing any polynomial-size nonzero determinant contribute only O(1) multiplicatively: split at L and use Mertens on (v,L] and sum_{r>L,r|Delta}1/r<=log|Delta|/(L log L). Thus this band costs O(eps L)+o(L) in unnormalized logarithm. The same bound C U/p applies through X^0.6. Higher powers p^j (j>=2) up to X^(1/4) have count <=C U/p^j by the same progression sieve. For powers above X^(1/4), even the unrestricted number of n in the interval counted with multiplicity is O(X^(7/8+o(1))+X^(1/2+o(1))): at most O(t^(1/2)log t) prime powers with exponent >=2 up to t, followed by partial summation for X/p^j+1. Logarithmic weights are harmless. The sum of log p/p^j for p>v and j>=2 is o(1). Subtraction from log n followed by eps down to zero proves the asserted log mean.
+
+A strict improvement over 1/2 in *probability* comes from an estimate at the other end. For fixed small delta>0 and p>X^(1-delta) write n=mp, m<=3X^delta. Since n is a unit mod P, so is m; p runs in a single reduced residue mod P. Writing n=B-h (h=D(a)-e), sieve p and mp+h-1 for primality and the other four mp+h+j up to z0. All resulting linear forms have distinct roots away from primes dividing m times the fixed, nonzero offset differences, including h+j for collisions with p. The determinant bound above is uniform in m. The interval in the free variable has length comparable to X/(mP). A fixed-dimensional upper sieve gives
+
+    count for this m <= C X/(mP) * (log v/L)^2 * (log v/log z0)^4.
+
+One may take a common sieve level X^0.1 with a sufficiently small fixed kappa for the two prime forms; the O(1)-per-residue divisor remainder times the divisor multiplicity is absorbed by the free length. Sum 1/m over m with no prime <=v by the Euler product through 3X^delta, obtaining O(1+delta L/log v). Division by U gives Pr(p>X^(1-delta))<=C delta+o(1), with C independent of sufficiently small delta. If u_e=Pr(A_e=1), then E H_e <= (1-delta)u_e + (delta+O(1/L))Pr(p>X^(1-delta))+O(1/L). Hence u_e >= (1/2-C delta^2-o(1))/(1-delta)>1/2+c_0 for a fixed small delta. The near-square-root band (Y,X^(1/2+eta)) costs O(eta)+o(1) by the preceding AP upper bound and the near-top band costs O(eta)+o(1). Take eta small compared with c_0. Each sign has interior probability >1/2+c, so inclusion-exclusion supplies the simultaneous lower bound. No independence between sides was used.
+
+On this simultaneous set both cofactors are >1 and <=3 X^(1/2-eta), so the next actual label divides a cofactor and has that same upper bound. Neither large prime survives on either side after the next step: discrepancies are d(q) or d(q)±2, strictly between 0 and the old large prime. More generally the old prime cannot divide either side at any later 6-lattice displacement strictly between 0 and that prime minus 2. This rules out retaining a large prime by tracking its identity on this population.
