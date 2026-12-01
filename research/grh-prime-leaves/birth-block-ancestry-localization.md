@@ -29,6 +29,6 @@ With the XVII sampling t=1/L, N=|C| asymp X/L^1.2, the scale tN is X/L^2.2. For 
 
 For either the global or the local forest, losses involving two large incoming branches are bounded by the same global arithmetic pair bound P_big from XVI. Medium losses with near witnesses are bounded by t² times the corresponding number of close unordered origins from XVI (s² for rough). In the local graph stop before crediting mixtures across boundary ports; a port has just its single incoming branch. All other local branch pairs are physical incoming pairs in the global graph. Subtracting these nonnegative errors, the absolute difference of the global and local **total far-medium witness losses** is at most
 
-    E_grid-free E_sample E_b + 2 P_big + 2 t² P_close
+    E_sample[E_b] + 2 P_big + 2 t² P_close
 
 where the first summand means the expected occupied ports for the chosen fixed grid, <=J_H. The factor two is harmless. Thus the global scalar in XVII can be evaluated to o(tN) by resampling or counting on independent birth blocks and their *recomputed* saturation factors. This does not prove a gap in that scalar.
