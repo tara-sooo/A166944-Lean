@@ -15,10 +15,10 @@ function small(X,H){
  const Y=X*H,z=2*H+1,m=6,{sp,om,ps,prime}=sieve(2*Y+2),P=ps.filter(p=>p>H&&p<=2*H);
  const rough=n=>sp[n]>z;
  let pins=0,off=0,quotientChecks=0,gateChecks=0,phaseChecks=0,localChecks=0,identityChecks=0;
- let Tw1=0,Tw0=0,weightedOff=0,weightedResidual=0,weightedMain=0;
+ let Tw1=0,Tw0=0,weightedOff=0,weightedResidual=0,weightedMain=0,quarterChecks=0,fourFactorSides=0,quarterIdentityChecks=0;
  const records=[];
  for(let p of P){
-  let R=[0,0],A=[[0,0],[0,0]],T=[0,0],C=[0,0],raw=0;
+  let R=[0,0],A=[[0,0],[0,0]],T=[0,0],C=[0,0],C4=[0,0],C4true=[0,0],B4=[0,0],raw=0;
   for(let n=Y;n+2*p<=2*Y;n++)if(prime(n)&&prime(n+2*p))raw++;
   let residue=mod(-p,6);
   for(let n=Y+mod(residue-Y,6);n+2*p<=2*Y;n+=6){
@@ -35,6 +35,12 @@ function small(X,H){
     }
    }
    C[j]+=(m*u-1)*(m*v-1);
+   const h4=[-17,19,-1,-1],scale=20;
+   ok(om[a]>=1&&om[a]<=4&&om[b]>=1&&om[b]<=4,"four-factor regime");
+   C4[j]+=h4[om[a]%4]*h4[om[b]%4];
+   C4true[j]+=(scale*u-1)*(scale*v-1);
+   B4[j]+=Number(om[a]===4)+Number(om[b]===4);
+   quarterChecks+=2;
   }
   let rr=0,tt=0,ap=[0,0];
   let a0=Math.ceil(Y/p);for(let a=a0+mod(5-a0,6);p*(a+2)<=2*Y;a+=6)if(rough(a)&&rough(a+2)){
@@ -46,13 +52,18 @@ function small(X,H){
   for(let n=0;n<p*p;n++){if(n%p)offLocal++;else if(n!==0&&mod(n+2*p,p*p)!==0)pinLocal++}
   ok(offLocal===p*(p-1)&&pinLocal===p-2,"local pin densities");localChecks++;
   ok(m*m*(p*T[1]-T[0])===p*C[1]-C[0]+m*(p*(A[1][0]+A[1][1])-(A[0][0]+A[0][1]))-(p*R[1]-R[0]),"signed transfer identity");identityChecks++;
+  for(let j=0;j<=1;j++){
+   ok(C4true[j]+20*(A[j][0]+A[j][1])-R[j]===400*T[j],"quarter centered prime identity");
+   ok(Math.abs(C4[j]-C4true[j])<=400*B4[j],"quarter exceptional product bound");
+   quarterIdentityChecks++;fourFactorSides+=B4[j];
+  }
   Tw1+=T[1];Tw0+=T[0];weightedOff+=T[0]/p;
   weightedResidual+=(C[1]-C[0]/p)/(m*m);
   weightedMain+=(A[1][0]+A[1][1]-(A[0][0]+A[0][1])/p)/m-(R[1]-R[0]/p)/(m*m);
-  records.push({p,R,A,T,C});
+  records.push({p,R,A,T,C,C4,C4true,B4});
  }
  close(Tw1,weightedOff+weightedResidual+weightedMain,"summed centered identity");
- return {X,H,Y,z,m,multipliers:P.length,pins,off,quotientChecks,gateChecks,phaseChecks,localChecks,identityChecks,Tw1,Tw0,weightedOff,weightedResidual,weightedMain,records};
+ return {X,H,Y,z,m,multipliers:P.length,pins,off,quotientChecks,gateChecks,phaseChecks,localChecks,identityChecks,Tw1,Tw0,weightedOff,weightedResidual,weightedMain,quarterChecks,fourFactorSides,quarterIdentityChecks,records};
 }
 // Discrete orthogonality with zero padding: no wraparound in the desired shifts.
 function fourier(N,H){
@@ -129,6 +140,9 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
       "weightedOff": 206.16908787806622,
       "weightedResidual": 66.6329615516922,
       "weightedMain": 26.19795057024159,
+      "quarterChecks": 26658,
+      "fourFactorSides": 0,
+      "quarterIdentityChecks": 6,
       "records": [
         {
           "p": 13,
@@ -153,6 +167,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             18090,
             2088
+          ],
+          "C4": [
+            362252,
+            38166
+          ],
+          "C4true": [
+            362252,
+            38166
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -178,6 +204,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             18146,
             1876
+          ],
+          "C4": [
+            357912,
+            32592
+          ],
+          "C4true": [
+            357912,
+            32592
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -203,6 +241,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             17086,
             1793
+          ],
+          "C4": [
+            344924,
+            30423
+          ],
+          "C4true": [
+            344924,
+            30423
+          ],
+          "B4": [
+            0,
+            0
           ]
         }
       ]
@@ -226,6 +276,9 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
       "weightedOff": 630.4899086959067,
       "weightedResidual": 284.78770461967656,
       "weightedMain": 118.7223866844167,
+      "quarterChecks": 137512,
+      "fourFactorSides": 0,
+      "quarterIdentityChecks": 8,
       "records": [
         {
           "p": 19,
@@ -250,6 +303,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             60666,
             6071
+          ],
+          "C4": [
+            1260970,
+            107319
+          ],
+          "C4true": [
+            1260970,
+            107319
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -275,6 +340,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             59214,
             4981
+          ],
+          "C4": [
+            1238056,
+            88897
+          ],
+          "C4true": [
+            1238056,
+            88897
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -300,6 +377,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             59673,
             4691
+          ],
+          "C4": [
+            1236121,
+            80431
+          ],
+          "C4true": [
+            1236121,
+            80431
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -325,6 +414,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             59659,
             4259
+          ],
+          "C4": [
+            1237507,
+            73475
+          ],
+          "C4true": [
+            1237507,
+            73475
+          ],
+          "B4": [
+            0,
+            0
           ]
         }
       ]
@@ -348,6 +449,9 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
       "weightedOff": 1260.9086655997871,
       "weightedResidual": 577.6308617531072,
       "weightedMain": 239.4604726471058,
+      "quarterChecks": 372258,
+      "fourFactorSides": 0,
+      "quarterIdentityChecks": 10,
       "records": [
         {
           "p": 29,
@@ -372,6 +476,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             140815,
             9891
+          ],
+          "C4": [
+            2886971,
+            171479
+          ],
+          "C4true": [
+            2886971,
+            171479
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -397,6 +513,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             142420,
             9121
+          ],
+          "C4": [
+            2897354,
+            158473
+          ],
+          "C4true": [
+            2897354,
+            158473
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -422,6 +550,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             139395,
             7621
+          ],
+          "C4": [
+            2855745,
+            133215
+          ],
+          "C4true": [
+            2855745,
+            133215
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -447,6 +587,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             142513,
             7105
+          ],
+          "C4": [
+            2893681,
+            122493
+          ],
+          "C4true": [
+            2893681,
+            122493
+          ],
+          "B4": [
+            0,
+            0
           ]
         },
         {
@@ -472,6 +624,18 @@ console.log(JSON.stringify({small:[small(10000,11),small(30000,17),small(60000,2
           "C": [
             141085,
             7031
+          ],
+          "C4": [
+            2876797,
+            120361
+          ],
+          "C4true": [
+            2876797,
+            120361
+          ],
+          "B4": [
+            0,
+            0
           ]
         }
       ]
