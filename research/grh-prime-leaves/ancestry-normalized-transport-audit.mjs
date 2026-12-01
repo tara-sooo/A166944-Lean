@@ -40,6 +40,8 @@ function run(X){
  ok(pending.size===0&&joins.length===seeds.length-terminalCount,"forest conservation");
  let rhs=0,spanRhs=0,occupiedEdges=0;
  for(let [v,a] of mass){let e=edges.get(v);if(e){rhs+=Math.log(e.p)**2;spanRhs+=e.length;occupiedEdges++;}}
+ const closeCounts=new Map(seeds.map(b=>[b,seeds.filter(x=>x!==b&&Math.abs(x-b)<=60).length]));
+ let spreadChecks=0,spreadWitnesses=0;
  let lhs=0,spanLhs=0,pathChecks=0,rankChecks=0,rankExceptional=0,rankCap=0,rankSet=new Set(),rankUnion=new Set(),lightChecks=0,bandChecks=0,firstHeavyChecks=0,firstHeavy=0;
  for(let [v,a] of mass){
   let e=edges.get(v);if(!e)continue;
@@ -55,6 +57,7 @@ function run(X){
    let i=a.ids.indexOf(b),K=Math.floor(Math.log(e.p)**2/10);
    ok(i>=0&&i+1+a.m-i===a.m+1,"two-sided rank");rankChecks++;
    if(i+1<=K||a.m-i<=K)rankUnion.add(b);
+   else if(K>=1&&closeCounts.get(b)<K){let lo=a.ids.filter(x=>x<b-60).length,hi=a.ids.filter(x=>x>b+60).length;ok(lo>=K-closeCounts.get(b)&&hi>=K-closeCounts.get(b),'rank and crowding imply two-sided distant ancestry');spreadChecks++;spreadWitnesses+=lo+hi;}
    let w=Math.log(e.p)**2;
    B+=w/a.m;T+=e.length/a.m;history.push({e,n:a.m,w});
    pathChecks++;v=e.B;
@@ -83,7 +86,7 @@ function run(X){
  ok(rankSet.size===rankUnion.size&&[...rankSet].every(b=>rankUnion.has(b))&&rankExceptional<=rankCap,"rank union charge");
  // Exact fixed-tree expectation, threshold boundary partition, asym accretion.
  let tests=[];
- for(let [t,lo,hi] of [[.12,1,4],[.23,2,5],[.37,2,7],[.10,3,8]]){
+ for(let [t,lo,hi] of [[.12,1,4],[.23,2,5],[.37,2,7],[.10,3,8],[.4,1,2],[.25,1,3]]){
   let F=m=>-Math.expm1(m*Math.log1p(-t));
   let total=0,lightLoss=0,bigLoss=0,bigCount=0,asymLoss=0,asymMass=0,asymCount=0,middleLoss=0;
   let asymOrigins=new Set();
@@ -113,7 +116,7 @@ function run(X){
   ok(asymLoss<=t*asymMass+1e-9&&asymLoss+1e-9>=t*asymMass*Math.max(0,1-t*(lo-1)/2)*(1-Math.exp(-t*hi)),"asym occupancy bounds");
   tests.push({t,lo,hi,lightLoss,bigCount,bigLoss,asymCount,asymMass,asymLoss,middleLoss,total,frontier:frontier.length,minimalHeavy:minimalHeavy.length});
  }
- return {X,R,seeds:seeds.length,edges:edges.size,occupiedEdges,joins:joins.length,terminals:terminalCount,pathChecks,rankChecks,rankExceptional,rankCap,rankDistinct:rankSet.size,lightChecks,bandChecks,firstHeavy,firstHeavyChecks,lhs,rhs,spanLhs,spanRhs,tests};
+ return {X,R,seeds:seeds.length,edges:edges.size,occupiedEdges,joins:joins.length,terminals:terminalCount,pathChecks,rankChecks,rankExceptional,rankCap,rankDistinct:rankSet.size,spreadChecks,spreadWitnesses,lightChecks,bandChecks,firstHeavy,firstHeavyChecks,lhs,rhs,spanLhs,spanRhs,tests};
 }
 console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
 
@@ -133,6 +136,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "rankExceptional": 604,
     "rankCap": 1046,
     "rankDistinct": 142,
+    "spreadChecks": 34,
+    "spreadWitnesses": 94,
     "lightChecks": 750,
     "bandChecks": 4500,
     "firstHeavy": 91,
@@ -201,6 +206,36 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "total": 0.7576700000000004,
         "frontier": 207,
         "minimalHeavy": 0
+      },
+      {
+        "t": 0.4,
+        "lo": 1,
+        "hi": 2,
+        "lightLoss": 0,
+        "bigCount": 1,
+        "bigLoss": 0.50176,
+        "asymCount": 17,
+        "asymMass": 17,
+        "asymLoss": 4.766720000000001,
+        "middleLoss": 5.120000000000004,
+        "total": 10.388480000000005,
+        "frontier": 250,
+        "minimalHeavy": 32
+      },
+      {
+        "t": 0.25,
+        "lo": 1,
+        "hi": 3,
+        "lightLoss": 0,
+        "bigCount": 0,
+        "bigLoss": 0,
+        "asymCount": 6,
+        "asymMass": 6,
+        "asymLoss": 0.9199218749999999,
+        "middleLoss": 3.4560546874999996,
+        "total": 4.375976562499999,
+        "frontier": 250,
+        "minimalHeavy": 11
       }
     ]
   },
@@ -217,6 +252,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "rankExceptional": 2066,
     "rankCap": 3586,
     "rankDistinct": 448,
+    "spreadChecks": 140,
+    "spreadWitnesses": 428,
     "lightChecks": 2106,
     "bandChecks": 12636,
     "firstHeavy": 305,
@@ -285,6 +322,36 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "total": 2.6507288999999945,
         "frontier": 564,
         "minimalHeavy": 0
+      },
+      {
+        "t": 0.4,
+        "lo": 1,
+        "hi": 2,
+        "lightLoss": 0,
+        "bigCount": 7,
+        "bigLoss": 3.2358399999999996,
+        "asymCount": 56,
+        "asymMass": 56,
+        "asymLoss": 15.859865600000003,
+        "middleLoss": 16.32000000000001,
+        "total": 35.41570559999998,
+        "frontier": 702,
+        "minimalHeavy": 102
+      },
+      {
+        "t": 0.25,
+        "lo": 1,
+        "hi": 3,
+        "lightLoss": 0,
+        "bigCount": 0,
+        "bigLoss": 0,
+        "asymCount": 20,
+        "asymMass": 20,
+        "asymLoss": 3.1954956054687496,
+        "middleLoss": 11.898437499999998,
+        "total": 15.093933105468748,
+        "frontier": 702,
+        "minimalHeavy": 39
       }
     ]
   },
@@ -301,6 +368,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "rankExceptional": 4350,
     "rankCap": 7466,
     "rankDistinct": 890,
+    "spreadChecks": 344,
+    "spreadWitnesses": 1356,
     "lightChecks": 4062,
     "bandChecks": 24372,
     "firstHeavy": 717,
@@ -369,6 +438,36 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "total": 6.7056826700999785,
         "frontier": 1059,
         "minimalHeavy": 4
+      },
+      {
+        "t": 0.4,
+        "lo": 1,
+        "hi": 2,
+        "lightLoss": 0,
+        "bigCount": 16,
+        "bigLoss": 8.225784217600001,
+        "asymCount": 146,
+        "asymMass": 146,
+        "asymLoss": 42.39254528000003,
+        "middleLoss": 33.59999999999999,
+        "total": 84.21832949759958,
+        "frontier": 1354,
+        "minimalHeavy": 210
+      },
+      {
+        "t": 0.25,
+        "lo": 1,
+        "hi": 3,
+        "lightLoss": 0,
+        "bigCount": 1,
+        "bigLoss": 0.5009546279907227,
+        "asymCount": 61,
+        "asymMass": 61,
+        "asymLoss": 10.090682983398436,
+        "middleLoss": 26.254272460937496,
+        "total": 36.84591007232666,
+        "frontier": 1354,
+        "minimalHeavy": 90
       }
     ]
   }
