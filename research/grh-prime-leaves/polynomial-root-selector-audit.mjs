@@ -40,3 +40,34 @@ function audit(){
 }
 console.log(JSON.stringify(audit(),null,2));
 // Observed: {"N":600000,"checks":1200002,"oddHigh":2,"maxErr":7.155734338404329e-16,"maxHigh":2.619361247320062e-16,"synth":650,"zeroHigh":200,"localChecks":[{"p":2,"counts":[2,0,0,0]},{"p":3,"counts":[7,2,2,0]},{"p":5,"counts":[23,4,4,0]},{"p":7,"counts":[47,6,6,0]},{"p":11,"counts":[119,10,10,0]},{"p":13,"counts":[167,12,12,0]},{"p":17,"counts":[287,16,16,0]},{"p":19,"counts":[359,18,18,0]},{"p":23,"counts":[527,22,22,0]},{"p":29,"counts":[839,28,28,0]},{"p":31,"counts":[959,30,30,0]}],"rows":[{"X":10000,"twins":137,"aa":2504.341240630335,"pa":648.219109479119,"ap":649.9936682613343,"uu":-352.9354258123815,"identityError":3.637978807091713e-12},{"X":50000,"twins":519,"aa":11403.539074578017,"pa":2669.52561936964,"ap":2667.5518935446194,"uu":-1934.926002907598,"identityError":-6.184563972055912e-11},{"X":100000,"twins":936,"aa":21885.29317224374,"pa":4891.001411921229,"ap":4896.8260153061265,"uu":-3145.6713911204342,"identityError":-4.3655745685100555e-11},{"X":300000,"twins":2337,"aa":61433.99509131733,"pa":12942.692126082056,"ap":12935.074242462066,"uu":-9700.603119947576,"identityError":-1.7462298274040222e-10}]}
+
+function concentrationAudit(){
+ let st=19781; const draw=()=>{st=(Math.imul(st,1103515245)+12345)>>>0;return 1+st%100;};
+ const half=(w,k)=>{const T=w.reduce((a,b)=>a+b,0);let s=0n;for(let b=0;b<1<<w.length;b++){let t=T,r=0;for(let i=0;i<w.length;i++)if(b>>i&1){t-=2*w[i];r++;}if(t>0)s+=(r%2?-1n:1n)*BigInt(t)**BigInt(k);}return s<0n?-s:s;};
+ const fact=(k,j)=>{let a=1n;for(let i=0;i<j;i++)a*=BigInt(k-i);return a;};
+ let derivative=0,combined=0,strictBand=0;
+ for(let r=1;r<=12;r++)for(let a=0;a<40;a++){
+  const w=Array.from({length:r},draw).sort((a,b)=>a-b),T=BigInt(w.reduce((a,b)=>a+b,0)),S=half(w,5);let prod=1n;
+  for(let j=0;j<=Math.min(5,r);j++){if(j)prod*=BigInt(w[j-1]);let cap=(1n<<BigInt(r))*fact(5,j)*prod*T**BigInt(5-j);if(S>cap)throw Error("derivative inequality");derivative++;}
+ }
+ for(let i=0;i<500;i++){
+   const r=1+draw()%7,s=1+draw()%7,w=Array.from({length:r},draw).sort((a,b)=>a-b),v=Array.from({length:s},draw).sort((a,b)=>a-b);
+   const T=w.reduce((a,b)=>a+b,0),V=v.reduce((a,b)=>a+b,0);
+   const all=w.map(p=>({p,side:0,scale:T})).concat(v.map(p=>({p,side:1,scale:V}))).sort((a,b)=>a.p/a.scale-b.p/b.scale);
+   if(all.length<5)continue;
+   const five=all.slice(0,5),j=five.filter(a=>a.side===0).length,l=5-j;
+   const num=five.reduce((a,b)=>a*BigInt(b.p),1n);
+   const cap=(1n<<BigInt(r+s))*fact(5,j)*fact(5,l)*num*BigInt(T)**BigInt(5-j)*BigInt(V)**BigInt(5-l);
+   if(half(w,5)*half(v,5)>cap)throw Error("combined derivative inequality");
+   const q=five[4].p/five[4].scale;
+   let hi=1;while(q<=hi/2)hi/=2;
+   const below=all.filter(a=>a.p/a.scale<=hi/2);
+   if(below.length>=5||below.some(a=>!five.includes(a)))throw Error("lower band selection");
+   const lhs=five.reduce((a,b)=>a*b.p/b.scale,1),rhs=hi**5*below.reduce((a,b)=>a*b.p/b.scale/hi,1);
+   if(lhs>rhs+1e-13)throw Error("band weight");
+   combined++;strictBand++;
+ }
+ return {derivative,combined,strictBand};
+}
+console.log(JSON.stringify(concentrationAudit(),null,2));
+// Observed concentration identities: {"derivative":2480,"combined":443,"strictBand":443}
