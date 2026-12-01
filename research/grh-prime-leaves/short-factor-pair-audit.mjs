@@ -80,3 +80,23 @@ function audit(){
 }
 console.log(JSON.stringify(audit(),null,2));
 // Observed: {"N":360002,"CRTmodulus":44100,"reduced":10080,"oneTests":16,"pairTests":256,"mixedTests":16,"ratioTests":35,"profileTests":127658,"supportTests":127658,"swapTests":1949,"slabs":[{"X":10000,"delta":0.21,"z":6.918309709189364,"twins":137,"roughBoth":899,"roughPleft":361,"roughPright":363,"roughCC":312,"roughPP":137,"negativeOnePoint":0,"compositeCorr":1828.14180240139,"negativeSector":0,"positivePositive":1828.14180240139,"nonempty":1516.141802401384,"swaps":137},{"X":50000,"delta":0.21,"z":9.700267279585498,"twins":519,"roughBoth":3359,"roughPleft":1345,"roughPright":1360,"roughCC":1173,"roughPP":519,"negativeOnePoint":0,"compositeCorr":9942.5762567352,"negativeSector":0,"positivePositive":9942.5762567352,"nonempty":8769.576256734956,"swaps":519},{"X":150000,"delta":0.21,"z":12.217410448304756,"twins":1293,"roughBoth":8372,"roughPleft":3344,"roughPright":3344,"roughCC":2977,"roughPP":1293,"negativeOnePoint":0,"compositeCorr":31313.123622379055,"negativeSector":0,"positivePositive":31313.123622379055,"nonempty":28336.12362237907,"swaps":1293}]}
+
+// Synthetic exact normalized log partitions, including negative sign cases absent in the small slabs.
+function synthetic(){
+ const den=1000n**11n*10000n;
+ const F=w=>w>=1000?0n:BigInt(1000-w)**11n*BigInt(10000+109*w);
+ let negative=0,positive=0,zero=0,checks=0;
+ for(const i of [1,2,5,10,20,50,100,200,400,800,1200])for(const j of [1,2,5,10,20,50,100,200,400,800,1200]){
+    let x=[i,j,10000-i-j],a=0n;
+    for(let b=0;b<8;b++){let w=0,r=0;for(let k=0;k<3;k++)if(b>>k&1){w+=x[k];r++;}a+=(r%2?-1n:1n)*F(w);}
+    const simple=den-F(i)-F(j)+F(i+j);
+    if(a!==simple)throw Error("synthetic factor split");
+    if(i<=20&&j<=20&&a>=0n)throw Error("negative tiny-factor pair");
+    if(i>=1000&&j>=1000&&a!==den)throw Error("rough weight one");
+    if(a<0n)negative++;else if(a>0n)positive++;else zero++;
+    checks++;
+ }
+ return {checks,negative,positive,zero};
+}
+console.log(JSON.stringify(synthetic(),null,2));
+// Observed: {"checks":121,"negative":63,"positive":58,"zero":0}
