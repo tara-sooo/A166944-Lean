@@ -79,6 +79,36 @@ function cut(X){
 }
 console.log(JSON.stringify({adaptive:[adaptive(300000,7,13,97,8),adaptive(1000000,11,17,127,8),adaptive(3000000,13,19,181,8)],cuts:[cut(30000),cut(300000),cut(1000000)]},null,2));
 
+function independentMarkedCut(X,T){
+ const [sp]=spf(2*X+2),Y=Math.sqrt(2*X+1),L=Math.log(X),max=Math.floor(2*X/6);
+ const q=b=>Math.min(sp[b-1],sp[b+1]);
+ const largest=n=>{let p=0;while(n>1){p=sp[n];n/=p}return p};
+ const H=b=>[-1,1].map(e=>largest(b+e)).map(p=>p>Y?Math.log(p)/L:0);
+ const F=new Int32Array(max+1);
+ for(let i=1;i<=max;i++)F[i]=i-d(q(6*i))/6;
+ let cases=0,checks=0,totalMarked=0,totalCross=0,totalPairs=0;
+ for(let t=T;t<T+600;t+=6){
+  const lo=Math.floor(t/6)+1,hi=Math.min(max,lo+200);
+  const mass=new Float64Array(hi+1),naive=new Map();for(let i=lo;i<=hi;i++)mass[i]=1;
+  for(let i=hi;i>=lo;i--){if(F[i]>=lo)mass[F[i]]+=mass[i]}
+  for(let i=lo;i<=hi;i++){
+   let j=i;while(F[j]>=lo)j=F[j];
+   if(F[j]>0)naive.set(j,(naive.get(j)||0)+1);
+  }
+  let J=0,JD=0,D=0,E=0,W=0,M=0,A=0;
+  for(let i=lo;i<=hi;i++)if(F[i]>0&&F[i]<lo){
+   let w=mass[i],b=6*i,h=H(b);assert(w===(naive.get(i)||0),"independent cut mass");
+   J++;W+=w;E+=w*(w-1);M+=w*(h[0]+h[1]);A=Math.max(A,Math.log(b+1)/L);
+   if(h[0]&&h[1]){JD++;D+=w;assert(q(b)<=(b+1)/Y,"marked edge cap")}
+  }
+  assert(M<=A*(W+D)+1e-8&&D*D<=JD*(E+W)+1e-8&&W*W<=J*(E+W)+1e-8,"cut energy");
+  cases++;checks+=3;totalMarked+=D;totalCross+=W;totalPairs+=E;
+ }
+ assert(totalCross>0&&totalMarked>0&&totalPairs>0,"nonvacuous marked test");
+ return {X,T,cases,checks,totalMarked,totalCross,totalPairs};
+}
+console.log(JSON.stringify({independentLocalCut:[independentMarkedCut(300000,24000),independentMarkedCut(1000000,900000)]},null,2));
+
 // Executed in chat ECMAScript runtime, not Node/Lean:
 /*
 {
@@ -369,6 +399,28 @@ console.log(JSON.stringify({adaptive:[adaptive(300000,7,13,97,8),adaptive(100000
           "A": 0.9923820348643594
         }
       ]
+    }
+  ]
+}
+{
+  "independentLocalCut": [
+    {
+      "X": 300000,
+      "T": 24000,
+      "cases": 100,
+      "checks": 300,
+      "totalMarked": 478,
+      "totalCross": 4342,
+      "totalPairs": 157222
+    },
+    {
+      "X": 1000000,
+      "T": 900000,
+      "cases": 100,
+      "checks": 300,
+      "totalMarked": 3159,
+      "totalCross": 3919,
+      "totalPairs": 133660
     }
   ]
 }
