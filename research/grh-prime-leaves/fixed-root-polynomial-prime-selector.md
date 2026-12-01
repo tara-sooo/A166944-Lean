@@ -118,3 +118,47 @@ A slow diagonal R(X)->infty, R<=exp(sqrt L), exists such that the same asymptoti
 ## 6. Finite execution and persistence
 
 [Audit](https://github.com/tara-sooo/A166944-Lean/blob/31433383eafc2a2acf8e598d1f3331457dd5e678/research/grh-prime-leaves/polynomial-root-selector-audit.mjs), commit 31433383eafc2a2acf8e598d1f3331457dd5e678, blob ad6f054d90297d3a1b86ce224ffafc3d4484d48c. Run node research/grh-prime-leaves/polynomial-root-selector-audit.mjs. Executed in chat ECMAScript, not Node/Lean. Actual n<=600002: 1,200,002 cubic/quintic root selector tests, max floating-point difference 7.16e-16, two squarefree odd >=7-factor cases (max residual 2.62e-16). 650 synthetic positive integer log-weight partitions for r=1..13, exact BigInt subset sums, 200 high odd-factor zero tests, exact complement and gate identity. 11 primes p<=31 enumerated all residues mod p^2, exact four local densities. Four slabs X=10k,50k,100k,300k, verified exact finite covariance expansion (32.7 before replacing mixed sums by asymptotic values) to floating tolerance. Finite AA/PA/AP values are not checks of the asymptotic constant; finite U correlations remain negative, and no extrapolation made. Both source and audit exact committed readbacks required. No new Lean declaration or proof of twin infinitude. No main/unconditional branch changes; literature priority of new polynomial reduction not established.
+
+## 7. NEW absolute concentration at the true twin scale, without any conjecture
+
+The previous expansion (32.9) has large absolute harmonic mass if its individual divisor coefficients are opened. The **actual polynomial selector product** has a much better absolute estimate. For fixed odd k,l>=5 and fixed integer 5<=K<=min(k,l), we prove
+    sum |A_k(n) A_l(n+2)| <<_{k,l,K} X/L^2,
+    sum |U_k(n) U_l(n+2)| <<_{k,l,K} X/L^2,              (32.10)
+and for 2<=y<=X, eta=log y/L,
+    sum_{P^-(n(n+2))<=y} |U_k(n) U_l(n+2)|
+      <<_{k,l,K} (X/L^2) *
+             [eta(1+log(1/eta)) if K=5; eta if K>=6].    (32.11)
+The same bound holds with A at either or both endpoints, or P in place of A or U when dominated by A. Moreover for large fixed R>K+2,
+    sum_{Omega(n)+Omega(n+2)>=R} |U_k(n)U_l(n+2)|
+      <<_{k,l,K} X/[L^2 (R-K+1)^(K-4)].                 (32.12)
+All these are unconditional, including uniformity in y and R (if R impossible the sum is zero).
+
+External input: J. D. Lichtman and J. Teravainen, On the Hardy–Littlewood–Chowla conjecture on average, Forum Math. Sigma 10 (2022), e57, DOI 10.1017/fms.2022.54, [HTML §2.3 Definition 2.9 and Lemma 2.10](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/on-the-hardylittlewoodchowla-conjecture-on-average/C19085D31D180641DCE8C6208B5061DA), opened and exact statement checked 2026-12-02. This is the Henriot/Nair–Tenenbaum upper bound, NOT their conjectural asymptotic. For nonnegative multiplicative f,g with f(p^nu),g(p^nu)<=2^nu and f(n),g(n)<=tau(n) (so the required uniform n^epsilon bound holds), fixed shifts 1 and 3 give
+    sum_{n,n+2 in I} f(n)g(n+2)
+        << X/L^2 (sum_{a<=sqrt(3X)} f(a)/a)
+                       (sum_{b<=sqrt(3X)} g(b)/b).      (NT)
+Use variable n-1 and large parameter 3X to fit their positive shifts and lower endpoint sqrt(3X); the discriminant factor has only p=2 and is uniformly bounded, and the local sieve product is O(L^-2) by Mertens. The growth constants are uniform in every moving weight below. For f(p^nu)=0 for nu>=2, Euler product bounds the harmonic sum by exp(sum_{p<=sqrt(3X)} f(p)/p). No lower bound on f is needed. This established upper estimate is used only for actual absolute concentration.
+
+Proof of (32.10)-(32.12):
+
+(a) Only squarefree n,n+2 contribute. Let x_i=log p_i/log n, f(t)=t_+^k. Then A_k(n) is the r-fold finite difference prod_i Delta_{2x_i} f(1), with Delta_h f(t)=f(t)-f(t-h). For ANY selected j<=k prime factors, apply their differences by j-fold integration of f^(j), bounded on t<=1 by k!/(k-j)! (j=k valid by absolute continuity and a.e. bounded kth derivative). Each remaining difference costs at most 2 in sup norm. Thus
+    |A_k(n)| <= tau(n) [k!/(k-j)!] prod_{p selected} (log p/log n).
+The same holds for l on n+2; |U_k|<=k |A_k| by its root sum, and P<=|A_k|. Select factors across the two integers, with at most K<=min(k,l) in total, and use the product of the two bounds. Constants depend only on k,l,K.
+
+(b) If the combined factor count is at least K, partition according to the K-th smallest prime factor (counting both endpoints), on dyadic LOG bands (v/2,v] for its log, with v=log(3X)*2^-j until the band contains log 2. Set Z=exp(v/2). The factors <=Z number fewer than K; include ALL of them in a selection of K factors with logs <=v. Then the product of selected log fractions is at most
+    (v/L)^K prod_{p<=Z, p|n or p|n+2} (log p/v),
+counting factors with multiplicity across the two endpoints. On the squarefree pair, gcd(n,n+2)=1 (both odd), so they are in fact distinct. Define a nonnegative multiplicative weight f_v by f_v(p)=2 log p/v for p<=Z, f_v(p)=2 otherwise, f_v(p^nu)=0 for nu>=2. The actual product is bounded on this band by C_{k,l,K}(v/L)^K f_v(n)f_v(n+2). The harmonic small-prime sum sum_{p<=Z}(log p)/(vp)=O(1). The remaining prime reciprocal sum <=log(L/v)+O(1) uniformly v>=log2, by Mertens. Apply (NT) to get absolute band mass
+    <<_{k,l,K} (X/L^2)(v/L)^(K-4).                     (32.13)
+No counting error dependent on the number of actual factor lists. The dyadic sum converges geometrically because K>4.
+
+(c) If at least one factor is <=y and log y<=v/2, boost f_v(p) for p<=y by the factor v/log y. These prime values remain <=2; their harmonic sum is again O(1), so the same Euler/NT estimate holds. On the specified event the product of the boosted weights is at least v/log y times the original. Thus the band bound (32.13) gains the factor log y/v. If log y>v/2, use the original bound; overall a factor O(min(1,log y/v)). Sum the geometric bands below v~log y and above it. For K=5 the latter each cost O(eta), with O(1+log(1/eta)) bands; for K>=6 their weights form a convergent geometric sum O(eta). This proves (32.11) on the >=K sector.
+
+(d) For combined factor count <K, select ALL factors in (a). Put v=log(3X) and f(p)=2 log p/v for p<=3X, f(p)=2 otherwise, f(p^nu)=0 for nu>=2. The harmless factor (v/L)^(K-1) is bounded. The harmonic prime sum is O(1), so (NT) gives O(X/L^2). The same boost of p<=y by v/log y gives O(eta X/L^2). This finishes (32.10)-(32.11).
+
+(e) If combined count >=R, the K-th smallest log is <=log(n(n+2))/(R-K+1)< 2log(3X)/(R-K+1). Sum (32.13) only for bands v<=4log(3X)/(R-K+1); this proves (32.12).
+
+Consequences: with k=l=5, choosing y=exp(sqrt L) removes ALL pairs with any prime factor below y at relative error O(L^(-1/2) log L), not just pairs containing many low primes. More generally y=X^eta with small fixed eta costs O(eta(1+log(1/eta))) of the twin scale, and each remaining endpoint has at most floor(log(2X)/(eta L)) factors. Choose k=l>=7 and K=6 for the stronger O(eta) tail. Also the total variation of the actual signed product is bounded at the twin scale; absolute harmonic growth O(L^2) in the opened divisor sum is not its intrinsic mass. This permits approximation by finite continuous functions of normalized prime-log partitions on the compact polynomial-rough sector. For fixed eta the actual number of such pairs is <<_eta X/L^2 by the ordinary two-form upper sieve (or NT with rough indicator); hence approximation errors there are relative. The root multiplier depends only on the bounded factor count. Tightness of this weighted sector is not the missing relative joint factorization law. In particular the authorized ordinary Elliott (fixed functions) and consecutive-integer Dickman do not directly evaluate this rare polynomial-rough pair measure at gap2.
+
+The practical remaining goal can now be restricted to the actual two-point signed covariance on polynomial-rough endpoints with finitely many factors and an arbitrarily small absolute discarded mass. One can attempt a finite-dimensional factor-partition comparison using Green methods or a relative signed rough correlation, rather than requiring uniform errors over all square-root divisor moduli. None of (32.10)-(32.12) alone proves a positive gap in (32.8).
+
+Extended audit at [commit 2f068485](https://github.com/tara-sooo/A166944-Lean/blob/2f0684858a9e11d5b90688db0435bba148f23543/research/grh-prime-leaves/polynomial-root-selector-audit.mjs), blob bf87fa854ca0634977471aeb827d40afd5fea827, exact remote readback: 2480 exact BigInt derivative majorant checks, 443 combined five-factor product checks and 443 adaptive band selection/weight checks. These verify the finite inequalities, not NT asymptotics or a new Lean statement.
