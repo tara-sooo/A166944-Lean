@@ -99,3 +99,30 @@ Important obstruction: XXXVI §4 already exhibits exactly equal half-level mark 
 The actual finite audit in audit.mjs was executed in the chat ECMAScript runtime, not Lean. It checks exact final path/edge identity, monotone mass, heavy birth count, first-use/light budget, cut integral, endpoint classification, far-pair inequality and sampled-rank implication, plus a synthetic collision control. Bounds w=101,401,1009,2003,4001 (largest X=2,001,000, N=333,501). Minimum cuts at all five tested scales have K=0; the chosen M yields no heavy edges in these samples. Thus these real examples test exact identities and zero-cut certificates, NOT the difficult positive-cut/heavy/far-merger regime. Additional diagnostics, where present, are only finite controls. Paper-level results are distinct from finite checks. No Lean executable or kernel proof was run; no new formal declarations. No external literature priority assessment. No claim of complete re-proof of the existing sieve estimates or all earlier branch results.
 
 Most focused next open questions: (1) upper bound R_H on the final heavy physical backbone rather than all stage-level macro currents; (2) prove (C) is violated, or (D) holds, on an unbounded set of critical scales, or find an actual positive-cut counterexample to the candidate rank bound; (3) conditional, bound only positive odd>=5 sector in (E) and establish sufficient margin in (F)+(G), or obtain an estimate at delta>1/5. A solution to any route would still require a formal bridge and independent verification. The original A166944 record conjecture is untouched.
+
+## 6. Evaluate the signed marked main coefficient: a Dickman identity and a genuine error-budget conflict
+
+For fixed alpha,delta in (F), put t=alpha/delta and
+    F(t)=sum_{k=0}^{floor(t)} (-1)^k/k! int_{u_i>=1, sum u_i<=t} prod_i (du_i/u_i).
+The k=0 integral is 1. The ordinary PNT/Mertens harmonic sum on each fixed prime-exponent interval, the negligible repeated-prime diagonal (O(1/z)), and weak convergence of the finite product measures on these compact domains (boundary of sum u_i=t has measure zero) give
+    sum_{a in A} mu(a)/phi(a) = F(t)+o_{alpha,delta}(1).
+Indeed each squarefree a is counted by all k! permutations, each prime weight is 1/(p-1), and u_i=log p_i/log z. The corresponding unsigned sum is bounded by the full Euler product over z<p<=X^alpha, O(t) for fixed delta, by Mertens.
+
+Differentiate the simplex integrals I_k(t) away from integer endpoints. Multiplying the derivative by t=sum u_i on the boundary and using symmetry gives t I_k'(t)=k I_{k-1}(t-1). Hence t F'(t)=-F(t-1), F=1 on [0,1], i.e. F is the Dickman function rho(t). For t>=1 it satisfies t rho(t)=int_{t-1}^t rho(u)du by differentiation and the value at 1. This also proves positivity (a first zero is impossible) and monotonicity, without importing a joint Dickman conjecture. Repeatedly using t rho(t)<=rho(t-1) gives rho(t)<=1/floor(t)! for t>=1. Thus (F) has a strictly positive leading product coefficient:
+    V_P(z) sum_I P * rho(alpha/delta)
+        ~ [S exp(-gamma)/delta] rho(alpha/delta) X/log²X.
+This does NOT imply that its signed actual sum is positive. For fixed alpha,delta,beta, the relative error in the proved (36.1) contributes O(E(beta/delta) * alpha/delta) inside the coefficient, and an unsigned near-half approximation cost in (G). To evaluate B(n), alpha=1/2-eta, beta<eta. When eta is small and then delta is small, t=alpha/delta is much larger than s=beta/delta. The stated envelope E(s)<<exp(-c s log s) (with unspecified fixed c>0) cannot on its own guarantee an error smaller than rho(t): for sufficiently small eta, c beta<alpha, and even the factorial upper bound on rho(t) decays faster than this available majorant as delta->0 (Stirling). This is a comparison of bounds, not a lower bound on the true error. The O_delta(eta) cost in (G) is also not uniform as delta->0. Moving alpha closer to the true half-level can therefore make the positivity proof LESS accessible. If instead alpha is small and beta appreciably larger, the marked law can be much more accurate relative to this coefficient, but B_alpha no longer cancels the even sectors pointwise. A new estimate at the half-level, or an effective inequality controlling the missing interval and the odd positive sector, is needed. No use of a joint Dickman hypothesis in this calculation.
+
+## 7. Extra finite controls
+
+controls.mjs executed in chat ECMAScript, exact remote source readback. To exercise the nonzero crossing and heavy-edge branches not reached in audit.mjs, select a maximum-K cut in the same cut interval and use all origins strictly above it; use deliberately small thresholds M=2,5,16 (not the asymptotic M). These are controls of the algebra, not evidence for the difficult finite-twin regime.
+
+w | X | K | upper tags crossing | sample rank / marks
+101 | 1272 | 2 | 11 | 0/5
+401 | 20100 | 5 | 35 | 0/11
+1009 | 127260 | 7 | 41 | 0/15
+2003 | 501498 | 10 | 65 | 0/21
+
+At X=501498 and M=16, 15961 heavy edges, light=6802260, heavy-first=27658248, heavy-repeat=4758690, sum D=39219198. For all four slabs and all three M, the identities and capacity inequalities pass. Far pair counts are zero at the large separation threshold; these controls do not test a macroscopic coalescence world.
+
+Independent exact squarefree divisor enumeration for every squarefree 2<=n<=300000: 182377 cases, 91298 even Omega (all B=0), 61104 triples (all B in {0,-2} with the stated criterion), 25997 primes (all B=1); 1707 odd>=5 with B>0. The explicit squarefree product 101*103*107*109*113=13710311357 gives B=6. This disproves the universal pointwise claim B<=0 for all composites (not a statement about its partner). Reproduction: node research/independent-route-shortening/audit.mjs and node research/independent-route-shortening/controls.mjs; the actual executions used ECMAScript in chat, not a Node subprocess or Lean.
