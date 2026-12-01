@@ -11,10 +11,21 @@ function sieve(N){
  return {sp,d,ps,prime:n=>n>=2&&sp[n]===n};
 }
 function physical(){
- const N=300000,groups=[[5,7,11,13],[17,19,23,29]],V=groups.map(g=>g.reduce((s,p)=>s+1/p,0)),q=.5,M=2;
- const {d}=sieve(N),states=[],at=new Map(),perms=[[0,1],[1,0]],jointPerms=perms.flatMap(a=>perms.map(b=>[a,b]));
+ const N=300000,groups=[[3,5,7,11,13],[17,19,23,29,31]],V=groups.map(g=>g.reduce((s,p)=>s+1/p,0)),q=.5,M=2;
+ const {d,ps}=sieve(N),states=[],at=new Map(),perms=[[0,1],[1,0]],jointPerms=perms.flatMap(a=>perms.map(b=>[a,b]));
  const lists=a=>a.flatMap(p=>a.filter(r=>r!==p).map(r=>[p,r]));
- for(let n=1;n<=N;n++){
+ // The unrestricted two-group comparison needs five distinct labels in
+ // EACH group (two source, two target, one auxiliary). Construct a sparse
+ // carrier with actual comparison edges by CRT; retain ordinary small positions.
+ const positions=new Set();for(let n=1;n<=N;n++)positions.add(n);
+ function crt(pins){let a=0,m=1;for(let [p,r] of pins){let h=0;while(mod(a+h*m-r,p)!==0)h++;a+=h*m;m*=p;}return a||m}
+ let forced=0;
+ for(let i=0;i<5;i++)for(let j=0;j<5;j++)for(let o=0;o<3;o++){
+  let aux=[groups[0][i],groups[1][j]],D=aux[0]*aux[1],pins=[];
+  for(let h=0;h<2;h++){let a=groups[h].filter(p=>p!==aux[h]);a=a.slice(o).concat(a.slice(0,o));pins.push([a[0],0],[a[1],0],[a[2],-2*D],[a[3],-2*D]);}
+  let n=crt(pins);assert(Number.isSafeInteger(n+2*D),"safe exact CRT carrier");positions.add(n);positions.add(n+2*D);forced++;
+ }
+ for(let n of positions){
   let div=groups.map(g=>g.filter(p=>n%p===0));if(div.some(g=>g.length<M))continue;
   let ids=[];for(let a of lists(div[0]))for(let b of lists(div[1])){
    let id=states.length;states.push({n,p:[a,b],w:div.map(g=>g.length)});ids.push(id);
@@ -44,9 +55,10 @@ function physical(){
  }
  const max=a=>a.reduce((s,v)=>Math.max(s,v),0),norm=a=>Math.sqrt(a.reduce((s,v)=>s+v*v,0));
  for(let pat=0;pat<2;pat++){assert(max(rowsByPattern[pat])<=bounds[pat]*(1+1e-9),"absolute frame row bound");assert(max(colsByPattern[pat])<=bounds[pat]*(1+1e-9),"absolute frame column bound")}
+ assert(fr[0]>0&&fr[1]>0,"both raw and signed comparison frames present");
  const r=max(R),c=max(C),schur=Math.sqrt(r*c);
  assert(norm(Ag)<=schur*norm(g)*(1+1e-9),"Schur bound on actual finite vector");
- let coeff=states.map(s=>{let n=s.n;for(let p of groups.flat())while(n%p===0)n/=p;return d[n]**2});
+ let coeff=states.map(s=>{let n=s.n;for(let p of groups.flat())while(n%p===0)n/=p;if(n<=N)return d[n]**2;let z=1;for(let p of ps){if(p*p>n)break;let e=0;while(n%p===0){n/=p;e++}z*=e+1}if(n>1)z*=2;return z**2});
  let moment4=m0*coeff.reduce((s,a)=>s+a**4,0),tails=[];
  for(let K of [2,4,8,16,32,64]){
   let f=coeff.map(a=>a>K?Math.sqrt(m0)*a:0),lhs=Math.abs(f.reduce((s,a,i)=>s+a*Ag[i],0));
@@ -54,7 +66,7 @@ function physical(){
   assert(lhs<=schur*norm(f)*norm(g)*(1+1e-9),"signed pairing tail");
   tails.push({K,tailStates:coeff.filter(a=>a>K).length,tailEnergy:norm(f)**2});
  }
- return {N,states:states.length,positions:at.size,frames:fr,matrixEntries:entry.size,rows:R.length,columns:C.length,explicitPatternBounds:bounds,actualAbsoluteRowMax:r,actualAbsoluteColMax:c,tailChecks:tails};
+ return {N,forcedComparisonCarrierPairs:forced,states:states.length,positions:at.size,frames:fr,matrixEntries:entry.size,rows:R.length,columns:C.length,explicitPatternBounds:bounds,actualAbsoluteRowMax:r,actualAbsoluteColMax:c,tailChecks:tails};
 }
 function history(){
  const N=160000,v=7,V=43,W=53,k=4,{sp,ps}=sieve(N+10),small=ps.filter(p=>p<=v),histp=ps.filter(p=>p<=V),wp=ps.filter(p=>p<=W),P=small.reduce((a,p)=>a*p,1);
@@ -139,51 +151,52 @@ console.log(JSON.stringify({physical:physical(),history:history(),primeLift:prim
 {
   "physical": {
     "N": 300000,
-    "states": 1400,
-    "positions": 318,
+    "forcedComparisonCarrierPairs": 75,
+    "states": 6864,
+    "positions": 1244,
     "frames": [
-      304,
-      0
+      5568,
+      19712
     ],
-    "matrixEntries": 304,
-    "rows": 1400,
-    "columns": 1400,
+    "matrixEntries": 6800,
+    "rows": 6864,
+    "columns": 6864,
     "explicitPatternBounds": [
-      46.519902071466255,
-      7694.58235996021
+      24.051561679958446,
+      2856.6796012091136
     ],
-    "actualAbsoluteRowMax": 5.168878007940694,
-    "actualAbsoluteColMax": 2.584439003970347,
+    "actualAbsoluteRowMax": 17.96277271329674,
+    "actualAbsoluteColMax": 17.962772713296733,
     "tailChecks": [
       {
         "K": 2,
-        "tailStates": 912,
-        "tailEnergy": 18895756.892073322
+        "tailStates": 3884,
+        "tailEnergy": 32847473.26091062
       },
       {
         "K": 4,
-        "tailStates": 496,
-        "tailEnergy": 18184435.50057483
+        "tailStates": 1820,
+        "tailEnergy": 31904083.38940774
       },
       {
         "K": 8,
-        "tailStates": 496,
-        "tailEnergy": 18184435.50057483
+        "tailStates": 1820,
+        "tailEnergy": 31904083.38940774
       },
       {
         "K": 16,
-        "tailStates": 80,
-        "tailEnergy": 10842948.975577254
+        "tailStates": 408,
+        "tailEnergy": 25637328.214643177
       },
       {
         "K": 32,
-        "tailStates": 60,
-        "tailEnergy": 9507083.982528606
+        "tailStates": 248,
+        "tailEnergy": 22780648.61343409
       },
       {
         "K": 64,
-        "tailStates": 0,
-        "tailEnergy": 0
+        "tailStates": 24,
+        "tailEnergy": 9309576.018788356
       }
     ]
   },
