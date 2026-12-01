@@ -136,11 +136,50 @@ function separated(X,P,H,umults,D){
  ok(crtTotal===pairChecks,"total CRT count");
  return {X,P,H,shifts,umults,D,labels:labs.length,rowChecks,pairChecks,invalid,positive,weightSum,diagonal};
 }
-console.log(JSON.stringify({runs:[run(200000,[5,7,11,13],1000),run(600000,[7,11,13,17,19],2000),run(1200000,[11,13,17,19,23],3000)],valuation:valuation(),separated:separated(120000,[5,7,11],101,[1,5,25,35],150)},null,2));
+// General prime-order signed color filter: exact integer numerator over all prime colors.
+function colorFilter(){
+ let checks=0,examples=0;
+ for(let J of [2,3,5]){
+  const vectors=[];
+  for(let k=0;k<216;k++){let t=k,v=[];for(let i=0;i<3;i++){v.push(t%6);t=Math.floor(t/6)}vectors.push(v)}
+  for(let i=0;i<vectors.length;i++)for(let j=0;j<vectors.length;j+=7){
+   let a=vectors[i],b=vectors[j],sum=0;
+   for(let k=0;k<J**3;k++){let t=k,c=0;for(let i=0;i<3;i++){c+=(a[i]-b[i])*(t%J);t=Math.floor(t/J)}sum+=J*Number(mod(c,J)===0)-1;checks++}
+   ok(sum===(J-1)*J**3*Number(a.every((x,i)=>mod(x-b[i],J)===0)),"prime-order character extraction");examples++;
+  }
+ }
+ return {checks,examples};
+}
+// Local singular-series factors from exact triples of nonzero residues.
+function localSingular(){
+ let cases=0,zeros=0;
+ for(let r of [2,3,5,7,11,13,17,19]){
+  for(let a=0;a<r;a++)for(let b=0;b<r;b++)for(let u=0;u<r;u++){
+   let z=Number(a===0)+Number(b===0)+Number(u===0);
+   if(z===3)continue;
+   // Count a*x-b*y+u*v=0, x,y,v nonzero; iterate two free variables.
+   let coeff=[a,mod(-b,r),u],k=coeff.findIndex(x=>x!==0),rest=[0,1,2].filter(i=>i!==k),count=0;
+   let i0=inv(coeff[k],r);
+   for(let x=1;x<r;x++)for(let y=1;y<r;y++)if(mod((-coeff[rest[0]]*x-coeff[rest[1]]*y)*i0,r)!==0)count++;
+   let expected=z===0?(r-1)*(r-2):z===1?(r-1)**2:0;
+   ok(count===expected,"local three-prime factor");cases++;if(!count)zeros++;
+  }
+ }
+ return {cases,zeros};
+}
+console.log(JSON.stringify({colorFilter:colorFilter(),localSingular:localSingular(),runs:[run(200000,[5,7,11,13],1000),run(600000,[7,11,13,17,19],2000),run(1200000,[11,13,17,19,23],3000)],valuation:valuation(),separated:separated(120000,[5,7,11],101,[1,5,25,35],150)},null,2));
 
 // Actual execution in chat ECMAScript runtime (not Node/Lean):
 /*
 {
+  "colorFilter": {
+    "checks": 1071360,
+    "examples": 20088
+  },
+  "localSingular": {
+    "cases": 15795,
+    "zeros": 208
+  },
   "runs": [
     {
       "X": 200000,
