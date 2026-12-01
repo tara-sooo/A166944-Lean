@@ -27,3 +27,18 @@ function audit(){
 console.log(JSON.stringify(audit(),null,2));
 // Observed result:
 // {"N":1000000,"E":2000000,"physicalPositions":13992,"roughCoreVertices":4449,"verticesWithRightRoughNeighbor":1014,"rawFrames":3204,"comparisonFrames":235,"minComparisonQuotientGap":474,"rawCovarianceTimes64":-3204,"comparisonCovarianceTimes64":0,"selectedInOneSample":558,"examples":{"raw":{"n":1001065,"s":{"p":5,"q":13,"D":65,"a":15401},"t":{"p":5,"q":13,"D":65,"a":15403}},"comparison":{"n":1039285,"s":{"p":5,"q":13,"D":65,"a":15989},"t":{"p":7,"q":17,"D":119,"a":8737},"aux":[11,19]}}}
+
+function repairAudit(){
+ const lo=4700,hi=31000,width=500,primes=[2,3,5,7,11,13,17,19];const rough=n=>n>=lo&&n<hi&&primes.every(p=>n%p!==0);
+ const cells=[];for(let a=lo;a<hi;a+=width){let b=Math.min(a+width,hi),v=[];for(let n=a;n<b;n++)if(rough(n))v.push(n);cells.push({a,b,v,target:Math.floor(v.length/8)});}
+ let state=42;const draw=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return (state>>>16)%8;};const S=new Set();for(let n=lo;n<hi;n++){if(!rough(n)||rough(n-2))continue;let r=draw();if(r===0)S.add(n);if(r===1&&rough(n+2))S.add(n+2);}
+ const old=new Set(S);let boundaries=0,added=0,removed=0;
+ for(let i=1;i<cells.length;i++){let b=cells[i].a;for(let n=b-2;n<b;n++)if(rough(n)&&rough(n+2)){boundaries++;if(S.delete(n))removed++;if(S.delete(n+2))removed++;}}
+ for(const c of cells){let count=c.v.filter(n=>S.has(n)).length;for(const n of c.v){if(count<=c.target)break;if(S.delete(n)){count--;removed++;}}
+ for(const n of c.v){if(count>=c.target)break;if(n<c.a+2||n>=c.b-2||S.has(n)||S.has(n-2)||S.has(n+2))continue;S.add(n);count++;added++;}
+ if(count!==c.target||c.v.filter(n=>S.has(n)).length!==c.target)throw Error("cell count repair failed");}
+ for(const n of S)if(S.has(n+2)||S.has(n-2))throw Error("repair created twins");
+ return {cells:cells.length,roughVertices:cells.reduce((s,c)=>s+c.v.length,0),target:cells.reduce((s,c)=>s+c.target,0),initial:old.size,final:S.size,boundaries,added,removed};
+}
+console.log(JSON.stringify(repairAudit(),null,2));
+// Observed cell repair: {"cells":53,"roughVertices":4497,"target":529,"initial":550,"final":529,"boundaries":7,"added":53,"removed":74}
