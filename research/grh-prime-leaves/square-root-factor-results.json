@@ -1,0 +1,208 @@
+{
+  "exhaustive": [
+    {
+      "X": 24,
+      "absorbed": 1,
+      "equality_labels": 1,
+      "large_root": 7
+    },
+    {
+      "X": 84,
+      "absorbed": 2,
+      "equality_labels": 1,
+      "large_root": 26
+    },
+    {
+      "X": 5100,
+      "absorbed": 17,
+      "equality_labels": 1,
+      "large_root": 1683
+    },
+    {
+      "X": 12200,
+      "absorbed": 29,
+      "equality_labels": 0,
+      "large_root": 4037
+    }
+  ],
+  "tags": [
+    {
+      "X": 300000,
+      "v": 13,
+      "z": 37,
+      "tags": 30,
+      "two_factors_at_low_stop": 24,
+      "two_interior_at_low_stop": 9,
+      "nonterminal_renewals": 25,
+      "unit_after_repair_checks": 16,
+      "two_factors_after_renewal": 17,
+      "disjoint_marker_checks": 25,
+      "minus_replacements": 13,
+      "path_steps": 483,
+      "large_root": 30,
+      "example": {
+        "B": 483762,
+        "S": 483738,
+        "q": 97,
+        "T": 483642,
+        "old": [
+          2131,
+          4987
+        ],
+        "new": [
+          5827,
+          483643
+        ],
+        "old_factorizations": [
+          [
+            227,
+            2131
+          ],
+          [
+            97,
+            4987
+          ]
+        ],
+        "new_factorizations": [
+          [
+            83,
+            5827
+          ],
+          [
+            483643
+          ]
+        ]
+      }
+    },
+    {
+      "X": 1000000,
+      "v": 17,
+      "z": 43,
+      "tags": 78,
+      "two_factors_at_low_stop": 65,
+      "two_interior_at_low_stop": 23,
+      "nonterminal_renewals": 71,
+      "unit_after_repair_checks": 57,
+      "disjoint_marker_checks": 71,
+      "minus_replacements": 58,
+      "path_steps": 1703,
+      "large_root": 78,
+      "two_factors_after_renewal": 61,
+      "example": {
+        "B": 1514652,
+        "S": 1514628,
+        "q": 31,
+        "T": 1514562,
+        "old": [
+          2341,
+          48859
+        ],
+        "new": [
+          1514561,
+          1514563
+        ],
+        "old_factorizations": [
+          [
+            647,
+            2341
+          ],
+          [
+            31,
+            48859
+          ]
+        ],
+        "new_factorizations": [
+          [
+            1514561
+          ],
+          [
+            1514563
+          ]
+        ]
+      }
+    },
+    {
+      "X": 3000000,
+      "v": 19,
+      "z": 67,
+      "tags": 145,
+      "two_interior_at_low_stop": 39,
+      "nonterminal_renewals": 121,
+      "unit_after_repair_checks": 117,
+      "two_factors_after_renewal": 99,
+      "disjoint_marker_checks": 121,
+      "minus_replacements": 102,
+      "path_steps": 2936,
+      "large_root": 145,
+      "two_factors_at_low_stop": 120,
+      "example": {
+        "B": 4517652,
+        "S": 4517628,
+        "q": 101,
+        "T": 4517520,
+        "old": [
+          39979,
+          44729
+        ],
+        "new": [
+          2861,
+          4517521
+        ],
+        "old_factorizations": [
+          [
+            113,
+            39979
+          ],
+          [
+            101,
+            44729
+          ]
+        ],
+        "new_factorizations": [
+          [
+            1579,
+            2861
+          ],
+          [
+            4517521
+          ]
+        ]
+      }
+    }
+  ],
+  "nested_crt": {
+    "B": 5743065249732,
+    "X": 3190591805406,
+    "v": 7,
+    "z": 19,
+    "pins": [
+      211,
+      265861
+    ],
+    "modulus": 11780300910,
+    "phase": 6058706562,
+    "vertices": [
+      5743065249708,
+      5743065249498,
+      5743064983638
+    ],
+    "minus_factorizations": [
+      [
+        7817,
+        734689171
+      ],
+      [
+        1687319,
+        3403663
+      ],
+      [
+        5743064983637
+      ]
+    ],
+    "square_root_factors": [
+      734689171,
+      3403663,
+      5743064983637
+    ]
+  }
+}
