@@ -88,82 +88,94 @@ function run(X){
  ok(expanded===centeredInt,"signed sieve exact expansion");
  return {X,z,A,m,cofactors:cof.length,R,Pm,Pp,T,centeredInt,gateTests,marked,pinChecks,rowChecks,indPins,boxChecks,detChecks,boxTotal,fakes,assignments,affine,modeChecks};
 }
-console.log(JSON.stringify([run(300000),run(1000000),run(3000000)],null,2));
+// Pointwise factorial-moment truncation identity used in the Poisson comparison.
+function choose(n,k){if(k<0||k>n)return 0n;let r=1n;for(let i=1;i<=k;i++)r=r*BigInt(n-i+1)/BigInt(i);return r}
+let truncationChecks=0;
+for(let n=0;n<=50;n++)for(let J=0;J<=20;J++)for(let t=0;t<=J;t++){
+ let s=0n;for(let j=t;j<=J;j++)s+=(j-t)%2?-choose(j,t)*choose(n,j):choose(j,t)*choose(n,j);
+ let e=s-BigInt(n===t);
+ ok(e*((J-t)%2?-1n:1n)>=0n,"alternating bound");
+ ok((e<0n?-e:e)<=choose(J+1,t)*choose(n,J+1),"factorial truncation error");truncationChecks++;
+}
+console.log(JSON.stringify({runs:[run(300000),run(1000000),run(3000000)],truncationChecks},null,2));
 
 // Actual execution in chat ECMAScript runtime (not Node or Lean):
 /*
-[
-  {
-    "X": 300000,
-    "z": 12.457309396155175,
-    "A": 43,
-    "m": 5,
-    "cofactors": 10,
-    "R": 17533,
-    "Pm": 6472,
-    "Pp": 6485,
-    "T": 2337,
-    "centeredInt": 11173,
-    "gateTests": 35066,
-    "marked": 19324,
-    "pinChecks": 26596,
-    "rowChecks": 20,
-    "indPins": 200,
-    "boxChecks": 100,
-    "detChecks": 91,
-    "boxTotal": 5324,
-    "fakes": 2987,
-    "assignments": 27,
-    "affine": 106365,
-    "modeChecks": 30000
-  },
-  {
-    "X": 1000000,
-    "z": 15.848931924611136,
-    "A": 63,
-    "m": 5,
-    "cofactors": 13,
-    "R": 49452,
-    "Pm": 18230,
-    "Pp": 18151,
-    "T": 6702,
-    "centeredInt": 35097,
-    "gateTests": 98904,
-    "marked": 53953,
-    "pinChecks": 73977,
-    "rowChecks": 26,
-    "indPins": 338,
-    "boxChecks": 169,
-    "detChecks": 157,
-    "boxTotal": 14722,
-    "fakes": 8020,
-    "assignments": 81,
-    "affine": 409090,
-    "modeChecks": 30000
-  },
-  {
-    "X": 3000000,
-    "z": 19.743504858348203,
-    "A": 87,
-    "m": 5,
-    "cofactors": 16,
-    "R": 117123,
-    "Pm": 44854,
-    "Pp": 44771,
-    "T": 16984,
-    "centeredInt": 93598,
-    "gateTests": 234246,
-    "marked": 128179,
-    "pinChecks": 169966,
-    "rowChecks": 32,
-    "indPins": 512,
-    "boxChecks": 256,
-    "detChecks": 241,
-    "boxTotal": 35052,
-    "fakes": 18068,
-    "assignments": 729,
-    "affine": 1516037,
-    "modeChecks": 30000
-  }
-]
+{
+  "runs": [
+    {
+      "X": 300000,
+      "z": 12.457309396155175,
+      "A": 43,
+      "m": 5,
+      "cofactors": 10,
+      "R": 17533,
+      "Pm": 6472,
+      "Pp": 6485,
+      "T": 2337,
+      "centeredInt": 11173,
+      "gateTests": 35066,
+      "marked": 19324,
+      "pinChecks": 26596,
+      "rowChecks": 20,
+      "indPins": 200,
+      "boxChecks": 100,
+      "detChecks": 91,
+      "boxTotal": 5324,
+      "fakes": 2987,
+      "assignments": 27,
+      "affine": 106365,
+      "modeChecks": 30000
+    },
+    {
+      "X": 1000000,
+      "z": 15.848931924611136,
+      "A": 63,
+      "m": 5,
+      "cofactors": 13,
+      "R": 49452,
+      "Pm": 18230,
+      "Pp": 18151,
+      "T": 6702,
+      "centeredInt": 35097,
+      "gateTests": 98904,
+      "marked": 53953,
+      "pinChecks": 73977,
+      "rowChecks": 26,
+      "indPins": 338,
+      "boxChecks": 169,
+      "detChecks": 157,
+      "boxTotal": 14722,
+      "fakes": 8020,
+      "assignments": 81,
+      "affine": 409090,
+      "modeChecks": 30000
+    },
+    {
+      "X": 3000000,
+      "z": 19.743504858348203,
+      "A": 87,
+      "m": 5,
+      "cofactors": 16,
+      "R": 117123,
+      "Pm": 44854,
+      "Pp": 44771,
+      "T": 16984,
+      "centeredInt": 93598,
+      "gateTests": 234246,
+      "marked": 128179,
+      "pinChecks": 169966,
+      "rowChecks": 32,
+      "indPins": 512,
+      "boxChecks": 256,
+      "detChecks": 241,
+      "boxTotal": 35052,
+      "fakes": 18068,
+      "assignments": 729,
+      "affine": 1516037,
+      "modeChecks": 30000
+    }
+  ],
+  "truncationChecks": 11781
+}
 */
