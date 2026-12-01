@@ -204,5 +204,131 @@
       3403663,
       5743064983637
     ]
-  }
+  },
+  "low_cuts": [
+    {
+      "X": 5832,
+      "cut": 110,
+      "origins": 100,
+      "all_crossing_edges": 1,
+      "failed": 4,
+      "crossed": 4,
+      "radius": 6,
+      "ordered_near_pairs": 6,
+      "ordered_far_pairs": 6
+    },
+    {
+      "X": 61250,
+      "cut": 352,
+      "origins": 100,
+      "all_crossing_edges": 2,
+      "failed": 11,
+      "crossed": 11,
+      "radius": 12,
+      "ordered_near_pairs": 34,
+      "ordered_far_pairs": 56
+    },
+    {
+      "X": 61250,
+      "cut": 358,
+      "origins": 100,
+      "all_crossing_edges": 1,
+      "failed": 10,
+      "crossed": 10,
+      "radius": 18,
+      "ordered_near_pairs": 48,
+      "ordered_far_pairs": 42
+    }
+  ],
+  "disjoint_merger": {
+    "X": 1000000,
+    "v": 17,
+    "z": 43,
+    "origins": [
+      1595082,
+      1598022
+    ],
+    "width": 96,
+    "prefix_factors": [
+      [
+        3919,
+        4733,
+        5407,
+        9907,
+        33937,
+        38903,
+        55001,
+        63803,
+        93827,
+        145007,
+        227869,
+        1595057,
+        1595063,
+        1595071,
+        1595081
+      ],
+      [
+        1481,
+        1559,
+        2741,
+        3907,
+        5309,
+        5417,
+        20753,
+        55103,
+        122921,
+        228281,
+        319601,
+        1597961,
+        1597969,
+        1597979,
+        1598011,
+        1598021
+      ]
+    ],
+    "first_common_vertex": 1595058,
+    "next_vertex": 1595040,
+    "root": 1593540
+  },
+  "trial_strips": [
+    {
+      "X": 300000,
+      "u": 5,
+      "trial_vertices": 97,
+      "prime_sides": [
+        48,
+        43
+      ],
+      "twin_vertices": 21,
+      "origins": 323,
+      "origin_weighted_visits": 582,
+      "roots_in_strip": 170
+    },
+    {
+      "X": 300000,
+      "u": 7,
+      "trial_vertices": 99,
+      "prime_sides": [
+        55,
+        52
+      ],
+      "twin_vertices": 30,
+      "origins": 452,
+      "origin_weighted_visits": 724,
+      "roots_in_strip": 230
+    },
+    {
+      "X": 300000,
+      "u": 11,
+      "trial_vertices": 123,
+      "prime_sides": [
+        69,
+        70
+      ],
+      "twin_vertices": 36,
+      "origins": 711,
+      "origin_weighted_visits": 1285,
+      "roots_in_strip": 373
+    }
+  ]
 }
