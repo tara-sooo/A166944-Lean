@@ -35,17 +35,22 @@ function run(X){
  let seeds=[];for(let b=Math.ceil(1.5*X/6)*6;b<=2*X;b+=6)
   if(b%30===12&&prime(b-1)&&[-2,-1,0,1,2].every(j=>(b+j)%7!==0)&&q(b)>7&&!inc.has(b))seeds.push(b);
  ok(seeds.length>0,"nonempty finite leaf population");
- const near=new Set();for(let b of seeds){for(let d=-2*h;d<=2*h;d+=6)if(byEnd.has(b+d)){near.add(b);break;}}
+ const near=new Set(),incidences=new Set();
+ for(let b of seeds)for(let d=-2*h;d<=2*h;d+=6)for(let x of byEnd.get(b+d)||[]){near.add(b);incidences.add(b+":"+x.e.A);}
+ // Fixed full-origin ancestry counts, independent of the sample.
+ const mass=new Map(seeds.map(b=>[b,1])),anc=new Map(seeds.map(b=>[b,new Set([b])]));
+ for(let b=6*Math.floor(2*X/6);b>=X;b-=6){let e=out.get(b),n=mass.get(b)||0;if(!e||!n)continue;mass.set(e.B,(mass.get(e.B)||0)+n);let v=anc.get(e.B)||new Set();for(let a of anc.get(b)||[]){ok(!v.has(a),"disjoint fixed incoming ancestries");v.add(a);}anc.set(e.B,v);}
+ let fullMassChecks=0;for(let [b,v] of anc){ok(v.size===mass.get(b),"ancestry count");fullMassChecks++;}
  let sampleResults=[];
  for(let stride of [1,2,3]){
   const sample=seeds.filter((_,i)=>i%stride===0),live=new Map(sample.map(b=>[b,{birth:b,last:b,high:null,trail:[]}]));
   let killed=0,roots=0,exits=0,far=0,short=0,long=0,shortBoth=0,shortBirth=0,shortBad=0,tailEdges=0,tailDistance=0;
-  let used=new Set(),tailUsed=new Set(),charges=new Set(),mixedCharges=new Set(),birthCharges=new Set(),badCharges=new Set();
+  let used=new Set(),tailUsed=new Set(),charges=new Set(),mixedCharges=new Set(),birthCharges=new Set(),badCharges=new Set(),disjointAncestryChecks=0,smallShortBoth=0,smallShortMixed=0,highTransitions=0,closeTransitions=0;
   for(let b=6*Math.floor(2*X/6);b>=X;b-=6){
    const list=live.get(b);if(!list)continue;live.delete(b);
    const e=out.get(b);if(!e){ok(q(b)===b-1,"terminal root");roots++;continue;}
    ok(!used.has(e.A),"one rep per edge");used.add(e.A);
-   if(e.p>=W){list.last=e.B;list.high=e;list.trail=[];}else list.trail.push(e);
+   if(e.p>=W){if(list.high){highTransitions++;if(list.high.B-e.A<=h){let k=[list.high.A,e.A].sort((x,y)=>x-y).join(':');ok(pairs.has(k),'near consecutive high edges');closeTransitions++;}}list.last=e.B;list.high=e;list.trail=[];}else list.trail.push(e);
    if(e.B<X){exits++;continue;}
    const old=live.get(e.B);if(!old){live.set(e.B,list);continue;}
    const tail=r=>r.last-e.B;
@@ -61,14 +66,16 @@ function run(X){
     }else{
      short++;ok(tail(a)<h,"both tails short");
      if(a.high&&c.high){
-      let k=[a.high.A,c.high.A].sort((x,y)=>x-y).join(":");ok(pairs.has(k)&&!charges.has(k),"unique nearby high pair");charges.add(k);shortBoth++;
+      let k=[a.high.A,c.high.A].sort((x,y)=>x-y).join(":");ok(pairs.has(k)&&!charges.has(k),"unique nearby high pair");charges.add(k);shortBoth++;let v=anc.get(a.high.A),w=anc.get(c.high.A);ok(v.has(a.birth)&&w.has(c.birth)&&[...v].every(b=>!w.has(b)),'incomparable high histories');disjointAncestryChecks++;if(Math.min(v.size,w.size)<=3)smallShortBoth++;
      }else{
       ok(a.high||c.high,"far births cannot both be close");
       let b0=a.high?c:a,hr=a.high?a:c;
       ok(near.has(b0.birth),"birth near high endpoint");
-      if(b0===c){ok(!birthCharges.has(b0.birth),"unique killed birth");birthCharges.add(b0.birth);shortBirth++;}
-      else if(bad.has(hr.high.A)){ok(!badCharges.has(hr.high.A),"unique killed bad high edge");badCharges.add(hr.high.A);shortBad++;}
-      else{let k=b0.birth+":"+hr.high.A;ok(!mixedCharges.has(k),"unique isolated endpoint birth");mixedCharges.add(k);shortBirth++;}
+      let k=b0.birth+":"+hr.high.A;
+      ok(incidences.has(k)&&!mixedCharges.has(k),"unique birth/high-edge incidence");
+      mixedCharges.add(k);shortBirth++;
+      let v=anc.get(hr.high.A);ok(v.has(hr.birth)&&!v.has(b0.birth),"mixed disjoint ancestry");disjointAncestryChecks++;
+      if(v.size<=3)smallShortMixed++;
      }
     }
    }
@@ -76,10 +83,10 @@ function run(X){
   }
   ok(live.size===0&&sample.length===killed+roots+exits,"representative conservation");
   ok(far===long+short&&short===shortBoth+shortBirth+shortBad,"tail partition");
-  ok(short<=pairs.size+bad.size+2*near.size,"short-tail capacity");
-  sampleResults.push({stride,sample:sample.length,killed,roots,exits,far,short,long,shortBoth,shortBirth,shortBad,tailEdges,tailDistance});
+  let sampled=new Set(sample),I=[...incidences].filter(k=>sampled.has(+k.split(':')[0])).length;ok(short<=pairs.size+I,"direct short-tail incidence capacity");
+  sampleResults.push({stride,sample:sample.length,killed,roots,exits,far,short,long,shortBoth,shortBirth,shortBad,tailEdges,tailDistance,disjointAncestryChecks,smallShortBoth,smallShortMixed,highTransitions,closeTransitions});
  }
- return {X,R,W,h,D0,edges:out.size,high:high.length,endpointChecks,nearPairs:pairs.size,badEdges:bad.size,detChecks,topCross,localChecks,seeds:seeds.length,nearSeeds:near.size,sampleResults};
+ return {X,R,W,h,D0,edges:out.size,high:high.length,endpointChecks,nearPairs:pairs.size,badEdges:bad.size,detChecks,topCross,localChecks,seeds:seeds.length,nearSeeds:near.size,incidences:incidences.size,fullMassChecks,sampleResults};
 }
 console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
 
@@ -102,6 +109,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "localChecks": 10914,
     "seeds": 250,
     "nearSeeds": 211,
+    "incidences": 385,
+    "fullMassChecks": 1169,
     "sampleResults": [
       {
         "stride": 1,
@@ -116,7 +125,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 0,
         "shortBad": 0,
         "tailEdges": 172,
-        "tailDistance": 5898
+        "tailDistance": 5898,
+        "disjointAncestryChecks": 4,
+        "smallShortBoth": 4,
+        "smallShortMixed": 0,
+        "highTransitions": 107,
+        "closeTransitions": 44
       },
       {
         "stride": 2,
@@ -131,7 +145,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 0,
         "shortBad": 0,
         "tailEdges": 40,
-        "tailDistance": 1332
+        "tailDistance": 1332,
+        "disjointAncestryChecks": 2,
+        "smallShortBoth": 2,
+        "smallShortMixed": 0,
+        "highTransitions": 70,
+        "closeTransitions": 30
       },
       {
         "stride": 3,
@@ -146,7 +165,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 0,
         "shortBad": 0,
         "tailEdges": 5,
-        "tailDistance": 144
+        "tailDistance": 144,
+        "disjointAncestryChecks": 0,
+        "smallShortBoth": 0,
+        "smallShortMixed": 0,
+        "highTransitions": 40,
+        "closeTransitions": 12
       }
     ]
   },
@@ -166,6 +190,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "localChecks": 35796,
     "seeds": 702,
     "nearSeeds": 608,
+    "incidences": 1249,
+    "fullMassChecks": 3680,
     "sampleResults": [
       {
         "stride": 1,
@@ -180,7 +206,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 3,
         "shortBad": 0,
         "tailEdges": 429,
-        "tailDistance": 15108
+        "tailDistance": 15108,
+        "disjointAncestryChecks": 16,
+        "smallShortBoth": 13,
+        "smallShortMixed": 3,
+        "highTransitions": 391,
+        "closeTransitions": 186
       },
       {
         "stride": 2,
@@ -195,7 +226,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 1,
         "shortBad": 0,
         "tailEdges": 116,
-        "tailDistance": 3984
+        "tailDistance": 3984,
+        "disjointAncestryChecks": 5,
+        "smallShortBoth": 4,
+        "smallShortMixed": 1,
+        "highTransitions": 238,
+        "closeTransitions": 103
       },
       {
         "stride": 3,
@@ -210,7 +246,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 0,
         "shortBad": 0,
         "tailEdges": 55,
-        "tailDistance": 1692
+        "tailDistance": 1692,
+        "disjointAncestryChecks": 0,
+        "smallShortBoth": 0,
+        "smallShortMixed": 0,
+        "highTransitions": 205,
+        "closeTransitions": 90
       }
     ]
   },
@@ -230,6 +271,8 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
     "localChecks": 61068,
     "seeds": 1354,
     "nearSeeds": 1190,
+    "incidences": 2581,
+    "fullMassChecks": 7352,
     "sampleResults": [
       {
         "stride": 1,
@@ -244,7 +287,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 3,
         "shortBad": 0,
         "tailEdges": 1070,
-        "tailDistance": 38250
+        "tailDistance": 38250,
+        "disjointAncestryChecks": 34,
+        "smallShortBoth": 31,
+        "smallShortMixed": 3,
+        "highTransitions": 820,
+        "closeTransitions": 369
       },
       {
         "stride": 2,
@@ -259,7 +307,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 2,
         "shortBad": 0,
         "tailEdges": 383,
-        "tailDistance": 13338
+        "tailDistance": 13338,
+        "disjointAncestryChecks": 11,
+        "smallShortBoth": 9,
+        "smallShortMixed": 2,
+        "highTransitions": 535,
+        "closeTransitions": 234
       },
       {
         "stride": 3,
@@ -274,7 +327,12 @@ console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
         "shortBirth": 0,
         "shortBad": 0,
         "tailEdges": 178,
-        "tailDistance": 6210
+        "tailDistance": 6210,
+        "disjointAncestryChecks": 4,
+        "smallShortBoth": 4,
+        "smallShortMixed": 0,
+        "highTransitions": 397,
+        "closeTransitions": 166
       }
     ]
   }
