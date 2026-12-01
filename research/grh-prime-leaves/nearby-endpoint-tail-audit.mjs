@@ -1,0 +1,281 @@
+// Nearby endpoints and edge-disjoint terminal tails in the actual positive macro forest.
+// node research/grh-prime-leaves/nearby-endpoint-tail-audit.mjs
+const ok=(x,m)=>{if(!x)throw Error(m)};
+const mod=(x,p)=>(x%p+p)%p;
+function run(X){
+ const N=2*X+4,sp=new Int32Array(N+1),stop=new Int32Array(N+1),out=new Map(),inc=new Map();
+ for(let p=2;p<=N;p++)if(!sp[p]){sp[p]=p;if(p*p<=N)for(let j=p*p;j<=N;j+=p)sp[j]||=p}
+ const prime=n=>n>=2&&sp[n]===n,q=b=>Math.min(sp[b-1],sp[b+1]),len=p=>p%6===1?p-1:p+1;
+ let R=0;for(let b=6;b<=2*X;b+=6){let p=q(b);stop[b]=p>7?b:stop[b-len(p)];R=Math.max(R,b-stop[b]);}
+ const W=101,h=18,D0=60;ok(W>2*h+R+4,"finite separation");
+ const high=[],byEnd=new Map(),bad=new Set(),pairs=new Set();let endpointChecks=0,detChecks=0,topCross=0,localChecks=0;
+ for(let A=Math.ceil(X/6)*6;A<=2*X;A+=6){
+  const p=q(A);if(p<=7||p===A-1)continue;
+  const B=stop[A-len(p)],t=A-len(p)-B,sig=(A-1)%p===0?-1:1,c=len(p)-p+sig;
+  const e={A,B,p,t,c,opp:-2*sig,m:(B+t+c)/p};
+  out.set(A,e);inc.set(B,(inc.get(B)||0)+1);
+  if(p>=W){high.push(e);for(let kind of ["A","B"]){let k=e[kind];if(!byEnd.has(k))byEnd.set(k,[]);byEnd.get(k).push({e,kind});}}
+ }
+ for(let e of high)for(let kind of ["A","B"])for(let d=-2*h;d<=2*h;d+=6)for(let f of byEnd.get(e[kind]+d)||[]){
+  if(e.A===f.e.A)continue;
+  let a=e,b=f.e;ok(a.p!==b.p,"near distinct labels");endpointChecks++;
+  let key=[a.A,b.A].sort((x,y)=>x-y).join(":");pairs.add(key);bad.add(a.A);bad.add(b.A);
+  if(kind==="B"&&f.kind==="A"){
+   const p=a.p,x=b.p,y=b.m+1,delta=a.B-b.A+a.t+a.c+len(x)-x-b.c;
+   ok(p*a.m-x*y===delta&&delta%2!==0&&delta!==0&&Math.abs(delta)<p,"cross determinant");
+   ok(mod(x*y+delta,p)===0,"cross hyperbola");detChecks++;
+   if(p**3>2*X+1&&x**3>2*X+1){
+    ok(prime(a.m+1)&&prime(y),"top prime cofactors");topCross++;
+    for(let s of [13,17,19,23,29,31])if(s<Math.min(p,x)){
+     ok([x,y,x*y+delta+p,x*y+delta+p+a.opp,x*y+b.opp].every(v=>mod(v,s)!==0),"cross five-form survival");localChecks++;
+    }
+   }
+  }
+ }
+ let seeds=[];for(let b=Math.ceil(1.5*X/6)*6;b<=2*X;b+=6)
+  if(b%30===12&&prime(b-1)&&[-2,-1,0,1,2].every(j=>sp[b+j]>7)&&q(b)>7&&!inc.has(b))seeds.push(b);
+ const near=new Set();for(let b of seeds){for(let d=-2*h;d<=2*h;d+=6)if(byEnd.has(b+d)){near.add(b);break;}}
+ let sampleResults=[];
+ for(let stride of [1,2,3]){
+  const sample=seeds.filter((_,i)=>i%stride===0),live=new Map(sample.map(b=>[b,{birth:b,last:b,high:null,trail:[]}]));
+  let killed=0,roots=0,exits=0,far=0,short=0,long=0,shortBoth=0,shortBirth=0,shortBad=0,tailEdges=0,tailDistance=0;
+  let used=new Set(),tailUsed=new Set(),charges=new Set(),mixedCharges=new Set(),birthCharges=new Set(),badCharges=new Set();
+  for(let b=6*Math.floor(2*X/6);b>=X;b-=6){
+   const list=live.get(b);if(!list)continue;live.delete(b);
+   const e=out.get(b);if(!e){ok(q(b)===b-1,"terminal root");roots++;continue;}
+   ok(!used.has(e.A),"one rep per edge");used.add(e.A);
+   if(e.p>=W){list.last=e.B;list.high=e;list.trail=[];}else list.trail.push(e);
+   if(e.B<X){exits++;continue;}
+   const old=live.get(e.B);if(!old){live.set(e.B,list);continue;}
+   const tail=r=>r.last-e.B;
+   let a=old,c=list;if(tail(a)>tail(c)||tail(a)===tail(c)&&a.birth>c.birth)[a,c]=[c,a];
+   // a survives, c dies.
+   killed++;
+   if(Math.abs(a.birth-c.birth)>D0){
+    far++;
+    if(tail(c)>=h){
+     long++;let dist=0;
+     for(let f of c.trail){ok(f.p<W&&!tailUsed.has(f.A),"disjoint low tail");tailUsed.add(f.A);dist+=f.A-f.B;tailEdges++;}
+     ok(dist===tail(c)&&dist>=h,"exact terminal displacement");tailDistance+=dist;
+    }else{
+     short++;ok(tail(a)<h,"both tails short");
+     if(a.high&&c.high){
+      let k=[a.high.A,c.high.A].sort((x,y)=>x-y).join(":");ok(pairs.has(k)&&!charges.has(k),"unique nearby high pair");charges.add(k);shortBoth++;
+     }else{
+      ok(a.high||c.high,"far births cannot both be close");
+      let b0=a.high?c:a,hr=a.high?a:c;
+      ok(near.has(b0.birth),"birth near high endpoint");
+      if(b0===c){ok(!birthCharges.has(b0.birth),"unique killed birth");birthCharges.add(b0.birth);shortBirth++;}
+      else if(bad.has(hr.high.A)){ok(!badCharges.has(hr.high.A),"unique killed bad high edge");badCharges.add(hr.high.A);shortBad++;}
+      else{let k=b0.birth+":"+hr.high.A;ok(!mixedCharges.has(k),"unique isolated endpoint birth");mixedCharges.add(k);shortBirth++;}
+     }
+    }
+   }
+   live.set(e.B,a);
+  }
+  ok(live.size===0&&sample.length===killed+roots+exits,"representative conservation");
+  ok(far===long+short&&short===shortBoth+shortBirth+shortBad,"tail partition");
+  ok(short<=pairs.size+bad.size+2*near.size,"short-tail capacity");
+  sampleResults.push({stride,sample:sample.length,killed,roots,exits,far,short,long,shortBoth,shortBirth,shortBad,tailEdges,tailDistance});
+ }
+ return {X,R,W,h,D0,edges:out.size,high:high.length,endpointChecks,nearPairs:pairs.size,badEdges:bad.size,detChecks,topCross,localChecks,seeds:seeds.length,nearSeeds:near.size,sampleResults};
+}
+console.log(JSON.stringify([run(200000),run(600000),run(1200000)],null,2));
+
+// Actual execution in chat ECMAScript runtime (not Node/Lean):
+/*
+[
+  {
+    "X": 200000,
+    "R": 24,
+    "W": 101,
+    "h": 18,
+    "D0": 60,
+    "edges": 12640,
+    "high": 2206,
+    "endpointChecks": 6726,
+    "nearPairs": 3234,
+    "badEdges": 2096,
+    "detChecks": 1819,
+    "topCross": 1819,
+    "localChecks": 10914,
+    "seeds": 0,
+    "nearSeeds": 0,
+    "sampleResults": [
+      {
+        "stride": 1,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 2,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 3,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      }
+    ]
+  },
+  {
+    "X": 600000,
+    "R": 24,
+    "W": 101,
+    "h": 18,
+    "D0": 60,
+    "edges": 38590,
+    "high": 7342,
+    "endpointChecks": 24962,
+    "nearPairs": 12144,
+    "badEdges": 7156,
+    "detChecks": 6722,
+    "topCross": 5966,
+    "localChecks": 35796,
+    "seeds": 0,
+    "nearSeeds": 0,
+    "sampleResults": [
+      {
+        "stride": 1,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 2,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 3,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      }
+    ]
+  },
+  {
+    "X": 1200000,
+    "R": 24,
+    "W": 101,
+    "h": 18,
+    "D0": 60,
+    "edges": 77953,
+    "high": 15279,
+    "endpointChecks": 55044,
+    "nearPairs": 26864,
+    "badEdges": 14930,
+    "detChecks": 14577,
+    "topCross": 10178,
+    "localChecks": 61068,
+    "seeds": 0,
+    "nearSeeds": 0,
+    "sampleResults": [
+      {
+        "stride": 1,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 2,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      },
+      {
+        "stride": 3,
+        "sample": 0,
+        "killed": 0,
+        "roots": 0,
+        "exits": 0,
+        "far": 0,
+        "short": 0,
+        "long": 0,
+        "shortBoth": 0,
+        "shortBirth": 0,
+        "shortBad": 0,
+        "tailEdges": 0,
+        "tailDistance": 0
+      }
+    ]
+  }
+]
+*/
