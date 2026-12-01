@@ -216,8 +216,124 @@ def nested_example():
     raise AssertionError("no explicit two-record example in the finite search interval")
 
 
+
+def cut_audit(x, margin, radius):
+    lattice = Lattice(x, 7, 7)
+    cut = lattice.root_cut + 2 + margin
+    origins = list(range(6 * (cut//6 + 1), min(2*x, cut + 600) + 1, 6))
+    edges = {s: [] for s in range(6, 2*x + 1, 6)
+             if s > cut >= lattice.step(s) > 0}
+    failures = 0
+    for origin in origins:
+        s = origin
+        crossing = None
+        while True:
+            q = lattice.label(s)
+            nxt = lattice.step(s)
+            if not nxt:
+                break
+            if s > cut >= nxt:
+                assert crossing is None and s in edges
+                crossing = s
+                edges[s].append(origin)
+            s = nxt
+        if q*q <= lattice.ceiling:
+            failures += 1
+            assert crossing is not None
+    near = far = 0
+    for family in edges.values():
+        for a in family:
+            for b in family:
+                if 0 < abs(a-b) <= radius:
+                    near += 1
+                elif abs(a-b) > radius:
+                    far += 1
+    crossed = sum(map(len, edges.values()))
+    assert near + far + crossed == sum(len(group)**2 for group in edges.values())
+    max_near = max(sum(0 < abs(a-b) <= radius for b in origins) for a in origins)
+    assert near <= len(origins) * max_near
+    assert failures**2 <= len(edges)*(crossed + near + far)
+    return {"X": x, "cut": cut, "origins": len(origins), "all_crossing_edges": len(edges),
+            "failed": failures, "crossed": crossed, "radius": radius,
+            "ordered_near_pairs": near, "ordered_far_pairs": far}
+
+
+def disjoint_merger():
+    lattice = Lattice(1000000, 17, 43)
+    origins = [1595082, 1598022]
+    tags = set(lattice.tags())
+    assert all(b in tags for b in origins)
+    width = 96
+    paths, prefixes = [], []
+    for origin in origins:
+        s = origin
+        path, prefix = [], set()
+        while s:
+            path.append(s)
+            if origin - s <= width:
+                prefix.update(p for p in lattice.markers(s) if p)
+            s = lattice.step(s)
+        paths.append(path)
+        prefixes.append(prefix)
+    common = max(set(paths[0]) & set(paths[1]))
+    assert common == 1595058 and lattice.step(common) == 1595040
+    assert all(prefixes) and prefixes[0].isdisjoint(prefixes[1])
+    return {"X": lattice.x, "v": lattice.v, "z": lattice.z, "origins": origins,
+            "width": width, "prefix_factors": [sorted(ps) for ps in prefixes],
+            "first_common_vertex": common, "next_vertex": lattice.step(common),
+            "root": paths[0][-1]}
+
+
+
+def strip_audit(x, cutoff):
+    lattice = Lattice(x, cutoff, cutoff)
+    z_squared = lattice.ceiling * cutoff**2
+    # Z/2 <= s <= 3Z/4 using integers, including both endpoints.
+    def in_strip(s):
+        return 4*s*s >= z_squared and 16*s*s <= 9*z_squared
+
+    z_floor = isqrt(z_squared)
+    tested = 0
+    single_sides = [0, 0]
+    hits = set()
+    for s in range(6, z_floor + 1, 6):
+        if not in_strip(s) or lattice.label(s) <= cutoff:
+            continue
+        tested += 1
+        large = lattice.markers(s)
+        for i, e in enumerate((-1, 1)):
+            prime = trial_factors(s + e) == [s + e]
+            assert prime == bool(large[i])
+            single_sides[i] += prime
+        if all(large):
+            hits.add(s)
+            assert lattice.step(s) == 0 and lattice.label(s)**2 > lattice.ceiling
+
+    origins = range(6*((z_floor//2 + 5)//6), z_floor + 1, 6)
+    visits = hit_visits = root_count = 0
+    for origin in origins:
+        s = origin
+        while True:
+            if in_strip(s) and lattice.label(s) > cutoff:
+                visits += 1
+                hit_visits += s in hits
+            next_s = lattice.step(s)
+            if next_s == 0:
+                root_count += in_strip(s) and lattice.label(s)**2 > lattice.ceiling
+                break
+            s = next_s
+    assert root_count == hit_visits
+    return {"X": x, "u": cutoff, "trial_vertices": tested, "prime_sides": single_sides,
+            "twin_vertices": len(hits), "origins": len(origins),
+            "origin_weighted_visits": visits, "roots_in_strip": root_count}
+
+
 if __name__ == "__main__":
     print(json.dumps({"exhaustive": [exhaustive(x) for x in (24, 84, 5100, 12200)],
                       "tags": [audit(x, v, z) for x, v, z in
                                ((300000, 13, 37), (1000000, 17, 43), (3000000, 19, 67))],
-                      "nested_crt": nested_example()}, indent=2))
+                      "nested_crt": nested_example(),
+                      "low_cuts": [cut_audit(x, gap, radius) for x, gap, radius in
+                                   ((5832, 0, 6), (61250, 0, 12), (61250, 6, 18))],
+                      "disjoint_merger": disjoint_merger(),
+                      "trial_strips": [strip_audit(300000, u) for u in (5, 7, 11)]}, indent=2))
