@@ -45,7 +45,7 @@ Work first at the original positive cut X. The number J of distinct exit sinks i
     sum_v M_v / N = Ent(j|T) >= log(B_*/J)-O(1)
                    >= L^.6 - O(1).                                    (4)
 
-For the variant that follows the raw positive forest to a fixed cut Y+1 with Y=sqrt(2X+1), any non-twin edge crossing that height has source within O(sqrt Y) above it. Distinct exit endpoints are O(X^(.25)). A root above this cut makes a genuine record >Y (its smaller prime is >Y). At this lower cut the same proof forces
+For the variant that follows the raw positive forest to a integer cut floor(Y)+2 with Y=sqrt(2X+1), any non-twin edge crossing that height has source within O(sqrt Y) above it. Distinct exit endpoints are O(X^(.25)). A root above this cut makes a genuine record >Y (its smaller prime is >Y). At this lower cut the same proof forces
 
     sum_v M_v / N >= L/4 + L^.6 - O(1).                               (5)
 
