@@ -1,0 +1,140 @@
+{
+  "actual_cells": [
+    {
+      "X": 4096,
+      "complete_cells": 12,
+      "twins": 70
+    },
+    {
+      "X": 16384,
+      "complete_cells": 12,
+      "twins": 215
+    },
+    {
+      "X": 65536,
+      "complete_cells": 12,
+      "twins": 666
+    }
+  ],
+  "determinant_corner": [
+    [
+      4096,
+      163,
+      183
+    ],
+    [
+      16384,
+      684,
+      826
+    ],
+    [
+      65536,
+      2888,
+      3386
+    ]
+  ],
+  "exact_log_vectors": {
+    "identities": 17969,
+    "n_max": 3000,
+    "squareful_integers": 1176
+  },
+  "local_obstructions": {
+    "abstract_profiles": [
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "fixed_moduli": [
+      6,
+      30,
+      42,
+      60,
+      105,
+      210
+    ]
+  },
+  "local_primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    17
+  ],
+  "physical_reserve": {
+    "cases": 9,
+    "first_captures": 28,
+    "late_stages": 30,
+    "reached_deaths": 129,
+    "unreached_deaths": 123
+  },
+  "slabs": [
+    {
+      "D": 32,
+      "E": 21,
+      "X": 4096,
+      "normalized_PA_AP_AA_GG_PP": [
+        1.2792214,
+        1.2853811,
+        1.2198897,
+        -0.058552,
+        1.2861607
+      ],
+      "prime": 70,
+      "semiprime": 65,
+      "squarefree_moments": {
+        "A": 140,
+        "M1": 84,
+        "M2": 21
+      },
+      "three_factors": 10
+    },
+    {
+      "D": 64,
+      "E": 42,
+      "X": 16384,
+      "normalized_PA_AP_AA_GG_PP": [
+        1.309584,
+        1.3166225,
+        1.2828618,
+        -0.0098883,
+        1.3334564
+      ],
+      "prime": 215,
+      "semiprime": 191,
+      "squarefree_moments": {
+        "A": 415,
+        "M1": 224,
+        "M2": 36
+      },
+      "three_factors": 18
+    },
+    {
+      "D": 128,
+      "E": 85,
+      "X": 65536,
+      "normalized_PA_AP_AA_GG_PP": [
+        1.3147242,
+        1.3175531,
+        1.3114484,
+        0.0166542,
+        1.3374831
+      ],
+      "prime": 666,
+      "semiprime": 606,
+      "squarefree_moments": {
+        "A": 1303,
+        "M1": 709,
+        "M2": 108
+      },
+      "three_factors": 47
+    }
+  ]
+}

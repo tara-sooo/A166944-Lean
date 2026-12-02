@@ -1,0 +1,537 @@
+{
+  "date_jst": "2026-12-02",
+  "research_repository": "tara-sooo/A166944-Lean",
+  "research_base": "bd180e3de0fe6e12cc3c3ea25d65a985445344eb",
+  "coverage": "61 pre-existing branch heads and their representative sources; 19 registered lanes. Earlier historical declarations and CI not exhaustively reverified.",
+  "context_repository": "tara-sooo/ChatGPT-Context",
+  "context_snapshot": "afb97668eaaeb444016426d5aa8085e3ffde45aa",
+  "context_lanes": [
+    {
+      "path": "context/active/ai-math-lean--a166944.md",
+      "blob": "07967c5761e7afe265a47bd0be64dce09a65522d"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-direct-arithmetic.md",
+      "blob": "f38329ec3a9cf71f2f6c52e1ed7d01e2cb2aa490"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-min-unified.md",
+      "blob": "a69d45ccdbca4093c87888348cf1a29506b52fc1"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-local-crossing-entropy.md",
+      "blob": "0ea2efece68eef4f65db76ed4d183db378bb1042"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-negative-min-formal.md",
+      "blob": "87ab0422a6ab9ed71a01f7996ebf61899e4d65eb"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-hypothetical-infinite-orbit.md",
+      "blob": "dcb3837f13a87d201ac1c55db60d4c8aab98a11d"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-time-reversal.md",
+      "blob": "86aca7af037b2a74996899d00fd5541651076d7a"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-structural-breakthrough.md",
+      "blob": "790ce9f68b1957cf2293d95c89c8402355d45604"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-direct-zero-landing.md",
+      "blob": "80a27db300e1db161f62857454dd65282bc56053"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-record-greedy-basins.md",
+      "blob": "b0dbbf8f1b7ac7842f2b8e6131e90a6965265447"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-critical-displacement-current.md",
+      "blob": "184f3c126bc882fa821b467c6c40c1e7a2b124a7"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-grh-prime-leaves.md",
+      "blob": "bbee38d22f9e8abbbeabf2e5ac668108279c192e"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-independent-route-shortening.md",
+      "blob": "8713cfc2dbddf6021a67b475b6a30c320834db73"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-five-assumptions-unconditional-routes.md",
+      "blob": "88faac7adb676aa57fa858e7a52ca25f0597a781"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-local-cut-certificates.md",
+      "blob": "ad8a10f57a060095fce06c28399f47bf66dc706e"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-refiring-affine-thread-energy.md",
+      "blob": "5d088f29920ce2728f24fc7413db891dcf3b91ba"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-affine-thread-scope-audit.md",
+      "blob": "cdc7055081b56ab67b2a1bf837342704b7a20445"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-independent-comprehensive-audit.md",
+      "blob": "2c2a98e26e85c0a70e32ef3a77ecc25068a07321"
+    },
+    {
+      "path": "context/active/ai-math-lean--a166944-policy-freedom-and-closure.md",
+      "blob": "df2ee03c589ec121374dc619f96dccce2329233b"
+    }
+  ],
+  "context_project_references": [
+    {
+      "path": "context/projects/ai-math-lean--proof-strategy-audit.md",
+      "blob": "fbe846a7c239e6e2b67a8ba497cfb182726d51be"
+    },
+    {
+      "path": "context/projects/ai-math-lean--a166944-critical-displacement-current.md",
+      "blob": "87c454afe7986aa6f99845777bad07f17055c4c4"
+    },
+    {
+      "path": "context/projects/ai-math-lean--a166944-grh-prime-leaves.md",
+      "blob": "d4dba3e04328ef3caa91bb68c71818b49c02730e"
+    },
+    {
+      "path": "context/projects/ai-math-lean--dynamic-sieve-methodology.md",
+      "blob": "230eccb486de1b7d4ddc8fb547eb3eb75c89352d"
+    },
+    {
+      "path": "context/projects/ai-math-lean.md",
+      "blob": "04118a0ecc768614e1291e5a56001c10cfe10328"
+    }
+  ],
+  "branches": [
+    {
+      "branch": "codex/a166944-record-index",
+      "head": "bdf5e4c20ae3fc3cbeff7c674d0b9608cf5ebc88",
+      "tip_subject": "Combine replay record bounds and control departures from small offsets",
+      "representative_path": "A166944/ReplayLaunch.lean",
+      "representative_blob": "0e24e42e20bfef6e2e83a080ed39c1376f7dd98d"
+    },
+    {
+      "branch": "main",
+      "head": "bd180e3de0fe6e12cc3c3ea25d65a985445344eb",
+      "tip_subject": "research: verify extended four-AP first moments for postfreeze h<=2p, alongside original safe L1 windows",
+      "representative_path": "README.md",
+      "representative_blob": "64ded1ca5716c7010870c28856af9e2e1dfffe38"
+    },
+    {
+      "branch": "port-v429",
+      "head": "8f5ffe7eb58883c3529b129b8d9846a14ce8c38b",
+      "tip_subject": "Port to v4.29.0-rc3: core-only square root, and a CI that measures it honestly",
+      "representative_path": "A166944/Isqrt.lean",
+      "representative_blob": "ac03674034c9245928e77b24e1c8ae2ecf450f1f"
+    },
+    {
+      "branch": "research/affine-thread-scope-audit-2026-12-02",
+      "head": "4c06d480b783b0567c4e5e1067b0164e0338fb72",
+      "tip_subject": "Extend exact-period macro relaxation and finite prime-gap thinning audit",
+      "representative_path": "research/affine-thread-scope-audit/README.md",
+      "representative_blob": "ccf7b912a634ad5ab2d7a6e702e4ed458eaf54f0"
+    },
+    {
+      "branch": "research/canonical-min-sampled-prefix",
+      "head": "08a90af9376590a1acc327f6dd8949761de105ed",
+      "tip_subject": "Check the small-frequency and large-pair split against actual sampled MIN labels",
+      "representative_path": "research/canonical_min_prefix.lean",
+      "representative_blob": "bb8d24fea869333c97ed3f96ea6530f62ca79578"
+    },
+    {
+      "branch": "research/canonical-odd-sampled-prefix-2026-11-24",
+      "head": "ec7a13cf5b000551efa3ab03cb55dd8683de0880",
+      "tip_subject": "research: identify exact first-position pair mass bound and record verified Lean CI",
+      "representative_path": "research/2026-11-24-odd-sample-pqp-bridge.md",
+      "representative_blob": "9649a0b4c307ad6ecaf7e817a2e941f885b39ebd"
+    },
+    {
+      "branch": "research/canonical-p-return-recharge-2026-11-24",
+      "head": "236738e1e66a8e3b11ab8f45cc355db90890d81b",
+      "tip_subject": "research: sharpen early p-q-p return count to O(B log B) using prime counting",
+      "representative_path": "research/2026-11-24-min-return-recharge-frequency.md",
+      "representative_blob": "50153ec31225612d7822eef91a5bdd1ee155db01"
+    },
+    {
+      "branch": "research/cut-adaptive-prime-bypass-audit",
+      "head": "b3a10d39512bf845158a4a998252559b226d9ac5",
+      "tip_subject": "Independently audit forward obstruction and prove cut-adaptive bypass capacity",
+      "representative_path": "research/cut-adaptive-prime-bypass-audit/README.md",
+      "representative_blob": "9c4de20149afd1fa609137b32fd919e80f7fe50b"
+    },
+    {
+      "branch": "research/cut-six-form-gate-peeling",
+      "head": "ce8dc5c51d8c539afa80da27bdb15be89bb4ed83",
+      "tip_subject": "Prove six-form gate strata, critical product peeling and actual stop multiplicity",
+      "representative_path": "research/cut-six-form-gate-peeling/README.md",
+      "representative_blob": "dae53b9c8c812329efbca2448943c18882274d49"
+    },
+    {
+      "branch": "research/five-assumptions-unconditional-routes-2026-12-02",
+      "head": "d38d9dcc455625346888802db675024616bdf0ec",
+      "tip_subject": "Derive GRH phase transfer, Jacobsthal isolation and stronger critical transport",
+      "representative_path": "research/five-assumptions-unconditional-routes/README.md",
+      "representative_blob": "01d4475f9ff95648a4e60416801076e07536cd01"
+    },
+    {
+      "branch": "research/independent-comprehensive-audit-2026-12-02",
+      "head": "9d073f9c31366e20f9bb45efd2b8efa35596a1e8",
+      "tip_subject": "Audit all twin-prime research families and derive policy-flexible cut criteria",
+      "representative_path": "research/independent-comprehensive-audit/README.md",
+      "representative_blob": "736141f477ab7023f0c448224ff7c50f43528158"
+    },
+    {
+      "branch": "research/independent-route-shortening-2026-12-02",
+      "head": "30100960f2072618db11099e8567a8cc40277dd8",
+      "tip_subject": "Evaluate signed half-divisor main term and record diagnostic controls",
+      "representative_path": "research/independent-route-shortening/README.md",
+      "representative_blob": "6dbd9d8f929921f762d56f8d4a315ea36806949f"
+    },
+    {
+      "branch": "research/issue-3-cross-prime-correlation",
+      "head": "f210f10459cc4a9cd6e6f7e5ff84665a63da3cfe",
+      "tip_subject": "research: verify first-high clock lower gap for every reset-time start",
+      "representative_path": "research/min_reset_first_three_high_crt_audit.cpp",
+      "representative_blob": "009c7f7edbda06cbcb05fa523acb79e9c2f455c9"
+    },
+    {
+      "branch": "research/issue-3-low7-lean-ci",
+      "head": "cc183eb6af349524fa50d3f1f9b171da8c9535e3",
+      "tip_subject": "fix(LOW7): use reducible Bool checks for kernel computation (Actions error)",
+      "representative_path": "A166944/Low7Wheel.lean",
+      "representative_blob": "b828d6c01f78013d39ee98191a425e890aa810a7"
+    },
+    {
+      "branch": "research/issue-4-terminal-survivor-positive-budget",
+      "head": "b88669a2178bb2ceade6c0f8ca97f09b1dd7f8f8",
+      "tip_subject": "Issue #4: per-source q-hit second moment, quadratic tail, and q-deleted renewal",
+      "representative_path": "research/2026-11-23-single-source-q-label-second-moment-and-shadow-renewal.md",
+      "representative_blob": "5177f270c2add7ecffb7f451e3ee95ee2b15a1a6"
+    },
+    {
+      "branch": "research/issue-4-topband-lean",
+      "head": "a85d1e118e20bd2e2edfba20003366af0eee3b80",
+      "tip_subject": "research: formalize q-deleted ghost phase set",
+      "representative_path": "research/Issue4TopBand.lean",
+      "representative_blob": "720d15018e5d1ccec516a70f0f6654c5b69d1918"
+    },
+    {
+      "branch": "research/local-cut-certificates-2026-12-02",
+      "head": "08b14642dca5af514152f357e3f3bab1cd27782a",
+      "tip_subject": "Bound actual high crossing sources with short high-entry relays by mixed four-form sieve",
+      "representative_path": "research/local-cut-certificates/README.md",
+      "representative_blob": "c22df0e0d23074ff71cadced9a4377909003288a"
+    },
+    {
+      "branch": "research/min-adjacent-fibre-energy-2026-11-24",
+      "head": "a0f84a8b762a57d1ee2d2a3fea65b28afc5bb957",
+      "tip_subject": "Reduce large-label obstruction to sparse adjacent keys and heavy source fibres",
+      "representative_path": "research/2026-11-24-min-adjacent-fibre-energy.md",
+      "representative_blob": "da3cf6591341ce3ff87b7e753f9a550d829848e9"
+    },
+    {
+      "branch": "research/min-capped-repair-forests",
+      "head": "0da0ff263c241228b6cdc80cec0f1bf5247565e1",
+      "tip_subject": "Derive finite-slab activation and capped merger bounds for reset Negative MIN",
+      "representative_path": "research/capped-repair-forests/README.md",
+      "representative_blob": "16959194dde9ba132da908894e6b68defb82a8f6"
+    },
+    {
+      "branch": "research/min-clock-stable-heavy-ancestry",
+      "head": "e1ad9e2b434c652699e1bc9a0797887631e0ea6d",
+      "tip_subject": "Derive paired LOW entry compression and nearby canonical-pair quotas",
+      "representative_path": "research/2026-11-25-min-clock-paired-low-entry-canonical.md",
+      "representative_blob": "b3b2c46ca9d1c4b20a96970df008002e46aac900"
+    },
+    {
+      "branch": "research/min-critical-displacement-current",
+      "head": "bcc656c95c51cfaa0b720931d65350363e876e4f",
+      "tip_subject": "Link unconditional distance-transfer recurrence and remaining current criterion",
+      "representative_path": "research/critical-displacement-current/README.md",
+      "representative_blob": "3a224c78c0253a1ede02f1abaeef9d88c6f0ef27"
+    },
+    {
+      "branch": "research/min-critical-layer-2026-11-24",
+      "head": "2388ecedf9cd4d39db8cc7e8f36eda973939e73d",
+      "tip_subject": "Derive exact comparison kernel and CRT ghost density with first-hit transfer",
+      "representative_path": "research/2026-11-24-min-critical-layer.md",
+      "representative_blob": "228c7417e6c1529d085b2a294f633aeba78eadf9"
+    },
+    {
+      "branch": "research/min-cycle-forest-2026-11-24",
+      "head": "0c3eaca6a03e6ec22c51c785b1975f747f9aa6ec",
+      "tip_subject": "Prove rooted return-matrix uniqueness and square-root dense-word union bound",
+      "representative_path": "research/2026-11-25-min-ghost-coupled-return-matrix-dense-local-words.md",
+      "representative_blob": "a7dbda8efe60fec2a084c144b1adb69d0c3161e9"
+    },
+    {
+      "branch": "research/min-direct-arithmetic-2026-11-25",
+      "head": "14c6176473bd6b30599d06a02e49cc2679c227ae",
+      "tip_subject": "research: elementary modular hyperbola sieve gives all-scale three-condition first-pair supply bound",
+      "representative_path": "research/2026-11-26-min-direct-modular-hyperbola-three-root-source-sieve.md",
+      "representative_blob": "382e881cff1661fed126a60380f9f130c1eabeeb"
+    },
+    {
+      "branch": "research/min-direct-zero-landing",
+      "head": "a60d3b45e50aec5aa30f57428f3edc2ed45b3403",
+      "tip_subject": "Prove hierarchical clock potentials, lacunary support bound and forced lower-scale repeats",
+      "representative_path": "research/direct-zero-landing/tier-supply.md",
+      "representative_blob": "48b1fba93cacf00df3dfdbea1fea32ef2d4e4274"
+    },
+    {
+      "branch": "research/min-discovery-shadow-2026-11-24",
+      "head": "0a972ba46d00a7968339d7e79f6abdbc51326acf",
+      "tip_subject": "Prove uniform finite-palette bound and aggregate early-discovery CRT estimate",
+      "representative_path": "research/2026-11-24-min-discovery-shadow.md",
+      "representative_blob": "5eec46fba7d00a1d6394cdc8e31d37a29f9878cd"
+    },
+    {
+      "branch": "research/min-dyadic-cut-transfer-2026-11-24",
+      "head": "bcc8e73dcba8e7b0962012342cf5964b72e0909d",
+      "tip_subject": "Prove near-origin energy bound and verify exact cutoff-tagged cut transfer",
+      "representative_path": "research/2026-11-24-min-dyadic-cut-transfer.md",
+      "representative_blob": "6eb41d2765e48fe7bd7880bfb5cd35daada0b675"
+    },
+    {
+      "branch": "research/min-full-horizon-pair-budget-2026-11-24",
+      "head": "73458de887def94d00eeaf2d2d3b9c59a44b8137",
+      "tip_subject": "Derive full-horizon single heavy-tail criterion and separated-source pair roadmap",
+      "representative_path": "research/2026-11-24-min-full-horizon-pair-budget.md",
+      "representative_blob": "68dd05a62e00a519a2f46d735d497d929d433b52"
+    },
+    {
+      "branch": "research/min-grh-prime-leaves",
+      "head": "b596e9099d45c19f9c5a1606404a0833396323b1",
+      "tip_subject": "Prove double-marked residual laws and GRH weighted-sieve bounded-factor lower bound",
+      "representative_path": "research/grh-prime-leaves/two-marked-residuals-and-weighted-sieve.md",
+      "representative_blob": "ae9dfb6f121ad825bd69788cf7e1eaf50e6bacaf"
+    },
+    {
+      "branch": "research/min-growing-cutoff-sieve-2026-11-24",
+      "head": "68508b4a3031fe8297cea7c0293b0658247f242b",
+      "tip_subject": "ci: crosscheck weighted MIN source audit alongside Lean lemmas",
+      "representative_path": "research/2026-11-24-min-growing-cutoff-sieve-weighted-reset.md",
+      "representative_blob": "c62365386782aac5269c38732ffd44846be61943"
+    },
+    {
+      "branch": "research/min-hypothetical-infinite-orbit",
+      "head": "1e1aaae1990a012be52d630852eefe7b590a5737",
+      "tip_subject": "research: register exact horizon-clock bridge and terminal obstructions",
+      "representative_path": "research/infinite-orbit/theorem_registry.md",
+      "representative_blob": "8645216582e1cf2e49df422c2aff651e787a06a5"
+    },
+    {
+      "branch": "research/min-interleaved-return-2026-11-24",
+      "head": "fa0b1d50b75df0b012f731099587f5a8238830fe",
+      "tip_subject": "Prove shared-gain cancellation and cycle-space elimination criterion",
+      "representative_path": "research/2026-11-24-min-interleaved-return-cancellation.md",
+      "representative_blob": "17a129d1f30591ac86e9d36017e68592016b9483"
+    },
+    {
+      "branch": "research/min-lag-cycle-obstructions-2026-11-24",
+      "head": "7b90eee85b10dfc3f816f085da865fe50bf08e6d",
+      "tip_subject": "Record dyadic source-cut correlation roadmap and sparse entry lemma",
+      "representative_path": "research/2026-11-24-min-dyadic-cut-roadmap.md",
+      "representative_blob": "d47d0a6be584ba12bcdfbb12b1ce0072050dcae2"
+    },
+    {
+      "branch": "research/min-local-crossing-support",
+      "head": "26ad4eab14f0ab0862c9d0313a26a625488a4f44",
+      "tip_subject": "Prove prime-insertion moments and transfer to growing actual medium-prefix protection and sparse anchor relays",
+      "representative_path": "research/2026-11-27-min-local-negative-prime-insertion-and-regular-prefix-protection.md",
+      "representative_blob": "0f0c2fc98b0a85cf285ae8a6093dcadbe7c7e3c0"
+    },
+    {
+      "branch": "research/min-merge-mass-ledger-2026-11-24",
+      "head": "9450ea5e3ebd0909bffb775093330e2d37cd968e",
+      "tip_subject": "Prove source-preserving merge ledger bounds and representative high-label estimate",
+      "representative_path": "research/2026-11-24-min-merge-mass-ledger.md",
+      "representative_blob": "62b2151639565f07f1d2b06bebad397d2d27af37"
+    },
+    {
+      "branch": "research/min-negative-lean-live-survival",
+      "head": "c3a5498f7e57739c7b97c1cfd474ae8870e257ed",
+      "tip_subject": "Widen relay label bands and follow the same roots through product and distinct-label stops",
+      "representative_path": "research/2026-11-29-min-negative-wide-polylog-relays-and-same-root-support-stops.md",
+      "representative_blob": "e0e5f20545706f8b72ebf49b947a0602cf008a34"
+    },
+    {
+      "branch": "research/min-pair-first-meeting-2026-11-24",
+      "head": "b0b17927de404b5d2a5d0f74cf9c93b4d8b18ddf",
+      "tip_subject": "Prove partial merge bound and lag barrier; record exact pair-band audit",
+      "representative_path": "research/2026-11-24-min-pair-first-meeting.md",
+      "representative_blob": "e0ca67aa5689e614208b4f78466ab6325eed3551"
+    },
+    {
+      "branch": "research/min-prime-root-repeat-energy-2026-11-25",
+      "head": "1a4005f2f336ede61cca1a9656c158a559338b72",
+      "tip_subject": "Prove small-phase translation and extend close-prime halos to medium labels by upper sieve",
+      "representative_path": "research/2026-11-26-min-prime-root-small-phase-diamond.md",
+      "representative_blob": "ae2c2b1b5ebf58745ac95c7e167b620b638f8bcd"
+    },
+    {
+      "branch": "research/min-primorial-neighborhood-2026-11-26",
+      "head": "6667063eb3ea9a7c6ac316279a526854dcc08ca9",
+      "tip_subject": "research: periodic terminal maps remove the primorial relay loss in source-only sieves",
+      "representative_path": "research/2026-11-26-min-primorial-periodic-relay-sieve.md",
+      "representative_blob": "5af827055a903ac974da573da5be1b2ff6ac06f7"
+    },
+    {
+      "branch": "research/min-quantitative-palette-2026-11-24",
+      "head": "4f3d709a6dba7d35d3d1e55b75507e55f80806b5",
+      "tip_subject": "Add exact finite palette word search and explicit determinant bound calculator",
+      "representative_path": "research/min_quantitative_palette_audit.py",
+      "representative_blob": "5860669e768c7d9b82655fd0959dbcec0b5b4377"
+    },
+    {
+      "branch": "research/min-recent-large-merge-2026-11-25",
+      "head": "a31a2f7872d58733177936e54c34070367a00a7c",
+      "tip_subject": "Prove true waiting-state birth transfer and uniform lag-adaptive debit sieve",
+      "representative_path": "research/2026-11-25-min-clock-true-birth.md",
+      "representative_blob": "99d884596d90d9f94f527612fb3199e7743bffd3"
+    },
+    {
+      "branch": "research/min-record-greedy-basins",
+      "head": "8aed7dfdeeb9cf518b43cf9fb6d00c4bc4cc0733",
+      "tip_subject": "Develop fixed-cut replay, elastic gate and near-square arithmetic certificates",
+      "representative_path": "research/record-greedy-basins/fixed-cut-replay-and-near-square-certificate.md",
+      "representative_blob": "5852fd9ff474bda342abb5e913d784d7a0917787"
+    },
+    {
+      "branch": "research/min-return-rank-2026-11-24",
+      "head": "85aadc79dbae4d7fd114062986ff26dc6fc25c7f",
+      "tip_subject": "Derive return-graph rank and singleton obstruction; record finite audit",
+      "representative_path": "research/2026-11-24-min-return-matrix-rank.md",
+      "representative_blob": "e590e4ca0ef3bdba2b2096e529e117764bcb5793"
+    },
+    {
+      "branch": "research/min-reverse-rough-fibre-2026-11-24",
+      "head": "9267606842aa5caa882aa37243ee0580719ef1f0",
+      "tip_subject": "Derive exact inverse clocks and rough long-wait weighted fibre criterion",
+      "representative_path": "research/2026-11-24-min-reverse-rough-fibre.md",
+      "representative_blob": "954bfc4b5a00e2acdd8b3b913f44d4eacf73bf8b"
+    },
+    {
+      "branch": "research/min-round15-spatial-current",
+      "head": "4d3ccd3779cc62ab24410ef38f5e8811335ccb7b",
+      "tip_subject": "Exercise actual ancestral walks, exact residue inversion and the pinned square window",
+      "representative_path": "research/round15-spatial-current/README.md",
+      "representative_blob": "a5e512ea852a8e8418d90fe360d91edfb318939a"
+    },
+    {
+      "branch": "research/min-sieved-multidonor-2026-11-24",
+      "head": "1bd657bed01382e59d6addfd450a278fe8ed079a",
+      "tip_subject": "Sharpen weighted return bounds with two-form sieve and multidonor reductions",
+      "representative_path": "research/2026-11-24-min-sieved-multidonor.md",
+      "representative_blob": "5119db62afd1781be76994f6e47c5b4cfdbf4ef5"
+    },
+    {
+      "branch": "research/min-simple-crossing-2026-11-26",
+      "head": "33f221730322c35f8133ee3dea73546e9f3736d5",
+      "tip_subject": "Prove rough endpoint relay sieve and exponential gain-vector bound",
+      "representative_path": "research/2026-11-26-min-simple-crossing-rough-relay-entropy.md",
+      "representative_blob": "372a7a59ec0eb6f76f3d5e6a1146b5d643765534"
+    },
+    {
+      "branch": "research/min-stopped-budget-2026-11-24",
+      "head": "b5526abc16f8e64bf7697d5015d31e254f47c1ac",
+      "tip_subject": "Derive stopped-layer binomial comparison and arithmetic ghost risk criterion",
+      "representative_path": "research/2026-11-24-min-stopped-budget.md",
+      "representative_blob": "96714ed1c33ebb805237fb64d6a615694880d1f1"
+    },
+    {
+      "branch": "research/min-time-reversal-duality",
+      "head": "9332b4a972c7cd67e1b58f596f5e9428783b49df",
+      "tip_subject": "Derive canonical MIN simultaneous merger and quiet-time laws",
+      "representative_path": "research/time-reversal/canonical-quiet-forests.md",
+      "representative_blob": "2c9ca2bc69b1ddd8ba2041513bc1c2b77c0f53d4"
+    },
+    {
+      "branch": "research/min-transcript-crt-2026-11-24",
+      "head": "eb350115d5fe904b7b034b6871a1c3e68a76602e",
+      "tip_subject": "Derive exact transcript residue cylinders and finite-window transfer target",
+      "representative_path": "research/2026-11-24-min-transcript-crt.md",
+      "representative_blob": "9fb7674f790ffb57a50f081a02da638812a187ad"
+    },
+    {
+      "branch": "research/min-uncertified-component-rank",
+      "head": "80f9879c06587740ac0faa0a8275b3d7997a6832",
+      "tip_subject": "Verify the two-certificate bypass, finite arithmetic counterexamples and fixed-cap implication",
+      "representative_path": "research/uncertified-component-rank/README.md",
+      "representative_blob": "83e1c502fcc95d5ee0e7165cbd1e36e8ba6dc692"
+    },
+    {
+      "branch": "research/min-undiscounted-first-mergers",
+      "head": "e13818907bd34dbd3204db19adf3da53283d677c",
+      "tip_subject": "Bound undiscounted Negative MIN mergers by relative tile positions and remove the terminal strip",
+      "representative_path": "research/undiscounted-first-mergers/README.md",
+      "representative_blob": "3cd803878a58557947c526d1312536611e6eedef"
+    },
+    {
+      "branch": "research/min-unified-future-witness-2026-11-26",
+      "head": "5a7bbb44cd46298900e7d1466e2488241c042336",
+      "tip_subject": "Derive rational anchors from actual endpoint chains and bound short branching excursions",
+      "representative_path": "research/2026-11-26-min-unified-endogenous-rational-chain.md",
+      "representative_blob": "0df590c9347cd4abfdbe19ec58a02cb9b5875649"
+    },
+    {
+      "branch": "research/min-unified-record-hall-tail-2026-11-25",
+      "head": "ad9a99e4a2c82efb66f5ba5f41985797d1a717e3",
+      "tip_subject": "Prove shared future minima and deep weighted record charges",
+      "representative_path": "research/2026-11-26-min-unified-global-deep-record.md",
+      "representative_blob": "8a2e7158634408a8f073cb23a39c7a19c5345e54"
+    },
+    {
+      "branch": "research/min-weighted-return-prefix-2026-11-24",
+      "head": "640482a6b3da6140a7771ca43f40b755bbb31bd8",
+      "tip_subject": "Prove weighted late one-donor prefix bound on paper",
+      "representative_path": "research/2026-11-24-min-weighted-return-prefix.md",
+      "representative_blob": "4792f3b246454581d84a8277b34f6b5ca65d8f26"
+    },
+    {
+      "branch": "research/near-square-single-witness",
+      "head": "37487c84df60b0d1835828c4f7c252cbf6c79a6d",
+      "tip_subject": "Prove localized mean bounds, square shadows, and adaptive single-witness certificate",
+      "representative_path": "research/near-square-single-witness/README.md",
+      "representative_blob": "2907f42247d38206e6fc141efc784ffc5c1d120b"
+    },
+    {
+      "branch": "research/policy-freedom-and-closure-alpha-half",
+      "head": "7a0d97ef0ab5b2be8cb6c135856fe16bc93579a5",
+      "tip_subject": "Document exact near-cut full flow and finite negative control",
+      "representative_path": "research/policy-freedom-and-closure-alpha-half/README.md",
+      "representative_blob": "7decfc77c412847386250705d35ba623b2516466"
+    },
+    {
+      "branch": "research/prime-power-refiring-cell-charge-2026-11-23",
+      "head": "cdea6eaba738670c80065c44512419217992b330",
+      "tip_subject": "research: document prime-power refire cell charge",
+      "representative_path": "research/2026-11-23-prime-power-refiring-cell-charge.md",
+      "representative_blob": "503719a645d8197cd468ce5766561ade2c16179a"
+    },
+    {
+      "branch": "research/refiring-affine-thread-energy-2026-12-02",
+      "head": "9c7b5525c3ef0690ed4dc310c673c77841c62b96",
+      "tip_subject": "Refine overlap energy using cofactor spacing and record audit limitations",
+      "representative_path": "research/refiring-affine-thread-energy/README.md",
+      "representative_blob": "82914760e87e41de1424a8f66b272d2f27e7e2b1"
+    },
+    {
+      "branch": "research/reusable-branching-endpoint-overlap",
+      "head": "863a8cf4dc3103f47ea0a8003d040317875272bf",
+      "tip_subject": "Record successful exact two/four-leaf BigInt materialization and limits",
+      "representative_path": "research/reusable-branching-endpoint-overlap/README.md",
+      "representative_blob": "67f447d6a5fccf3e7e17fd95351bf92bb41732ce"
+    },
+    {
+      "branch": "research/5e3-critical-ancestry",
+      "head": "6105e7beb2ffe7bb010af2ce8d27207129ee2a00",
+      "tip_subject": "Add EventCountFails: the event-count hypothesis is not automatic",
+      "representative_path": "A166944/EventCountFails.lean",
+      "representative_blob": "7bd7dc47784383b7af5c7ecdfbd1ae5dda3fe08d"
+    }
+  ]
+}
