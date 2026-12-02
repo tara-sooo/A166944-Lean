@@ -145,7 +145,7 @@ This is an exact new local replacement growth rule: if a bad root has two safe q
 
 ## 7. Actual finite audits and limits
 
-Three source files and their JSON outputs stored in this directory; run node overlap-audit.mjs, node crt-tree-audit.mjs, node stage-set-audit.mjs. All three executed. No numerical demonstration of the asymptotic bands in §2; practical w is far too small. A first attempt to materialize enormous CRT integers for 2/4/8 leaves in Code Mode timed out; replaced it by full exact congruence and geometry verification plus CRT existence, no claim those giant origins were factored/materialized. No failed scratch outputs used.
+Four source files and their JSON outputs stored in this directory; run node overlap-audit.mjs, node crt-tree-audit.mjs, node stage-set-audit.mjs, node materialize-tree.mjs. All four executed. No numerical demonstration of the asymptotic bands in §2; practical w is far too small. A first combined attempt to materialize 2/4/8 leaves timed out; full exact congruence and geometry verification succeeded for all three, and a separate bounded materialization succeeded for 2 and 4 leaves (see §7.2). No claim that the depth-3 giant origin was materialized or fully factored. No failed scratch outputs used.
 
 ### 7.1 Real full stop overlap after actual local macros
 
@@ -166,7 +166,7 @@ Finite search enforces common leaf displacement modulo small M0 (a relaxed small
 |2|1|2952|777|1554|5875.90|
 |4|2|35616|7050|28200|70918.74|
 |8|3|247368|41130|329040|494176.14|
-For depth3, exact edge labels [21991,157,22447,17383,9901,15331,12757,5827,22441,6271,10177,7867,127,23227] in heap order, leaf displacements [57192,50262,61812,45642,20232,17922,15612,38712]; all small-factor exclusions and forced-seed marks verified. Given these residues, choose X arbitrarily large relative to the finite CRT modulus and w≥largest mark. These are exact arithmetic existence certificates for actual full artificial sinks, not fabricated graph vertices or explicit enumeration of huge full integers. No claim that the finite h's are already c log X in a given checked critical numerical scale; the separate asymptotic proof establishes that relation.
+For depth3, exact edge labels [21991,157,22447,17383,9901,15331,12757,5827,22441,6271,10177,7867,127,23227] in heap order, leaf displacements [57192,50262,61812,45642,20232,17922,15612,38712]; all small-factor exclusions and forced-seed marks verified. Given these residues, choose X arbitrarily large relative to the finite CRT modulus and w≥largest mark. These are exact arithmetic existence certificates for actual full artificial sinks. A separate executed BigInt materialization (materialize-tree.mjs) constructs actual CRT integers for k=2 and k=4, with modulus lengths 8,478 and 102,315 bits and actual macroscopic source lengths 16,952 and 204,626 bits, respectively. Rechecked all 1,554 / 28,200 small-prime leaf exclusions directly on those integers, every edge and marked seed factor, and macroscopic cut geometry. Complete hexadecimal CRT residue and modulus are saved in materialized-tree-results.json; the deterministic lift recipe is in the script. The k=8 certificate remains exact congruence-only, not giant integer materialization. No full factorization or true prime-pair test on these giant numbers was needed: seed factors are explicitly known. No claim that the finite h's are already c log X for the proof's chosen small c at a specified critical numerical scale; the separate asymptotic proof establishes that relation.
 
 ### 7.3 Set-valued stage audit
 
