@@ -1,0 +1,1206 @@
+[
+  {
+    "w": 101,
+    "X": 1272,
+    "forward": {
+      "U": 5,
+      "T": 11,
+      "P": 30,
+      "cohort": 2,
+      "blocked": 0,
+      "privateN": 0,
+      "privateBlocked": 0,
+      "blockedExample": null
+    },
+    "controls": [
+      {
+        "J": 342,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 1,
+        "Ksrc": 1,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 1,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 1,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 366,
+          "q": 5,
+          "labels": [
+            5,
+            73
+          ],
+          "targets": [
+            360,
+            294
+          ],
+          "class": "high"
+        },
+        "S": 3,
+        "old": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "free": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        }
+      },
+      {
+        "J": 342,
+        "H": 12,
+        "B": 6,
+        "R": 0,
+        "Klabel": 1,
+        "Ksrc": 1,
+        "Kforced": 1,
+        "trap": 3,
+        "gates": 1,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 1,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 366,
+          "q": 5,
+          "labels": [
+            5,
+            73
+          ],
+          "targets": [
+            360,
+            294
+          ],
+          "class": "noAlternative"
+        },
+        "S": 3,
+        "old": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "free": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        }
+      },
+      {
+        "J": 342,
+        "H": 12,
+        "B": 6,
+        "R": 6,
+        "Klabel": 1,
+        "Ksrc": 1,
+        "Kforced": 1,
+        "trap": 4,
+        "gates": 2,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 2,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 372,
+          "q": 7,
+          "labels": [
+            7,
+            53
+          ],
+          "targets": [
+            366,
+            318
+          ],
+          "class": "high"
+        },
+        "S": 3,
+        "old": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "free": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 3,
+          "stopTypes": 1,
+          "trueReachable": 3,
+          "capacity": 2
+        }
+      }
+    ],
+    "sampled": {
+      "n": 18,
+      "meanForced": 1.3333333333333333,
+      "meanGate": 1.2777777777777777,
+      "best": {
+        "J": 408,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 4,
+        "Ksrc": 3,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 4,
+        "old": {
+          "flow": 4,
+          "stopTypes": 2,
+          "trueReachable": 4,
+          "capacity": 3
+        },
+        "free": {
+          "flow": 4,
+          "stopTypes": 2,
+          "trueReachable": 4,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 4,
+          "stopTypes": 2,
+          "trueReachable": 4,
+          "capacity": 0
+        }
+      },
+      "worse": {
+        "J": 360,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 2,
+        "Ksrc": 2,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 2,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 2,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 372,
+          "q": 7,
+          "labels": [
+            7,
+            53
+          ],
+          "targets": [
+            366,
+            318
+          ],
+          "class": "high"
+        }
+      },
+      "alphaBypass": null
+    }
+  },
+  {
+    "w": 401,
+    "X": 20100,
+    "forward": {
+      "U": 5,
+      "T": 23,
+      "P": 30,
+      "cohort": 7,
+      "blocked": 1,
+      "privateN": 0,
+      "privateBlocked": 0,
+      "blockedExample": {
+        "x": 14700,
+        "labels": [
+          61,
+          241
+        ],
+        "targets": [
+          14640,
+          14460
+        ]
+      }
+    },
+    "controls": [
+      {
+        "J": 5466,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 3,
+        "Ksrc": 3,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 13,
+        "old": {
+          "flow": 11,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 3
+        },
+        "free": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 0
+        }
+      },
+      {
+        "J": 5466,
+        "H": 18,
+        "B": 9,
+        "R": 0,
+        "Klabel": 3,
+        "Ksrc": 3,
+        "Kforced": 1,
+        "trap": 3,
+        "gates": 1,
+        "classes": {
+          "near": 1,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 13,
+        "old": {
+          "flow": 11,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 3
+        },
+        "free": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        }
+      },
+      {
+        "J": 5466,
+        "H": 18,
+        "B": 9,
+        "R": 6,
+        "Klabel": 3,
+        "Ksrc": 3,
+        "Kforced": 1,
+        "trap": 3,
+        "gates": 1,
+        "classes": {
+          "near": 1,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 13,
+        "old": {
+          "flow": 11,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 3
+        },
+        "free": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        }
+      }
+    ],
+    "sampled": {
+      "n": 65,
+      "meanForced": 2.0153846153846153,
+      "meanGate": 1.6153846153846154,
+      "best": {
+        "J": 5466,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 3,
+        "Ksrc": 3,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 13,
+        "old": {
+          "flow": 11,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 3
+        },
+        "free": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 12,
+          "stopTypes": 8,
+          "trueReachable": 13,
+          "capacity": 0
+        }
+      },
+      "worse": {
+        "J": 5052,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 10,
+        "Ksrc": 9,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 2,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 2,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 5064,
+          "q": 5,
+          "labels": [
+            5,
+            61,
+            83
+          ],
+          "targets": [
+            5058,
+            5004,
+            4980
+          ],
+          "class": "high"
+        }
+      },
+      "alphaBypass": null
+    }
+  },
+  {
+    "w": 1009,
+    "X": 127260,
+    "forward": {
+      "U": 7,
+      "T": 37,
+      "P": 210,
+      "cohort": 8,
+      "blocked": 0,
+      "privateN": 0,
+      "privateBlocked": 0,
+      "blockedExample": null
+    },
+    "controls": [
+      {
+        "J": 32772,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 8,
+        "Ksrc": 5,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 2,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 2,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 32784,
+          "q": 5,
+          "labels": [
+            5,
+            79,
+            83
+          ],
+          "targets": [
+            32778,
+            32706,
+            32700
+          ],
+          "class": "high"
+        },
+        "S": 33,
+        "old": {
+          "flow": 17,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 5
+        },
+        "free": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 2
+        }
+      },
+      {
+        "J": 32772,
+        "H": 30,
+        "B": 15,
+        "R": 0,
+        "Klabel": 8,
+        "Ksrc": 5,
+        "Kforced": 1,
+        "trap": 5,
+        "gates": 2,
+        "classes": {
+          "near": 1,
+          "strip": 1,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 33,
+        "old": {
+          "flow": 17,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 5
+        },
+        "free": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 2
+        }
+      },
+      {
+        "J": 32772,
+        "H": 30,
+        "B": 15,
+        "R": 6,
+        "Klabel": 8,
+        "Ksrc": 5,
+        "Kforced": 1,
+        "trap": 5,
+        "gates": 2,
+        "classes": {
+          "near": 2,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 33,
+        "old": {
+          "flow": 17,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 5
+        },
+        "free": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 28,
+          "stopTypes": 5,
+          "trueReachable": 33,
+          "capacity": 2
+        }
+      }
+    ],
+    "sampled": {
+      "n": 65,
+      "meanForced": 2.9384615384615387,
+      "meanGate": 2.3846153846153846,
+      "best": {
+        "J": 38604,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 16,
+        "Ksrc": 12,
+        "Kforced": 0,
+        "trap": 0,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 34,
+        "old": {
+          "flow": 18,
+          "stopTypes": 9,
+          "trueReachable": 34,
+          "capacity": 12
+        },
+        "free": {
+          "flow": 32,
+          "stopTypes": 9,
+          "trueReachable": 34,
+          "capacity": 0
+        },
+        "gate": {
+          "flow": 32,
+          "stopTypes": 9,
+          "trueReachable": 34,
+          "capacity": 0
+        }
+      },
+      "worse": {
+        "J": 31818,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 20,
+        "Ksrc": 11,
+        "Kforced": 3,
+        "trap": 3,
+        "gates": 4,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 4,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 31830,
+          "q": 7,
+          "labels": [
+            7,
+            139,
+            229
+          ],
+          "targets": [
+            31824,
+            31692,
+            31602
+          ],
+          "class": "high"
+        }
+      },
+      "alphaBypass": {
+        "v": 33204,
+        "p": 5,
+        "fallback": 33198,
+        "alternative": 29,
+        "landing": 33174
+      }
+    }
+  },
+  {
+    "w": 2003,
+    "X": 501498,
+    "forward": {
+      "U": 5,
+      "T": 101,
+      "P": 30,
+      "cohort": 80,
+      "blocked": 32,
+      "privateN": 3,
+      "privateBlocked": 1,
+      "blockedExample": {
+        "x": 335550,
+        "labels": [
+          347,
+          967
+        ],
+        "targets": [
+          335202,
+          334584
+        ]
+      }
+    },
+    "controls": [
+      {
+        "J": 144954,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 12,
+        "Ksrc": 11,
+        "Kforced": 2,
+        "trap": 2,
+        "gates": 2,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 2,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 144966,
+          "q": 5,
+          "labels": [
+            5,
+            79,
+            367
+          ],
+          "targets": [
+            144960,
+            144888,
+            144600
+          ],
+          "class": "high"
+        },
+        "S": 66,
+        "old": {
+          "flow": 36,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 11
+        },
+        "free": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 2
+        },
+        "gate": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 2
+        }
+      },
+      {
+        "J": 144954,
+        "H": 42,
+        "B": 21,
+        "R": 0,
+        "Klabel": 12,
+        "Ksrc": 11,
+        "Kforced": 2,
+        "trap": 7,
+        "gates": 3,
+        "classes": {
+          "near": 1,
+          "strip": 2,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 66,
+        "old": {
+          "flow": 36,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 11
+        },
+        "free": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 2
+        },
+        "gate": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 3
+        }
+      },
+      {
+        "J": 144954,
+        "H": 42,
+        "B": 21,
+        "R": 6,
+        "Klabel": 12,
+        "Ksrc": 11,
+        "Kforced": 2,
+        "trap": 7,
+        "gates": 3,
+        "classes": {
+          "near": 1,
+          "strip": 2,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 66,
+        "old": {
+          "flow": 36,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 11
+        },
+        "free": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 2
+        },
+        "gate": {
+          "flow": 64,
+          "stopTypes": 21,
+          "trueReachable": 66,
+          "capacity": 3
+        }
+      }
+    ],
+    "sampled": {
+      "n": 65,
+      "meanForced": 3.6923076923076925,
+      "meanGate": 2.646153846153846,
+      "best": {
+        "J": 160632,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 21,
+        "Ksrc": 16,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": null,
+        "S": 67,
+        "old": {
+          "flow": 26,
+          "stopTypes": 16,
+          "trueReachable": 67,
+          "capacity": 16
+        },
+        "free": {
+          "flow": 61,
+          "stopTypes": 16,
+          "trueReachable": 67,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 61,
+          "stopTypes": 16,
+          "trueReachable": 67,
+          "capacity": 0
+        }
+      },
+      "worse": {
+        "J": 129942,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 26,
+        "Ksrc": 18,
+        "Kforced": 2,
+        "trap": 2,
+        "gates": 5,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 5,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 129954,
+          "q": 5,
+          "labels": [
+            5,
+            7,
+            47,
+            79
+          ],
+          "targets": [
+            129948,
+            129948,
+            129906,
+            129876
+          ],
+          "class": "high"
+        }
+      },
+      "alphaBypass": {
+        "v": 125628,
+        "p": 7,
+        "fallback": 125622,
+        "alternative": 131,
+        "landing": 125496
+      }
+    }
+  },
+  {
+    "w": 4001,
+    "X": 2001000,
+    "forward": {
+      "U": 5,
+      "T": 101,
+      "P": 30,
+      "cohort": 250,
+      "blocked": 87,
+      "privateN": 4,
+      "privateBlocked": 4,
+      "blockedExample": {
+        "x": 1336260,
+        "labels": [
+          733,
+          1823
+        ],
+        "targets": [
+          1335528,
+          1334436
+        ]
+      }
+    },
+    "controls": [
+      {
+        "J": 562572,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 21,
+        "Ksrc": 20,
+        "Kforced": 1,
+        "trap": 1,
+        "gates": 0,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": {
+          "v": 562848,
+          "p": 7,
+          "fallback": 562842,
+          "alternative": 61,
+          "landing": 562788
+        },
+        "gateExample": null,
+        "S": 133,
+        "old": {
+          "flow": 53,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 20
+        },
+        "free": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 0
+        }
+      },
+      {
+        "J": 562572,
+        "H": 60,
+        "B": 30,
+        "R": 0,
+        "Klabel": 21,
+        "Ksrc": 20,
+        "Kforced": 1,
+        "trap": 11,
+        "gates": 4,
+        "classes": {
+          "near": 2,
+          "strip": 2,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": {
+          "v": 562848,
+          "p": 7,
+          "fallback": 562842,
+          "alternative": 61,
+          "landing": 562788
+        },
+        "gateExample": null,
+        "S": 133,
+        "old": {
+          "flow": 53,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 20
+        },
+        "free": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 4
+        }
+      },
+      {
+        "J": 562572,
+        "H": 60,
+        "B": 30,
+        "R": 6,
+        "Klabel": 21,
+        "Ksrc": 20,
+        "Kforced": 1,
+        "trap": 13,
+        "gates": 4,
+        "classes": {
+          "near": 2,
+          "strip": 2,
+          "high": 0,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": {
+          "v": 562854,
+          "p": 5,
+          "fallback": 562848,
+          "alternative": 113,
+          "landing": 562740
+        },
+        "gateExample": null,
+        "S": 133,
+        "old": {
+          "flow": 53,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 20
+        },
+        "free": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 1
+        },
+        "gate": {
+          "flow": 126,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 4
+        }
+      }
+    ],
+    "sampled": {
+      "n": 65,
+      "meanForced": 5.3076923076923075,
+      "meanGate": 3.4923076923076923,
+      "best": {
+        "J": 513276,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 47,
+        "Ksrc": 37,
+        "Kforced": 4,
+        "trap": 4,
+        "gates": 1,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 1,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 513288,
+          "q": 7,
+          "labels": [
+            7,
+            47,
+            67,
+            163
+          ],
+          "targets": [
+            513282,
+            513240,
+            513222,
+            513126
+          ],
+          "class": "high"
+        },
+        "S": 133,
+        "old": {
+          "flow": 49,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 37
+        },
+        "free": {
+          "flow": 118,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 4
+        },
+        "gate": {
+          "flow": 118,
+          "stopTypes": 25,
+          "trueReachable": 133,
+          "capacity": 1
+        }
+      },
+      "worse": {
+        "J": 518484,
+        "H": 0,
+        "B": 0,
+        "R": 0,
+        "Klabel": 40,
+        "Ksrc": 28,
+        "Kforced": 4,
+        "trap": 4,
+        "gates": 5,
+        "classes": {
+          "near": 0,
+          "strip": 0,
+          "high": 5,
+          "noAlternative": 0,
+          "collision": 0
+        },
+        "bypass": null,
+        "gateExample": {
+          "v": 518496,
+          "q": 5,
+          "labels": [
+            5,
+            7
+          ],
+          "targets": [
+            518490,
+            518490
+          ],
+          "class": "high"
+        }
+      },
+      "alphaBypass": {
+        "v": 500586,
+        "p": 5,
+        "fallback": 500580,
+        "alternative": 53,
+        "landing": 500532
+      }
+    }
+  }
+]
