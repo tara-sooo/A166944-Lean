@@ -121,3 +121,80 @@ Unconditional: (1) is an actual single-segment implication between stage reuse a
 To obtain a twin proof still need a way to select an unbounded fresh path whose local displacement is prohibited, or force a general large composite direct zero into one of the restricted exclusions. The new obstruction is quantitative: substantial repeated transport that avoids the contraction must have high thread intersection degree, large omitted relay, or high normalized wrap variation (7)–(10); batched roughness also demands many repeatedly occupied labels when high displacement is macroscopic. Wide and multiscale support, small-label slow displacement, high clock winding, and arbitrary late visits remain uncontrolled. Current five assumptions supply fixed/phase laws, not an estimate of actual wrap variation in adaptive words. Nothing in these deductions proves the full residual is small. In particular it would be invalid to sum a narrow-band bound over all labels without charging cross-band relay; E may count almost the whole path for each band. Investigate an overlap-safe cross-band decomposition of the normalized variation V and whether non-wrap chains can be forced by actual arithmetic of high cofactor intervals. Full twin-prime infinitude remains open.
 
 Finite audit: see audit.mjs, executable with Node; tests exact identities on real greedy and own-cutoff MIN paths and separately labelled arithmetic-only controls. The sieve asymptotics are paper arguments, not numerical results or Lean theorems.
+
+
+## Cofactor-spacing refinement under the finite-twin hypothesis
+
+Restrict the selected word to sources in a macroscopic interval [cX,CX], with
+C0 X^(1/3) <= q <= C1 sqrt(X), for sufficiently large fixed C0, on a greedy
+path or the slow-event subsequence of chronological MIN. The earlier
+cofactor lemma applies: the cofactor of x±1 divisible by q is prime, tends
+to infinity, and distinct same-q sources have distinct cofactors. Under
+finitely many twin primes their difference is at least 4 (for sufficiently
+large X), so same-q sources are separated by at least 4q−2. The selected
+distinct prime labels themselves are also separated by at least 4.
+These are deductions under the finite-twin hypothesis, not unconditional
+prime-spacing statements.
+
+A coherent same-q repeat has even index gap N and source gap
+Nq+s_i−s_j. N=2 is impossible by the cofactor spacing; hence N>=4.
+In particular the same unordered pair of different-slope threads cannot
+be traversed on successive transitions: an ABA pattern would repeat A
+coherently at index gap 2. Its transition times are therefore spaced at
+least 2. The median-distance argument in the intersection-energy proof
+doubles, giving
+
+    2 sum_{a<b, p_a!=p_b} |p_a−p_b| floor(M_ab^2/4) <= E+3m.
+
+Pair by pair, the absolute line separation is bounded above by its
+allocated relay sum plus 3M_ab. Each pair with M_ab>=2 thus consumes
+at least max(0, 2|p_a−p_b|floor(M_ab^2/4)−3M_ab) relay, which is at
+least 2(M_ab−1) because |p_a−p_b|>=4. The sums are over disjoint
+transition sets; in particular
+
+    E >= 2 sum_{a<b, p_a!=p_b} max(0,M_ab−1).
+
+For E=0 there are also no same-label consecutive selected events, so
+the thread sequence is a trail without a repeated unordered edge and
+m<=P<=cT. In the no-wrap case T=k, giving m<=k(k−1)/2; a single label
+has at most k−1 incident transitions. With wraps, use the earlier bound
+T<=k+h(W+1)m/(Y−2). If 2ch(W+1)<=Y−2, then m<=2ck.
+This uses actual cofactor spacing to constrain cross-prime interval
+overlap, and does not identify the three models' repeated-event statistics.
+It does not exclude trails of many labels, nonzero relay, or large wrap
+variation in general.
+
+## Slightly wider unconditional narrow-band regime
+
+For W tending to infinity the ordinary uniform upper-bound sieve for
+prime counts in an interval of length W gives k=O(W/log W), independently
+of Y. If B<=W/(log W)^2, c,h<=k and H_c=O(log W), then the previous
+C is O(W/log W). The contraction therefore applies when
+W^3/(log W)^2=o(Y), for example W=Y^(1/3)(log Y)^(2/3−epsilon)
+with fixed epsilon>0. Low primorial <= B, high-band support and two
+bounded outside tails give D=O(Y W^2/(log W)^2)=o(Y^2).
+The use of the standard sieve here is paper-level, not a new sieve proof.
+
+## Reproducible finite checks and limitations
+
+audit.mjs was executed in V8 before committing its identical source;
+the original test run reported:
+```json
+{"greedyRoots":2353,"chronRoots":1579,"greedyEvents":27781,"chronEvents":6174,"literalTickRoots":44,"stageChecks":27781,"stageDiff":275370,"repeatEvents":13978,"words":16539,"wordEvents":116053,"returns":47583,"coherent":12844,"wraps":34739,"transitions":99514,"sameTransitions":3535,"pairMultiTransitions":7911,"energyPositive":5454,"contractions":3434,"contractionsWithRepeat":382,"clockChecks":1984,"clockLocked":275,"strongSlowEligible":25,"strongSlowReturns":0,"roughChecks":31102,"batches":9840,"batchGapChecks":26279,"arithmeticWords":602,"arithmeticCoherent":40,"arithmeticWraps":1465}
+```
+Word incidences include subsampling and 602 separately generated
+arithmetic-only controls; they are not independent actual trajectories.
+The strong-slow selection had no repeats, so its exclusion has no
+nontrivial positive-repeat test in this sample. The two refinements
+above were derived after this audit and are paper deductions, not
+separately executed tests. No Lean kernel check or new asymptotic sieve
+verification was performed. No proof of twin prime infinitude or
+literature-wide priority is claimed.
+
+The exact Context proof strategy audit was additionally consulted:
+https://github.com/tara-sooo/ChatGPT-Context/blob/main/context/projects/ai-math-lean--proof-strategy-audit.md
+(blob 6c33663ab79b926c7b9a9de59946f8959c50614e at retrieval).
+The restrictions of the new certificates are explicit: no general
+bound on relay or wrap variation, no demonstrated unbounded supply
+of actual trajectories obeying the support hypothesis, and no
+identification of finite checks with asymptotics.
