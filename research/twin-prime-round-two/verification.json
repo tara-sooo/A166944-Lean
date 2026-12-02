@@ -1,0 +1,124 @@
+{
+  "arithmetic": [
+    {
+      "X": 4096,
+      "alpha": "3/11",
+      "T": 70,
+      "B2": 63,
+      "B3": 7,
+      "H": 77,
+      "mixed_support": 492,
+      "finite_cut": 16
+    },
+    {
+      "X": 4096,
+      "alpha": "3/10",
+      "T": 70,
+      "B2": 52,
+      "B3": 1,
+      "H": 71,
+      "mixed_support": 473,
+      "finite_cut": 16
+    },
+    {
+      "X": 4096,
+      "alpha": "8/25",
+      "T": 70,
+      "B2": 47,
+      "B3": 0,
+      "H": 70,
+      "mixed_support": 465,
+      "finite_cut": 16
+    },
+    {
+      "X": 16384,
+      "alpha": "3/11",
+      "T": 215,
+      "B2": 188,
+      "B3": 12,
+      "H": 227,
+      "mixed_support": 1683,
+      "finite_cut": 22
+    },
+    {
+      "X": 16384,
+      "alpha": "3/10",
+      "T": 215,
+      "B2": 173,
+      "B3": 5,
+      "H": 220,
+      "mixed_support": 1643,
+      "finite_cut": 22
+    },
+    {
+      "X": 16384,
+      "alpha": "8/25",
+      "T": 215,
+      "B2": 157,
+      "B3": 2,
+      "H": 217,
+      "mixed_support": 1620,
+      "finite_cut": 22
+    },
+    {
+      "X": 65536,
+      "alpha": "3/11",
+      "T": 666,
+      "B2": 601,
+      "B3": 36,
+      "H": 702,
+      "mixed_support": 6001,
+      "finite_cut": 32
+    },
+    {
+      "X": 65536,
+      "alpha": "3/10",
+      "T": 666,
+      "B2": 564,
+      "B3": 20,
+      "H": 686,
+      "mixed_support": 5877,
+      "finite_cut": 32
+    },
+    {
+      "X": 65536,
+      "alpha": "8/25",
+      "T": 666,
+      "B2": 505,
+      "B3": 4,
+      "H": 670,
+      "mixed_support": 5748,
+      "finite_cut": 32
+    }
+  ],
+  "coefficients": {
+    "cube_root_cap_rational": "25/1536",
+    "alpha_3_11_chen_lower_bound_exceeds": "0.01019",
+    "alpha_273_1000_chen_lower_bound_exceeds": "0.00468",
+    "four_J3_midpoint_approx": {
+      "3/11": 0.304805787,
+      "3/10": 0.09066461,
+      "8/25": 0.014417128
+    }
+  },
+  "physical_prefix": [
+    {
+      "q": 101,
+      "w": 97,
+      "t": 33,
+      "rough_at_t": 311,
+      "rough_at_w": 202,
+      "loss": 109,
+      "side_incidences": 128
+    },
+    {
+      "q": 251,
+      "w": 241,
+      "t": 83,
+      "rough_at_t": 1191,
+      "rough_at_w": 818,
+      "loss": 373,
+      "side_incidences": 424
+    }
+  ]
+}
