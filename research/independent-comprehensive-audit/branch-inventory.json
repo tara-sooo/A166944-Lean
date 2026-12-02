@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-02",
+  "scope": "branch head inventory, not declaration-by-declaration verification",
+  "branches": [
+    {
+      "name": "codex/a166944-record-index",
+      "sha": "bdf5e4c20ae3fc3cbeff7c674d0b9608cf5ebc88"
+    },
+    {
+      "name": "main",
+      "sha": "bd180e3de0fe6e12cc3c3ea25d65a985445344eb"
+    },
+    {
+      "name": "port-v429",
+      "sha": "8f5ffe7eb58883c3529b129b8d9846a14ce8c38b"
+    },
+    {
+      "name": "research/5e3-critical-ancestry",
+      "sha": "6105e7beb2ffe7bb010af2ce8d27207129ee2a00"
+    },
+    {
+      "name": "research/affine-thread-scope-audit-2026-12-02",
+      "sha": "4c06d480b783b0567c4e5e1067b0164e0338fb72"
+    },
+    {
+      "name": "research/canonical-min-sampled-prefix",
+      "sha": "08a90af9376590a1acc327f6dd8949761de105ed"
+    },
+    {
+      "name": "research/canonical-odd-sampled-prefix-2026-11-24",
+      "sha": "ec7a13cf5b000551efa3ab03cb55dd8683de0880"
+    },
+    {
+      "name": "research/canonical-p-return-recharge-2026-11-24",
+      "sha": "236738e1e66a8e3b11ab8f45cc355db90890d81b"
+    },
+    {
+      "name": "research/five-assumptions-unconditional-routes-2026-12-02",
+      "sha": "d38d9dcc455625346888802db675024616bdf0ec"
+    },
+    {
+      "name": "research/independent-route-shortening-2026-12-02",
+      "sha": "30100960f2072618db11099e8567a8cc40277dd8"
+    },
+    {
+      "name": "research/issue-3-cross-prime-correlation",
+      "sha": "f210f10459cc4a9cd6e6f7e5ff84665a63da3cfe"
+    },
+    {
+      "name": "research/issue-3-low7-lean-ci",
+      "sha": "cc183eb6af349524fa50d3f1f9b171da8c9535e3"
+    },
+    {
+      "name": "research/issue-4-terminal-survivor-positive-budget",
+      "sha": "b88669a2178bb2ceade6c0f8ca97f09b1dd7f8f8"
+    },
+    {
+      "name": "research/issue-4-topband-lean",
+      "sha": "a85d1e118e20bd2e2edfba20003366af0eee3b80"
+    },
+    {
+      "name": "research/local-cut-certificates-2026-12-02",
+      "sha": "08b14642dca5af514152f357e3f3bab1cd27782a"
+    },
+    {
+      "name": "research/min-adjacent-fibre-energy-2026-11-24",
+      "sha": "a0f84a8b762a57d1ee2d2a3fea65b28afc5bb957"
+    },
+    {
+      "name": "research/min-capped-repair-forests",
+      "sha": "0da0ff263c241228b6cdc80cec0f1bf5247565e1"
+    },
+    {
+      "name": "research/min-clock-stable-heavy-ancestry",
+      "sha": "e1ad9e2b434c652699e1bc9a0797887631e0ea6d"
+    },
+    {
+      "name": "research/min-critical-displacement-current",
+      "sha": "bcc656c95c51cfaa0b720931d65350363e876e4f"
+    },
+    {
+      "name": "research/min-critical-layer-2026-11-24",
+      "sha": "2388ecedf9cd4d39db8cc7e8f36eda973939e73d"
+    },
+    {
+      "name": "research/min-cycle-forest-2026-11-24",
+      "sha": "0c3eaca6a03e6ec22c51c785b1975f747f9aa6ec"
+    },
+    {
+      "name": "research/min-direct-arithmetic-2026-11-25",
+      "sha": "14c6176473bd6b30599d06a02e49cc2679c227ae"
+    },
+    {
+      "name": "research/min-direct-zero-landing",
+      "sha": "a60d3b45e50aec5aa30f57428f3edc2ed45b3403"
+    },
+    {
+      "name": "research/min-discovery-shadow-2026-11-24",
+      "sha": "0a972ba46d00a7968339d7e79f6abdbc51326acf"
+    },
+    {
+      "name": "research/min-dyadic-cut-transfer-2026-11-24",
+      "sha": "bcc8e73dcba8e7b0962012342cf5964b72e0909d"
+    },
+    {
+      "name": "research/min-full-horizon-pair-budget-2026-11-24",
+      "sha": "73458de887def94d00eeaf2d2d3b9c59a44b8137"
+    },
+    {
+      "name": "research/min-grh-prime-leaves",
+      "sha": "b596e9099d45c19f9c5a1606404a0833396323b1"
+    },
+    {
+      "name": "research/min-growing-cutoff-sieve-2026-11-24",
+      "sha": "68508b4a3031fe8297cea7c0293b0658247f242b"
+    },
+    {
+      "name": "research/min-hypothetical-infinite-orbit",
+      "sha": "1e1aaae1990a012be52d630852eefe7b590a5737"
+    },
+    {
+      "name": "research/min-interleaved-return-2026-11-24",
+      "sha": "fa0b1d50b75df0b012f731099587f5a8238830fe"
+    },
+    {
+      "name": "research/min-lag-cycle-obstructions-2026-11-24",
+      "sha": "7b90eee85b10dfc3f816f085da865fe50bf08e6d"
+    },
+    {
+      "name": "research/min-local-crossing-support",
+      "sha": "26ad4eab14f0ab0862c9d0313a26a625488a4f44"
+    },
+    {
+      "name": "research/min-merge-mass-ledger-2026-11-24",
+      "sha": "9450ea5e3ebd0909bffb775093330e2d37cd968e"
+    },
+    {
+      "name": "research/min-negative-lean-live-survival",
+      "sha": "c3a5498f7e57739c7b97c1cfd474ae8870e257ed"
+    },
+    {
+      "name": "research/min-pair-first-meeting-2026-11-24",
+      "sha": "b0b17927de404b5d2a5d0f74cf9c93b4d8b18ddf"
+    },
+    {
+      "name": "research/min-prime-root-repeat-energy-2026-11-25",
+      "sha": "1a4005f2f336ede61cca1a9656c158a559338b72"
+    },
+    {
+      "name": "research/min-primorial-neighborhood-2026-11-26",
+      "sha": "6667063eb3ea9a7c6ac316279a526854dcc08ca9"
+    },
+    {
+      "name": "research/min-quantitative-palette-2026-11-24",
+      "sha": "4f3d709a6dba7d35d3d1e55b75507e55f80806b5"
+    },
+    {
+      "name": "research/min-recent-large-merge-2026-11-25",
+      "sha": "a31a2f7872d58733177936e54c34070367a00a7c"
+    },
+    {
+      "name": "research/min-record-greedy-basins",
+      "sha": "b9032f055f83175d0fdc7be110ceda66ddc0fa04"
+    },
+    {
+      "name": "research/min-return-rank-2026-11-24",
+      "sha": "85aadc79dbae4d7fd114062986ff26dc6fc25c7f"
+    },
+    {
+      "name": "research/min-reverse-rough-fibre-2026-11-24",
+      "sha": "9267606842aa5caa882aa37243ee0580719ef1f0"
+    },
+    {
+      "name": "research/min-round15-spatial-current",
+      "sha": "4d3ccd3779cc62ab24410ef38f5e8811335ccb7b"
+    },
+    {
+      "name": "research/min-sieved-multidonor-2026-11-24",
+      "sha": "1bd657bed01382e59d6addfd450a278fe8ed079a"
+    },
+    {
+      "name": "research/min-simple-crossing-2026-11-26",
+      "sha": "33f221730322c35f8133ee3dea73546e9f3736d5"
+    },
+    {
+      "name": "research/min-stopped-budget-2026-11-24",
+      "sha": "b5526abc16f8e64bf7697d5015d31e254f47c1ac"
+    },
+    {
+      "name": "research/min-time-reversal-duality",
+      "sha": "9332b4a972c7cd67e1b58f596f5e9428783b49df"
+    },
+    {
+      "name": "research/min-transcript-crt-2026-11-24",
+      "sha": "eb350115d5fe904b7b034b6871a1c3e68a76602e"
+    },
+    {
+      "name": "research/min-uncertified-component-rank",
+      "sha": "80f9879c06587740ac0faa0a8275b3d7997a6832"
+    },
+    {
+      "name": "research/min-undiscounted-first-mergers",
+      "sha": "e13818907bd34dbd3204db19adf3da53283d677c"
+    },
+    {
+      "name": "research/min-unified-future-witness-2026-11-26",
+      "sha": "5a7bbb44cd46298900e7d1466e2488241c042336"
+    },
+    {
+      "name": "research/min-unified-record-hall-tail-2026-11-25",
+      "sha": "ad9a99e4a2c82efb66f5ba5f41985797d1a717e3"
+    },
+    {
+      "name": "research/min-weighted-return-prefix-2026-11-24",
+      "sha": "640482a6b3da6140a7771ca43f40b755bbb31bd8"
+    },
+    {
+      "name": "research/prime-power-refiring-cell-charge-2026-11-23",
+      "sha": "cdea6eaba738670c80065c44512419217992b330"
+    },
+    {
+      "name": "research/refiring-affine-thread-energy-2026-12-02",
+      "sha": "9c7b5525c3ef0690ed4dc310c673c77841c62b96"
+    }
+  ]
+}
