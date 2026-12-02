@@ -1,0 +1,4082 @@
+[
+  {
+    "w": 1009,
+    "X": 127260,
+    "z": 11,
+    "H": 24,
+    "B": 17,
+    "h": 4032,
+    "total": {
+      "cuts": 80,
+      "macroPairs": 0,
+      "nonterminalPairs": 0,
+      "immediateDisjoint": 0,
+      "completeEqual": 0,
+      "completeEqualDisjoint": 0,
+      "disjointStopSets": 0,
+      "oneSubsetOther": 0,
+      "overlapPairs": 0,
+      "unionStops": 0,
+      "intersectionStops": 0,
+      "trueBoth": 0,
+      "onlyArtificialBoth": 0,
+      "stage2Origins": 0,
+      "stage2Paths": 0,
+      "stage2Distinct": 0,
+      "stage2Collision": 0,
+      "sameOriginMany": 0
+    },
+    "equalEx": null,
+    "equalArtificial": null,
+    "mergeEx": null,
+    "stageEx": null,
+    "maxPair": null
+  },
+  {
+    "w": 2003,
+    "X": 501498,
+    "z": 11,
+    "H": 24,
+    "B": 17,
+    "h": 8010,
+    "total": {
+      "cuts": 80,
+      "macroPairs": 40,
+      "nonterminalPairs": 40,
+      "immediateDisjoint": 40,
+      "completeEqual": 14,
+      "completeEqualDisjoint": 14,
+      "disjointStopSets": 0,
+      "oneSubsetOther": 40,
+      "overlapPairs": 40,
+      "unionStops": 1390,
+      "intersectionStops": 1308,
+      "trueBoth": 40,
+      "onlyArtificialBoth": 0,
+      "stage2Origins": 0,
+      "stage2Paths": 0,
+      "stage2Distinct": 0,
+      "stage2Collision": 0,
+      "sameOriginMany": 0
+    },
+    "equalEx": {
+      "J": 141774,
+      "s": 149538,
+      "q": 653,
+      "v": 148884,
+      "a": 148878,
+      "b": 148872,
+      "pa": 23,
+      "pb": 41,
+      "firstA": [
+        148854,
+        148824
+      ],
+      "firstB": [
+        148830
+      ],
+      "stopA": [
+        {
+          "x": 148668,
+          "true": true
+        },
+        {
+          "x": 148470,
+          "true": true
+        },
+        {
+          "x": 148302,
+          "true": true
+        },
+        {
+          "x": 148200,
+          "true": true
+        },
+        {
+          "x": 146298,
+          "true": true
+        },
+        {
+          "x": 145968,
+          "true": true
+        },
+        {
+          "x": 145758,
+          "true": true
+        },
+        {
+          "x": 145602,
+          "true": true
+        },
+        {
+          "x": 145548,
+          "true": true
+        },
+        {
+          "x": 145008,
+          "true": true
+        },
+        {
+          "x": 144540,
+          "true": true
+        },
+        {
+          "x": 144480,
+          "true": true
+        },
+        {
+          "x": 144408,
+          "true": true
+        },
+        {
+          "x": 143880,
+          "true": true
+        },
+        {
+          "x": 143832,
+          "true": true
+        },
+        {
+          "x": 143568,
+          "true": true
+        },
+        {
+          "x": 142158,
+          "true": true
+        },
+        {
+          "x": 142098,
+          "true": true
+        },
+        {
+          "x": 141816,
+          "true": false
+        },
+        {
+          "x": 141828,
+          "true": false
+        },
+        {
+          "x": 141960,
+          "true": true
+        },
+        {
+          "x": 141924,
+          "true": false
+        },
+        {
+          "x": 143262,
+          "true": true
+        },
+        {
+          "x": 142788,
+          "true": true
+        },
+        {
+          "x": 142872,
+          "true": true
+        },
+        {
+          "x": 142758,
+          "true": true
+        },
+        {
+          "x": 142608,
+          "true": true
+        },
+        {
+          "x": 142590,
+          "true": true
+        },
+        {
+          "x": 142698,
+          "true": true
+        },
+        {
+          "x": 143112,
+          "true": true
+        },
+        {
+          "x": 143502,
+          "true": true
+        },
+        {
+          "x": 143652,
+          "true": true
+        },
+        {
+          "x": 142980,
+          "true": true
+        },
+        {
+          "x": 144168,
+          "true": true
+        },
+        {
+          "x": 144072,
+          "true": true
+        },
+        {
+          "x": 144162,
+          "true": true
+        },
+        {
+          "x": 144888,
+          "true": true
+        },
+        {
+          "x": 145512,
+          "true": true
+        },
+        {
+          "x": 145680,
+          "true": true
+        },
+        {
+          "x": 145722,
+          "true": true
+        },
+        {
+          "x": 146022,
+          "true": true
+        },
+        {
+          "x": 146010,
+          "true": true
+        },
+        {
+          "x": 146058,
+          "true": true
+        },
+        {
+          "x": 145932,
+          "true": true
+        },
+        {
+          "x": 146382,
+          "true": true
+        },
+        {
+          "x": 146520,
+          "true": true
+        },
+        {
+          "x": 146682,
+          "true": true
+        },
+        {
+          "x": 147030,
+          "true": true
+        },
+        {
+          "x": 146892,
+          "true": true
+        },
+        {
+          "x": 147138,
+          "true": true
+        },
+        {
+          "x": 147210,
+          "true": true
+        },
+        {
+          "x": 147228,
+          "true": true
+        },
+        {
+          "x": 147450,
+          "true": true
+        },
+        {
+          "x": 147672,
+          "true": true
+        },
+        {
+          "x": 146988,
+          "true": true
+        },
+        {
+          "x": 148722,
+          "true": true
+        },
+        {
+          "x": 148062,
+          "true": true
+        },
+        {
+          "x": 148782,
+          "true": true
+        }
+      ],
+      "stopB": [
+        {
+          "x": 148668,
+          "true": true
+        },
+        {
+          "x": 148470,
+          "true": true
+        },
+        {
+          "x": 148302,
+          "true": true
+        },
+        {
+          "x": 148200,
+          "true": true
+        },
+        {
+          "x": 146298,
+          "true": true
+        },
+        {
+          "x": 145968,
+          "true": true
+        },
+        {
+          "x": 145758,
+          "true": true
+        },
+        {
+          "x": 145602,
+          "true": true
+        },
+        {
+          "x": 145548,
+          "true": true
+        },
+        {
+          "x": 145008,
+          "true": true
+        },
+        {
+          "x": 144540,
+          "true": true
+        },
+        {
+          "x": 144480,
+          "true": true
+        },
+        {
+          "x": 144408,
+          "true": true
+        },
+        {
+          "x": 143880,
+          "true": true
+        },
+        {
+          "x": 143832,
+          "true": true
+        },
+        {
+          "x": 143568,
+          "true": true
+        },
+        {
+          "x": 142158,
+          "true": true
+        },
+        {
+          "x": 142098,
+          "true": true
+        },
+        {
+          "x": 141816,
+          "true": false
+        },
+        {
+          "x": 141828,
+          "true": false
+        },
+        {
+          "x": 141960,
+          "true": true
+        },
+        {
+          "x": 141924,
+          "true": false
+        },
+        {
+          "x": 143262,
+          "true": true
+        },
+        {
+          "x": 142788,
+          "true": true
+        },
+        {
+          "x": 142872,
+          "true": true
+        },
+        {
+          "x": 142758,
+          "true": true
+        },
+        {
+          "x": 142608,
+          "true": true
+        },
+        {
+          "x": 142590,
+          "true": true
+        },
+        {
+          "x": 142698,
+          "true": true
+        },
+        {
+          "x": 143112,
+          "true": true
+        },
+        {
+          "x": 143502,
+          "true": true
+        },
+        {
+          "x": 143652,
+          "true": true
+        },
+        {
+          "x": 142980,
+          "true": true
+        },
+        {
+          "x": 144168,
+          "true": true
+        },
+        {
+          "x": 144072,
+          "true": true
+        },
+        {
+          "x": 144162,
+          "true": true
+        },
+        {
+          "x": 144888,
+          "true": true
+        },
+        {
+          "x": 145512,
+          "true": true
+        },
+        {
+          "x": 145680,
+          "true": true
+        },
+        {
+          "x": 145722,
+          "true": true
+        },
+        {
+          "x": 146022,
+          "true": true
+        },
+        {
+          "x": 146010,
+          "true": true
+        },
+        {
+          "x": 146058,
+          "true": true
+        },
+        {
+          "x": 145932,
+          "true": true
+        },
+        {
+          "x": 146382,
+          "true": true
+        },
+        {
+          "x": 146520,
+          "true": true
+        },
+        {
+          "x": 146682,
+          "true": true
+        },
+        {
+          "x": 147030,
+          "true": true
+        },
+        {
+          "x": 146892,
+          "true": true
+        },
+        {
+          "x": 147138,
+          "true": true
+        },
+        {
+          "x": 147210,
+          "true": true
+        },
+        {
+          "x": 147228,
+          "true": true
+        },
+        {
+          "x": 147450,
+          "true": true
+        },
+        {
+          "x": 147672,
+          "true": true
+        },
+        {
+          "x": 146988,
+          "true": true
+        },
+        {
+          "x": 148722,
+          "true": true
+        },
+        {
+          "x": 148062,
+          "true": true
+        },
+        {
+          "x": 148782,
+          "true": true
+        }
+      ],
+      "intersection": 58,
+      "union": 58
+    },
+    "equalArtificial": null,
+    "mergeEx": null,
+    "stageEx": null,
+    "maxPair": {
+      "J": 143886,
+      "s": 151842,
+      "q": 317,
+      "a": 151518,
+      "b": 151512,
+      "aCount": 64,
+      "bCount": 69,
+      "intersection": 64,
+      "union": 69
+    }
+  },
+  {
+    "w": 4001,
+    "X": 2001000,
+    "z": 11,
+    "H": 24,
+    "B": 17,
+    "h": 16002,
+    "total": {
+      "cuts": 80,
+      "macroPairs": 51,
+      "nonterminalPairs": 33,
+      "immediateDisjoint": 33,
+      "completeEqual": 6,
+      "completeEqualDisjoint": 6,
+      "disjointStopSets": 18,
+      "oneSubsetOther": 33,
+      "overlapPairs": 33,
+      "unionStops": 3095,
+      "intersectionStops": 1909,
+      "trueBoth": 51,
+      "onlyArtificialBoth": 0,
+      "stage2Origins": 0,
+      "stage2Paths": 0,
+      "stage2Distinct": 0,
+      "stage2Collision": 0,
+      "sameOriginMany": 7
+    },
+    "equalEx": {
+      "J": 523464,
+      "s": 538932,
+      "q": 3617,
+      "v": 535314,
+      "a": 535308,
+      "b": 535302,
+      "pa": 43,
+      "pb": 13,
+      "firstA": [
+        535266,
+        535248,
+        535236,
+        535098
+      ],
+      "firstB": [
+        535290
+      ],
+      "stopA": [
+        {
+          "x": 534630,
+          "true": true
+        },
+        {
+          "x": 532620,
+          "true": true
+        },
+        {
+          "x": 532530,
+          "true": true
+        },
+        {
+          "x": 531570,
+          "true": true
+        },
+        {
+          "x": 530742,
+          "true": true
+        },
+        {
+          "x": 530532,
+          "true": true
+        },
+        {
+          "x": 529518,
+          "true": true
+        },
+        {
+          "x": 529272,
+          "true": true
+        },
+        {
+          "x": 529050,
+          "true": true
+        },
+        {
+          "x": 528402,
+          "true": true
+        },
+        {
+          "x": 527982,
+          "true": true
+        },
+        {
+          "x": 527208,
+          "true": true
+        },
+        {
+          "x": 526500,
+          "true": true
+        },
+        {
+          "x": 525948,
+          "true": true
+        },
+        {
+          "x": 525360,
+          "true": true
+        },
+        {
+          "x": 524940,
+          "true": true
+        },
+        {
+          "x": 524592,
+          "true": true
+        },
+        {
+          "x": 524412,
+          "true": true
+        },
+        {
+          "x": 524520,
+          "true": true
+        },
+        {
+          "x": 524508,
+          "true": true
+        },
+        {
+          "x": 524202,
+          "true": true
+        },
+        {
+          "x": 523668,
+          "true": true
+        },
+        {
+          "x": 523638,
+          "true": true
+        },
+        {
+          "x": 523572,
+          "true": true
+        },
+        {
+          "x": 523560,
+          "true": false
+        },
+        {
+          "x": 523506,
+          "true": false
+        },
+        {
+          "x": 523524,
+          "true": false
+        },
+        {
+          "x": 524220,
+          "true": true
+        },
+        {
+          "x": 524388,
+          "true": true
+        },
+        {
+          "x": 524352,
+          "true": true
+        },
+        {
+          "x": 524682,
+          "true": true
+        },
+        {
+          "x": 524802,
+          "true": true
+        },
+        {
+          "x": 525192,
+          "true": true
+        },
+        {
+          "x": 525000,
+          "true": true
+        },
+        {
+          "x": 524970,
+          "true": true
+        },
+        {
+          "x": 524958,
+          "true": true
+        },
+        {
+          "x": 524982,
+          "true": true
+        },
+        {
+          "x": 525378,
+          "true": true
+        },
+        {
+          "x": 526158,
+          "true": true
+        },
+        {
+          "x": 525492,
+          "true": true
+        },
+        {
+          "x": 525870,
+          "true": true
+        },
+        {
+          "x": 526050,
+          "true": true
+        },
+        {
+          "x": 526290,
+          "true": true
+        },
+        {
+          "x": 526830,
+          "true": true
+        },
+        {
+          "x": 526680,
+          "true": true
+        },
+        {
+          "x": 526650,
+          "true": true
+        },
+        {
+          "x": 526740,
+          "true": true
+        },
+        {
+          "x": 527070,
+          "true": true
+        },
+        {
+          "x": 527160,
+          "true": true
+        },
+        {
+          "x": 527700,
+          "true": true
+        },
+        {
+          "x": 528042,
+          "true": true
+        },
+        {
+          "x": 528510,
+          "true": true
+        },
+        {
+          "x": 528630,
+          "true": true
+        },
+        {
+          "x": 528708,
+          "true": true
+        },
+        {
+          "x": 528822,
+          "true": true
+        },
+        {
+          "x": 528972,
+          "true": true
+        },
+        {
+          "x": 528882,
+          "true": true
+        },
+        {
+          "x": 529128,
+          "true": true
+        },
+        {
+          "x": 529182,
+          "true": true
+        },
+        {
+          "x": 529578,
+          "true": true
+        },
+        {
+          "x": 529422,
+          "true": true
+        },
+        {
+          "x": 529692,
+          "true": true
+        },
+        {
+          "x": 529980,
+          "true": true
+        },
+        {
+          "x": 530250,
+          "true": true
+        },
+        {
+          "x": 530598,
+          "true": true
+        },
+        {
+          "x": 530712,
+          "true": true
+        },
+        {
+          "x": 531102,
+          "true": true
+        },
+        {
+          "x": 531822,
+          "true": true
+        },
+        {
+          "x": 532602,
+          "true": true
+        },
+        {
+          "x": 532332,
+          "true": true
+        },
+        {
+          "x": 532782,
+          "true": true
+        },
+        {
+          "x": 533262,
+          "true": true
+        },
+        {
+          "x": 533190,
+          "true": true
+        },
+        {
+          "x": 533052,
+          "true": true
+        },
+        {
+          "x": 532950,
+          "true": true
+        },
+        {
+          "x": 532452,
+          "true": true
+        },
+        {
+          "x": 533010,
+          "true": true
+        },
+        {
+          "x": 533712,
+          "true": true
+        },
+        {
+          "x": 533970,
+          "true": true
+        },
+        {
+          "x": 534048,
+          "true": true
+        },
+        {
+          "x": 534660,
+          "true": true
+        },
+        {
+          "x": 534648,
+          "true": true
+        },
+        {
+          "x": 534840,
+          "true": true
+        }
+      ],
+      "stopB": [
+        {
+          "x": 534630,
+          "true": true
+        },
+        {
+          "x": 532620,
+          "true": true
+        },
+        {
+          "x": 532530,
+          "true": true
+        },
+        {
+          "x": 531570,
+          "true": true
+        },
+        {
+          "x": 530742,
+          "true": true
+        },
+        {
+          "x": 530532,
+          "true": true
+        },
+        {
+          "x": 529518,
+          "true": true
+        },
+        {
+          "x": 529272,
+          "true": true
+        },
+        {
+          "x": 529050,
+          "true": true
+        },
+        {
+          "x": 528402,
+          "true": true
+        },
+        {
+          "x": 527982,
+          "true": true
+        },
+        {
+          "x": 527208,
+          "true": true
+        },
+        {
+          "x": 526500,
+          "true": true
+        },
+        {
+          "x": 525948,
+          "true": true
+        },
+        {
+          "x": 525360,
+          "true": true
+        },
+        {
+          "x": 524940,
+          "true": true
+        },
+        {
+          "x": 524592,
+          "true": true
+        },
+        {
+          "x": 524412,
+          "true": true
+        },
+        {
+          "x": 524520,
+          "true": true
+        },
+        {
+          "x": 524508,
+          "true": true
+        },
+        {
+          "x": 524202,
+          "true": true
+        },
+        {
+          "x": 523668,
+          "true": true
+        },
+        {
+          "x": 523638,
+          "true": true
+        },
+        {
+          "x": 523572,
+          "true": true
+        },
+        {
+          "x": 523560,
+          "true": false
+        },
+        {
+          "x": 523506,
+          "true": false
+        },
+        {
+          "x": 523524,
+          "true": false
+        },
+        {
+          "x": 524220,
+          "true": true
+        },
+        {
+          "x": 524388,
+          "true": true
+        },
+        {
+          "x": 524352,
+          "true": true
+        },
+        {
+          "x": 524682,
+          "true": true
+        },
+        {
+          "x": 524802,
+          "true": true
+        },
+        {
+          "x": 525192,
+          "true": true
+        },
+        {
+          "x": 525000,
+          "true": true
+        },
+        {
+          "x": 524970,
+          "true": true
+        },
+        {
+          "x": 524958,
+          "true": true
+        },
+        {
+          "x": 524982,
+          "true": true
+        },
+        {
+          "x": 525378,
+          "true": true
+        },
+        {
+          "x": 526158,
+          "true": true
+        },
+        {
+          "x": 525492,
+          "true": true
+        },
+        {
+          "x": 525870,
+          "true": true
+        },
+        {
+          "x": 526050,
+          "true": true
+        },
+        {
+          "x": 526290,
+          "true": true
+        },
+        {
+          "x": 526830,
+          "true": true
+        },
+        {
+          "x": 526680,
+          "true": true
+        },
+        {
+          "x": 526650,
+          "true": true
+        },
+        {
+          "x": 526740,
+          "true": true
+        },
+        {
+          "x": 527070,
+          "true": true
+        },
+        {
+          "x": 527160,
+          "true": true
+        },
+        {
+          "x": 527700,
+          "true": true
+        },
+        {
+          "x": 528042,
+          "true": true
+        },
+        {
+          "x": 528510,
+          "true": true
+        },
+        {
+          "x": 528630,
+          "true": true
+        },
+        {
+          "x": 528708,
+          "true": true
+        },
+        {
+          "x": 528822,
+          "true": true
+        },
+        {
+          "x": 528972,
+          "true": true
+        },
+        {
+          "x": 528882,
+          "true": true
+        },
+        {
+          "x": 529128,
+          "true": true
+        },
+        {
+          "x": 529182,
+          "true": true
+        },
+        {
+          "x": 529578,
+          "true": true
+        },
+        {
+          "x": 529422,
+          "true": true
+        },
+        {
+          "x": 529692,
+          "true": true
+        },
+        {
+          "x": 529980,
+          "true": true
+        },
+        {
+          "x": 530250,
+          "true": true
+        },
+        {
+          "x": 530598,
+          "true": true
+        },
+        {
+          "x": 530712,
+          "true": true
+        },
+        {
+          "x": 531102,
+          "true": true
+        },
+        {
+          "x": 531822,
+          "true": true
+        },
+        {
+          "x": 532602,
+          "true": true
+        },
+        {
+          "x": 532332,
+          "true": true
+        },
+        {
+          "x": 532782,
+          "true": true
+        },
+        {
+          "x": 533262,
+          "true": true
+        },
+        {
+          "x": 533190,
+          "true": true
+        },
+        {
+          "x": 533052,
+          "true": true
+        },
+        {
+          "x": 532950,
+          "true": true
+        },
+        {
+          "x": 532452,
+          "true": true
+        },
+        {
+          "x": 533010,
+          "true": true
+        },
+        {
+          "x": 533712,
+          "true": true
+        },
+        {
+          "x": 533970,
+          "true": true
+        },
+        {
+          "x": 534048,
+          "true": true
+        },
+        {
+          "x": 534660,
+          "true": true
+        },
+        {
+          "x": 534648,
+          "true": true
+        },
+        {
+          "x": 534840,
+          "true": true
+        }
+      ],
+      "intersection": 83,
+      "union": 83
+    },
+    "equalArtificial": null,
+    "mergeEx": null,
+    "stageEx": null,
+    "maxPair": {
+      "J": 510798,
+      "s": 526722,
+      "q": 1307,
+      "a": 525408,
+      "b": 525402,
+      "aCount": 124,
+      "bCount": 123,
+      "intersection": 123,
+      "union": 124
+    }
+  },
+  {
+    "w": 8009,
+    "X": 8018010,
+    "z": 11,
+    "H": 24,
+    "B": 17,
+    "h": 32034,
+    "total": {
+      "cuts": 80,
+      "macroPairs": 53,
+      "nonterminalPairs": 46,
+      "immediateDisjoint": 42,
+      "completeEqual": 21,
+      "completeEqualDisjoint": 17,
+      "disjointStopSets": 8,
+      "oneSubsetOther": 41,
+      "overlapPairs": 45,
+      "unionStops": 4836,
+      "intersectionStops": 4145,
+      "trueBoth": 51,
+      "onlyArtificialBoth": 0,
+      "stage2Origins": 0,
+      "stage2Paths": 0,
+      "stage2Distinct": 0,
+      "stage2Collision": 0,
+      "sameOriginMany": 0
+    },
+    "equalEx": {
+      "J": 2122908,
+      "s": 2150328,
+      "q": 653,
+      "v": 2149674,
+      "a": 2149668,
+      "b": 2149662,
+      "pa": 13,
+      "pb": 37,
+      "firstA": [
+        2149656,
+        2149650,
+        2149596,
+        2149590,
+        2149530
+      ],
+      "firstB": [
+        2149626
+      ],
+      "stopA": [
+        {
+          "x": 2149620,
+          "true": true
+        },
+        {
+          "x": 2148738,
+          "true": true
+        },
+        {
+          "x": 2145822,
+          "true": true
+        },
+        {
+          "x": 2145330,
+          "true": true
+        },
+        {
+          "x": 2145360,
+          "true": true
+        },
+        {
+          "x": 2142252,
+          "true": true
+        },
+        {
+          "x": 2139408,
+          "true": true
+        },
+        {
+          "x": 2137980,
+          "true": true
+        },
+        {
+          "x": 2137410,
+          "true": true
+        },
+        {
+          "x": 2136990,
+          "true": true
+        },
+        {
+          "x": 2133612,
+          "true": true
+        },
+        {
+          "x": 2133432,
+          "true": true
+        },
+        {
+          "x": 2133252,
+          "true": true
+        },
+        {
+          "x": 2132658,
+          "true": true
+        },
+        {
+          "x": 2130768,
+          "true": true
+        },
+        {
+          "x": 2129262,
+          "true": true
+        },
+        {
+          "x": 2127948,
+          "true": true
+        },
+        {
+          "x": 2124012,
+          "true": true
+        },
+        {
+          "x": 2122962,
+          "true": true
+        },
+        {
+          "x": 2122956,
+          "true": false
+        },
+        {
+          "x": 2122938,
+          "true": false
+        },
+        {
+          "x": 2123742,
+          "true": true
+        },
+        {
+          "x": 2123088,
+          "true": false
+        },
+        {
+          "x": 2123280,
+          "true": true
+        },
+        {
+          "x": 2123238,
+          "true": true
+        },
+        {
+          "x": 2123082,
+          "true": true
+        },
+        {
+          "x": 2123970,
+          "true": true
+        },
+        {
+          "x": 2123880,
+          "true": true
+        },
+        {
+          "x": 2124402,
+          "true": true
+        },
+        {
+          "x": 2124468,
+          "true": true
+        },
+        {
+          "x": 2124360,
+          "true": true
+        },
+        {
+          "x": 2124840,
+          "true": true
+        },
+        {
+          "x": 2126430,
+          "true": true
+        },
+        {
+          "x": 2125470,
+          "true": true
+        },
+        {
+          "x": 2125602,
+          "true": true
+        },
+        {
+          "x": 2125692,
+          "true": true
+        },
+        {
+          "x": 2125680,
+          "true": true
+        },
+        {
+          "x": 2126040,
+          "true": true
+        },
+        {
+          "x": 2126028,
+          "true": true
+        },
+        {
+          "x": 2126148,
+          "true": true
+        },
+        {
+          "x": 2126898,
+          "true": true
+        },
+        {
+          "x": 2126850,
+          "true": true
+        },
+        {
+          "x": 2127342,
+          "true": true
+        },
+        {
+          "x": 2127270,
+          "true": true
+        },
+        {
+          "x": 2127288,
+          "true": true
+        },
+        {
+          "x": 2127648,
+          "true": true
+        },
+        {
+          "x": 2127690,
+          "true": true
+        },
+        {
+          "x": 2127972,
+          "true": true
+        },
+        {
+          "x": 2128668,
+          "true": true
+        },
+        {
+          "x": 2128602,
+          "true": true
+        },
+        {
+          "x": 2128548,
+          "true": true
+        },
+        {
+          "x": 2128560,
+          "true": true
+        },
+        {
+          "x": 2128872,
+          "true": true
+        },
+        {
+          "x": 2128782,
+          "true": true
+        },
+        {
+          "x": 2128992,
+          "true": true
+        },
+        {
+          "x": 2129292,
+          "true": true
+        },
+        {
+          "x": 2129550,
+          "true": true
+        },
+        {
+          "x": 2129508,
+          "true": true
+        },
+        {
+          "x": 2129400,
+          "true": true
+        },
+        {
+          "x": 2129598,
+          "true": true
+        },
+        {
+          "x": 2129820,
+          "true": true
+        },
+        {
+          "x": 2129850,
+          "true": true
+        },
+        {
+          "x": 2130240,
+          "true": true
+        },
+        {
+          "x": 2130438,
+          "true": true
+        },
+        {
+          "x": 2130618,
+          "true": true
+        },
+        {
+          "x": 2130672,
+          "true": true
+        },
+        {
+          "x": 2130702,
+          "true": true
+        },
+        {
+          "x": 2131428,
+          "true": true
+        },
+        {
+          "x": 2131320,
+          "true": true
+        },
+        {
+          "x": 2131602,
+          "true": true
+        },
+        {
+          "x": 2132310,
+          "true": true
+        },
+        {
+          "x": 2132280,
+          "true": true
+        },
+        {
+          "x": 2131692,
+          "true": true
+        },
+        {
+          "x": 2131980,
+          "true": true
+        },
+        {
+          "x": 2132592,
+          "true": true
+        },
+        {
+          "x": 2132322,
+          "true": true
+        },
+        {
+          "x": 2132760,
+          "true": true
+        },
+        {
+          "x": 2133030,
+          "true": true
+        },
+        {
+          "x": 2132982,
+          "true": true
+        },
+        {
+          "x": 2133540,
+          "true": true
+        },
+        {
+          "x": 2133588,
+          "true": true
+        },
+        {
+          "x": 2133798,
+          "true": true
+        },
+        {
+          "x": 2130342,
+          "true": true
+        },
+        {
+          "x": 2134020,
+          "true": true
+        },
+        {
+          "x": 2134260,
+          "true": true
+        },
+        {
+          "x": 2134242,
+          "true": true
+        },
+        {
+          "x": 2134962,
+          "true": true
+        },
+        {
+          "x": 2135100,
+          "true": true
+        },
+        {
+          "x": 2136390,
+          "true": true
+        },
+        {
+          "x": 2136192,
+          "true": true
+        },
+        {
+          "x": 2136132,
+          "true": true
+        },
+        {
+          "x": 2136108,
+          "true": true
+        },
+        {
+          "x": 2135688,
+          "true": true
+        },
+        {
+          "x": 2135520,
+          "true": true
+        },
+        {
+          "x": 2135718,
+          "true": true
+        },
+        {
+          "x": 2135700,
+          "true": true
+        },
+        {
+          "x": 2136312,
+          "true": true
+        },
+        {
+          "x": 2136288,
+          "true": true
+        },
+        {
+          "x": 2136138,
+          "true": true
+        },
+        {
+          "x": 2136360,
+          "true": true
+        },
+        {
+          "x": 2136438,
+          "true": true
+        },
+        {
+          "x": 2136558,
+          "true": true
+        },
+        {
+          "x": 2136600,
+          "true": true
+        },
+        {
+          "x": 2136732,
+          "true": true
+        },
+        {
+          "x": 2137548,
+          "true": true
+        },
+        {
+          "x": 2138502,
+          "true": true
+        },
+        {
+          "x": 2138400,
+          "true": true
+        },
+        {
+          "x": 2138250,
+          "true": true
+        },
+        {
+          "x": 2138832,
+          "true": true
+        },
+        {
+          "x": 2138988,
+          "true": true
+        },
+        {
+          "x": 2140002,
+          "true": true
+        },
+        {
+          "x": 2139858,
+          "true": true
+        },
+        {
+          "x": 2139498,
+          "true": true
+        },
+        {
+          "x": 2139540,
+          "true": true
+        },
+        {
+          "x": 2139462,
+          "true": true
+        },
+        {
+          "x": 2139660,
+          "true": true
+        },
+        {
+          "x": 2140602,
+          "true": true
+        },
+        {
+          "x": 2140848,
+          "true": true
+        },
+        {
+          "x": 2141058,
+          "true": true
+        },
+        {
+          "x": 2140968,
+          "true": true
+        },
+        {
+          "x": 2141298,
+          "true": true
+        },
+        {
+          "x": 2141592,
+          "true": true
+        },
+        {
+          "x": 2141898,
+          "true": true
+        },
+        {
+          "x": 2141802,
+          "true": true
+        },
+        {
+          "x": 2141808,
+          "true": true
+        },
+        {
+          "x": 2142168,
+          "true": true
+        },
+        {
+          "x": 2142228,
+          "true": true
+        },
+        {
+          "x": 2142522,
+          "true": true
+        },
+        {
+          "x": 2142642,
+          "true": true
+        },
+        {
+          "x": 2145288,
+          "true": true
+        },
+        {
+          "x": 2145192,
+          "true": true
+        },
+        {
+          "x": 2144718,
+          "true": true
+        },
+        {
+          "x": 2144490,
+          "true": true
+        },
+        {
+          "x": 2143542,
+          "true": true
+        },
+        {
+          "x": 2143488,
+          "true": true
+        },
+        {
+          "x": 2143482,
+          "true": true
+        },
+        {
+          "x": 2143200,
+          "true": true
+        },
+        {
+          "x": 2143260,
+          "true": true
+        },
+        {
+          "x": 2143572,
+          "true": true
+        },
+        {
+          "x": 2143830,
+          "true": true
+        },
+        {
+          "x": 2143860,
+          "true": true
+        },
+        {
+          "x": 2144370,
+          "true": true
+        },
+        {
+          "x": 2144250,
+          "true": true
+        },
+        {
+          "x": 2144478,
+          "true": true
+        },
+        {
+          "x": 2144508,
+          "true": true
+        },
+        {
+          "x": 2144730,
+          "true": true
+        },
+        {
+          "x": 2144688,
+          "true": true
+        },
+        {
+          "x": 2144502,
+          "true": true
+        },
+        {
+          "x": 2144898,
+          "true": true
+        },
+        {
+          "x": 2144952,
+          "true": true
+        },
+        {
+          "x": 2145642,
+          "true": true
+        },
+        {
+          "x": 2145708,
+          "true": true
+        },
+        {
+          "x": 2145630,
+          "true": true
+        },
+        {
+          "x": 2146140,
+          "true": true
+        },
+        {
+          "x": 2146092,
+          "true": true
+        },
+        {
+          "x": 2146788,
+          "true": true
+        },
+        {
+          "x": 2146692,
+          "true": true
+        },
+        {
+          "x": 2147052,
+          "true": true
+        },
+        {
+          "x": 2147022,
+          "true": true
+        },
+        {
+          "x": 2147280,
+          "true": true
+        },
+        {
+          "x": 2147502,
+          "true": true
+        },
+        {
+          "x": 2147988,
+          "true": true
+        },
+        {
+          "x": 2147862,
+          "true": true
+        },
+        {
+          "x": 2147910,
+          "true": true
+        },
+        {
+          "x": 2148072,
+          "true": true
+        },
+        {
+          "x": 2148660,
+          "true": true
+        },
+        {
+          "x": 2148450,
+          "true": true
+        },
+        {
+          "x": 2148402,
+          "true": true
+        },
+        {
+          "x": 2148528,
+          "true": true
+        },
+        {
+          "x": 2149248,
+          "true": true
+        },
+        {
+          "x": 2149140,
+          "true": true
+        },
+        {
+          "x": 2149350,
+          "true": true
+        }
+      ],
+      "stopB": [
+        {
+          "x": 2149620,
+          "true": true
+        },
+        {
+          "x": 2148738,
+          "true": true
+        },
+        {
+          "x": 2145822,
+          "true": true
+        },
+        {
+          "x": 2145330,
+          "true": true
+        },
+        {
+          "x": 2145360,
+          "true": true
+        },
+        {
+          "x": 2142252,
+          "true": true
+        },
+        {
+          "x": 2139408,
+          "true": true
+        },
+        {
+          "x": 2137980,
+          "true": true
+        },
+        {
+          "x": 2137410,
+          "true": true
+        },
+        {
+          "x": 2136990,
+          "true": true
+        },
+        {
+          "x": 2133612,
+          "true": true
+        },
+        {
+          "x": 2133432,
+          "true": true
+        },
+        {
+          "x": 2133252,
+          "true": true
+        },
+        {
+          "x": 2132658,
+          "true": true
+        },
+        {
+          "x": 2130768,
+          "true": true
+        },
+        {
+          "x": 2129262,
+          "true": true
+        },
+        {
+          "x": 2127948,
+          "true": true
+        },
+        {
+          "x": 2124012,
+          "true": true
+        },
+        {
+          "x": 2122962,
+          "true": true
+        },
+        {
+          "x": 2122956,
+          "true": false
+        },
+        {
+          "x": 2122938,
+          "true": false
+        },
+        {
+          "x": 2123742,
+          "true": true
+        },
+        {
+          "x": 2123088,
+          "true": false
+        },
+        {
+          "x": 2123280,
+          "true": true
+        },
+        {
+          "x": 2123238,
+          "true": true
+        },
+        {
+          "x": 2123082,
+          "true": true
+        },
+        {
+          "x": 2123970,
+          "true": true
+        },
+        {
+          "x": 2123880,
+          "true": true
+        },
+        {
+          "x": 2124402,
+          "true": true
+        },
+        {
+          "x": 2124468,
+          "true": true
+        },
+        {
+          "x": 2124360,
+          "true": true
+        },
+        {
+          "x": 2124840,
+          "true": true
+        },
+        {
+          "x": 2126430,
+          "true": true
+        },
+        {
+          "x": 2125470,
+          "true": true
+        },
+        {
+          "x": 2125602,
+          "true": true
+        },
+        {
+          "x": 2125692,
+          "true": true
+        },
+        {
+          "x": 2125680,
+          "true": true
+        },
+        {
+          "x": 2126040,
+          "true": true
+        },
+        {
+          "x": 2126028,
+          "true": true
+        },
+        {
+          "x": 2126148,
+          "true": true
+        },
+        {
+          "x": 2126898,
+          "true": true
+        },
+        {
+          "x": 2126850,
+          "true": true
+        },
+        {
+          "x": 2127342,
+          "true": true
+        },
+        {
+          "x": 2127270,
+          "true": true
+        },
+        {
+          "x": 2127288,
+          "true": true
+        },
+        {
+          "x": 2127648,
+          "true": true
+        },
+        {
+          "x": 2127690,
+          "true": true
+        },
+        {
+          "x": 2127972,
+          "true": true
+        },
+        {
+          "x": 2128668,
+          "true": true
+        },
+        {
+          "x": 2128602,
+          "true": true
+        },
+        {
+          "x": 2128548,
+          "true": true
+        },
+        {
+          "x": 2128560,
+          "true": true
+        },
+        {
+          "x": 2128872,
+          "true": true
+        },
+        {
+          "x": 2128782,
+          "true": true
+        },
+        {
+          "x": 2128992,
+          "true": true
+        },
+        {
+          "x": 2129292,
+          "true": true
+        },
+        {
+          "x": 2129550,
+          "true": true
+        },
+        {
+          "x": 2129508,
+          "true": true
+        },
+        {
+          "x": 2129400,
+          "true": true
+        },
+        {
+          "x": 2129598,
+          "true": true
+        },
+        {
+          "x": 2129820,
+          "true": true
+        },
+        {
+          "x": 2129850,
+          "true": true
+        },
+        {
+          "x": 2130240,
+          "true": true
+        },
+        {
+          "x": 2130438,
+          "true": true
+        },
+        {
+          "x": 2130618,
+          "true": true
+        },
+        {
+          "x": 2130672,
+          "true": true
+        },
+        {
+          "x": 2130702,
+          "true": true
+        },
+        {
+          "x": 2131428,
+          "true": true
+        },
+        {
+          "x": 2131320,
+          "true": true
+        },
+        {
+          "x": 2131602,
+          "true": true
+        },
+        {
+          "x": 2132310,
+          "true": true
+        },
+        {
+          "x": 2132280,
+          "true": true
+        },
+        {
+          "x": 2131692,
+          "true": true
+        },
+        {
+          "x": 2131980,
+          "true": true
+        },
+        {
+          "x": 2132592,
+          "true": true
+        },
+        {
+          "x": 2132322,
+          "true": true
+        },
+        {
+          "x": 2132760,
+          "true": true
+        },
+        {
+          "x": 2133030,
+          "true": true
+        },
+        {
+          "x": 2132982,
+          "true": true
+        },
+        {
+          "x": 2133540,
+          "true": true
+        },
+        {
+          "x": 2133588,
+          "true": true
+        },
+        {
+          "x": 2133798,
+          "true": true
+        },
+        {
+          "x": 2130342,
+          "true": true
+        },
+        {
+          "x": 2134020,
+          "true": true
+        },
+        {
+          "x": 2134260,
+          "true": true
+        },
+        {
+          "x": 2134242,
+          "true": true
+        },
+        {
+          "x": 2134962,
+          "true": true
+        },
+        {
+          "x": 2135100,
+          "true": true
+        },
+        {
+          "x": 2136390,
+          "true": true
+        },
+        {
+          "x": 2136192,
+          "true": true
+        },
+        {
+          "x": 2136132,
+          "true": true
+        },
+        {
+          "x": 2136108,
+          "true": true
+        },
+        {
+          "x": 2135688,
+          "true": true
+        },
+        {
+          "x": 2135520,
+          "true": true
+        },
+        {
+          "x": 2135718,
+          "true": true
+        },
+        {
+          "x": 2135700,
+          "true": true
+        },
+        {
+          "x": 2136312,
+          "true": true
+        },
+        {
+          "x": 2136288,
+          "true": true
+        },
+        {
+          "x": 2136138,
+          "true": true
+        },
+        {
+          "x": 2136360,
+          "true": true
+        },
+        {
+          "x": 2136438,
+          "true": true
+        },
+        {
+          "x": 2136558,
+          "true": true
+        },
+        {
+          "x": 2136600,
+          "true": true
+        },
+        {
+          "x": 2136732,
+          "true": true
+        },
+        {
+          "x": 2137548,
+          "true": true
+        },
+        {
+          "x": 2138502,
+          "true": true
+        },
+        {
+          "x": 2138400,
+          "true": true
+        },
+        {
+          "x": 2138250,
+          "true": true
+        },
+        {
+          "x": 2138832,
+          "true": true
+        },
+        {
+          "x": 2138988,
+          "true": true
+        },
+        {
+          "x": 2140002,
+          "true": true
+        },
+        {
+          "x": 2139858,
+          "true": true
+        },
+        {
+          "x": 2139498,
+          "true": true
+        },
+        {
+          "x": 2139540,
+          "true": true
+        },
+        {
+          "x": 2139462,
+          "true": true
+        },
+        {
+          "x": 2139660,
+          "true": true
+        },
+        {
+          "x": 2140602,
+          "true": true
+        },
+        {
+          "x": 2140848,
+          "true": true
+        },
+        {
+          "x": 2141058,
+          "true": true
+        },
+        {
+          "x": 2140968,
+          "true": true
+        },
+        {
+          "x": 2141298,
+          "true": true
+        },
+        {
+          "x": 2141592,
+          "true": true
+        },
+        {
+          "x": 2141898,
+          "true": true
+        },
+        {
+          "x": 2141802,
+          "true": true
+        },
+        {
+          "x": 2141808,
+          "true": true
+        },
+        {
+          "x": 2142168,
+          "true": true
+        },
+        {
+          "x": 2142228,
+          "true": true
+        },
+        {
+          "x": 2142522,
+          "true": true
+        },
+        {
+          "x": 2142642,
+          "true": true
+        },
+        {
+          "x": 2145288,
+          "true": true
+        },
+        {
+          "x": 2145192,
+          "true": true
+        },
+        {
+          "x": 2144718,
+          "true": true
+        },
+        {
+          "x": 2144490,
+          "true": true
+        },
+        {
+          "x": 2143542,
+          "true": true
+        },
+        {
+          "x": 2143488,
+          "true": true
+        },
+        {
+          "x": 2143482,
+          "true": true
+        },
+        {
+          "x": 2143200,
+          "true": true
+        },
+        {
+          "x": 2143260,
+          "true": true
+        },
+        {
+          "x": 2143572,
+          "true": true
+        },
+        {
+          "x": 2143830,
+          "true": true
+        },
+        {
+          "x": 2143860,
+          "true": true
+        },
+        {
+          "x": 2144370,
+          "true": true
+        },
+        {
+          "x": 2144250,
+          "true": true
+        },
+        {
+          "x": 2144478,
+          "true": true
+        },
+        {
+          "x": 2144508,
+          "true": true
+        },
+        {
+          "x": 2144730,
+          "true": true
+        },
+        {
+          "x": 2144688,
+          "true": true
+        },
+        {
+          "x": 2144502,
+          "true": true
+        },
+        {
+          "x": 2144898,
+          "true": true
+        },
+        {
+          "x": 2144952,
+          "true": true
+        },
+        {
+          "x": 2145642,
+          "true": true
+        },
+        {
+          "x": 2145708,
+          "true": true
+        },
+        {
+          "x": 2145630,
+          "true": true
+        },
+        {
+          "x": 2146140,
+          "true": true
+        },
+        {
+          "x": 2146092,
+          "true": true
+        },
+        {
+          "x": 2146788,
+          "true": true
+        },
+        {
+          "x": 2146692,
+          "true": true
+        },
+        {
+          "x": 2147052,
+          "true": true
+        },
+        {
+          "x": 2147022,
+          "true": true
+        },
+        {
+          "x": 2147280,
+          "true": true
+        },
+        {
+          "x": 2147502,
+          "true": true
+        },
+        {
+          "x": 2147988,
+          "true": true
+        },
+        {
+          "x": 2147862,
+          "true": true
+        },
+        {
+          "x": 2147910,
+          "true": true
+        },
+        {
+          "x": 2148072,
+          "true": true
+        },
+        {
+          "x": 2148660,
+          "true": true
+        },
+        {
+          "x": 2148450,
+          "true": true
+        },
+        {
+          "x": 2148402,
+          "true": true
+        },
+        {
+          "x": 2148528,
+          "true": true
+        },
+        {
+          "x": 2149248,
+          "true": true
+        },
+        {
+          "x": 2149140,
+          "true": true
+        },
+        {
+          "x": 2149350,
+          "true": true
+        }
+      ],
+      "intersection": 172,
+      "union": 172
+    },
+    "equalArtificial": null,
+    "mergeEx": {
+      "J": 2402016,
+      "s": 2429172,
+      "q": 317,
+      "v": 2428854,
+      "a": 2428848,
+      "b": 2428842,
+      "pa": 109,
+      "pb": 17,
+      "firstA": [
+        2428740,
+        2428698
+      ],
+      "firstB": [
+        2428824,
+        2428740
+      ],
+      "stopA": [
+        {
+          "x": 2427588,
+          "true": true
+        },
+        {
+          "x": 2427288,
+          "true": true
+        },
+        {
+          "x": 2425362,
+          "true": true
+        },
+        {
+          "x": 2423022,
+          "true": true
+        },
+        {
+          "x": 2414178,
+          "true": true
+        },
+        {
+          "x": 2413428,
+          "true": true
+        },
+        {
+          "x": 2413422,
+          "true": true
+        },
+        {
+          "x": 2413260,
+          "true": true
+        },
+        {
+          "x": 2410518,
+          "true": true
+        },
+        {
+          "x": 2408772,
+          "true": true
+        },
+        {
+          "x": 2405340,
+          "true": true
+        },
+        {
+          "x": 2402838,
+          "true": true
+        },
+        {
+          "x": 2402790,
+          "true": true
+        },
+        {
+          "x": 2402088,
+          "true": true
+        },
+        {
+          "x": 2402058,
+          "true": false
+        },
+        {
+          "x": 2402262,
+          "true": true
+        },
+        {
+          "x": 2402166,
+          "true": false
+        },
+        {
+          "x": 2402202,
+          "true": true
+        },
+        {
+          "x": 2402508,
+          "true": false
+        },
+        {
+          "x": 2402382,
+          "true": true
+        },
+        {
+          "x": 2403678,
+          "true": true
+        },
+        {
+          "x": 2403588,
+          "true": true
+        },
+        {
+          "x": 2403210,
+          "true": true
+        },
+        {
+          "x": 2403888,
+          "true": true
+        },
+        {
+          "x": 2403912,
+          "true": true
+        },
+        {
+          "x": 2403882,
+          "true": true
+        },
+        {
+          "x": 2403690,
+          "true": true
+        },
+        {
+          "x": 2404068,
+          "true": true
+        },
+        {
+          "x": 2404290,
+          "true": true
+        },
+        {
+          "x": 2403552,
+          "true": true
+        },
+        {
+          "x": 2404542,
+          "true": true
+        },
+        {
+          "x": 2405070,
+          "true": true
+        },
+        {
+          "x": 2404992,
+          "true": true
+        },
+        {
+          "x": 2404878,
+          "true": true
+        },
+        {
+          "x": 2404932,
+          "true": true
+        },
+        {
+          "x": 2405148,
+          "true": true
+        },
+        {
+          "x": 2405442,
+          "true": true
+        },
+        {
+          "x": 2405562,
+          "true": true
+        },
+        {
+          "x": 2405832,
+          "true": true
+        },
+        {
+          "x": 2405748,
+          "true": true
+        },
+        {
+          "x": 2405982,
+          "true": true
+        },
+        {
+          "x": 2406462,
+          "true": true
+        },
+        {
+          "x": 2406618,
+          "true": true
+        },
+        {
+          "x": 2406630,
+          "true": true
+        },
+        {
+          "x": 2407578,
+          "true": true
+        },
+        {
+          "x": 2408010,
+          "true": true
+        },
+        {
+          "x": 2408310,
+          "true": true
+        },
+        {
+          "x": 2408280,
+          "true": true
+        },
+        {
+          "x": 2408562,
+          "true": true
+        },
+        {
+          "x": 2409192,
+          "true": true
+        },
+        {
+          "x": 2408982,
+          "true": true
+        },
+        {
+          "x": 2408970,
+          "true": true
+        },
+        {
+          "x": 2409132,
+          "true": true
+        },
+        {
+          "x": 2409300,
+          "true": true
+        },
+        {
+          "x": 2409270,
+          "true": true
+        },
+        {
+          "x": 2408760,
+          "true": true
+        },
+        {
+          "x": 2409468,
+          "true": true
+        },
+        {
+          "x": 2409312,
+          "true": true
+        },
+        {
+          "x": 2409390,
+          "true": true
+        },
+        {
+          "x": 2408502,
+          "true": true
+        },
+        {
+          "x": 2410182,
+          "true": true
+        },
+        {
+          "x": 2410338,
+          "true": true
+        },
+        {
+          "x": 2411010,
+          "true": true
+        },
+        {
+          "x": 2410998,
+          "true": true
+        },
+        {
+          "x": 2410938,
+          "true": true
+        },
+        {
+          "x": 2410830,
+          "true": true
+        },
+        {
+          "x": 2411028,
+          "true": true
+        },
+        {
+          "x": 2411220,
+          "true": true
+        },
+        {
+          "x": 2411208,
+          "true": true
+        },
+        {
+          "x": 2411292,
+          "true": true
+        },
+        {
+          "x": 2412300,
+          "true": true
+        },
+        {
+          "x": 2411640,
+          "true": true
+        },
+        {
+          "x": 2411868,
+          "true": true
+        },
+        {
+          "x": 2412198,
+          "true": true
+        },
+        {
+          "x": 2412408,
+          "true": true
+        },
+        {
+          "x": 2412960,
+          "true": true
+        },
+        {
+          "x": 2412798,
+          "true": true
+        },
+        {
+          "x": 2413638,
+          "true": true
+        },
+        {
+          "x": 2413602,
+          "true": true
+        },
+        {
+          "x": 2413518,
+          "true": true
+        },
+        {
+          "x": 2413470,
+          "true": true
+        },
+        {
+          "x": 2414100,
+          "true": true
+        },
+        {
+          "x": 2414130,
+          "true": true
+        },
+        {
+          "x": 2414262,
+          "true": true
+        },
+        {
+          "x": 2414412,
+          "true": true
+        },
+        {
+          "x": 2414592,
+          "true": true
+        },
+        {
+          "x": 2414550,
+          "true": true
+        },
+        {
+          "x": 2414850,
+          "true": true
+        },
+        {
+          "x": 2414982,
+          "true": true
+        },
+        {
+          "x": 2415558,
+          "true": true
+        },
+        {
+          "x": 2415702,
+          "true": true
+        },
+        {
+          "x": 2415630,
+          "true": true
+        },
+        {
+          "x": 2415690,
+          "true": true
+        },
+        {
+          "x": 2415408,
+          "true": true
+        },
+        {
+          "x": 2416302,
+          "true": true
+        },
+        {
+          "x": 2416230,
+          "true": true
+        },
+        {
+          "x": 2416242,
+          "true": true
+        },
+        {
+          "x": 2416860,
+          "true": true
+        },
+        {
+          "x": 2417028,
+          "true": true
+        },
+        {
+          "x": 2417118,
+          "true": true
+        },
+        {
+          "x": 2417088,
+          "true": true
+        },
+        {
+          "x": 2417202,
+          "true": true
+        },
+        {
+          "x": 2417340,
+          "true": true
+        },
+        {
+          "x": 2417772,
+          "true": true
+        },
+        {
+          "x": 2417742,
+          "true": true
+        },
+        {
+          "x": 2417940,
+          "true": true
+        },
+        {
+          "x": 2418678,
+          "true": true
+        },
+        {
+          "x": 2418348,
+          "true": true
+        },
+        {
+          "x": 2418078,
+          "true": true
+        },
+        {
+          "x": 2418000,
+          "true": true
+        },
+        {
+          "x": 2417982,
+          "true": true
+        },
+        {
+          "x": 2418510,
+          "true": true
+        },
+        {
+          "x": 2418672,
+          "true": true
+        },
+        {
+          "x": 2419620,
+          "true": true
+        },
+        {
+          "x": 2419602,
+          "true": true
+        },
+        {
+          "x": 2420610,
+          "true": true
+        },
+        {
+          "x": 2419872,
+          "true": true
+        },
+        {
+          "x": 2419980,
+          "true": true
+        },
+        {
+          "x": 2419722,
+          "true": true
+        },
+        {
+          "x": 2419800,
+          "true": true
+        },
+        {
+          "x": 2420112,
+          "true": true
+        },
+        {
+          "x": 2420568,
+          "true": true
+        },
+        {
+          "x": 2420700,
+          "true": true
+        },
+        {
+          "x": 2420688,
+          "true": true
+        },
+        {
+          "x": 2421468,
+          "true": true
+        },
+        {
+          "x": 2421282,
+          "true": true
+        },
+        {
+          "x": 2421450,
+          "true": true
+        },
+        {
+          "x": 2421822,
+          "true": true
+        },
+        {
+          "x": 2421918,
+          "true": true
+        },
+        {
+          "x": 2422422,
+          "true": true
+        },
+        {
+          "x": 2422170,
+          "true": true
+        },
+        {
+          "x": 2422242,
+          "true": true
+        },
+        {
+          "x": 2422488,
+          "true": true
+        },
+        {
+          "x": 2422560,
+          "true": true
+        },
+        {
+          "x": 2422758,
+          "true": true
+        },
+        {
+          "x": 2422698,
+          "true": true
+        },
+        {
+          "x": 2422998,
+          "true": true
+        },
+        {
+          "x": 2423412,
+          "true": true
+        },
+        {
+          "x": 2423040,
+          "true": true
+        },
+        {
+          "x": 2423148,
+          "true": true
+        },
+        {
+          "x": 2423568,
+          "true": true
+        },
+        {
+          "x": 2423418,
+          "true": true
+        },
+        {
+          "x": 2423802,
+          "true": true
+        },
+        {
+          "x": 2424090,
+          "true": true
+        },
+        {
+          "x": 2425260,
+          "true": true
+        },
+        {
+          "x": 2424972,
+          "true": true
+        },
+        {
+          "x": 2424492,
+          "true": true
+        },
+        {
+          "x": 2425020,
+          "true": true
+        },
+        {
+          "x": 2425230,
+          "true": true
+        },
+        {
+          "x": 2425458,
+          "true": true
+        },
+        {
+          "x": 2425698,
+          "true": true
+        },
+        {
+          "x": 2426058,
+          "true": true
+        },
+        {
+          "x": 2426268,
+          "true": true
+        },
+        {
+          "x": 2426820,
+          "true": true
+        },
+        {
+          "x": 2426442,
+          "true": true
+        },
+        {
+          "x": 2426382,
+          "true": true
+        },
+        {
+          "x": 2426778,
+          "true": true
+        },
+        {
+          "x": 2426952,
+          "true": true
+        },
+        {
+          "x": 2427462,
+          "true": true
+        },
+        {
+          "x": 2427780,
+          "true": true
+        },
+        {
+          "x": 2428170,
+          "true": true
+        },
+        {
+          "x": 2428158,
+          "true": true
+        },
+        {
+          "x": 2428242,
+          "true": true
+        },
+        {
+          "x": 2428650,
+          "true": true
+        },
+        {
+          "x": 2428452,
+          "true": true
+        }
+      ],
+      "stopB": [
+        {
+          "x": 2427588,
+          "true": true
+        },
+        {
+          "x": 2427288,
+          "true": true
+        },
+        {
+          "x": 2425362,
+          "true": true
+        },
+        {
+          "x": 2423022,
+          "true": true
+        },
+        {
+          "x": 2414178,
+          "true": true
+        },
+        {
+          "x": 2413428,
+          "true": true
+        },
+        {
+          "x": 2413422,
+          "true": true
+        },
+        {
+          "x": 2413260,
+          "true": true
+        },
+        {
+          "x": 2410518,
+          "true": true
+        },
+        {
+          "x": 2408772,
+          "true": true
+        },
+        {
+          "x": 2405340,
+          "true": true
+        },
+        {
+          "x": 2402838,
+          "true": true
+        },
+        {
+          "x": 2402790,
+          "true": true
+        },
+        {
+          "x": 2402088,
+          "true": true
+        },
+        {
+          "x": 2402058,
+          "true": false
+        },
+        {
+          "x": 2402262,
+          "true": true
+        },
+        {
+          "x": 2402166,
+          "true": false
+        },
+        {
+          "x": 2402202,
+          "true": true
+        },
+        {
+          "x": 2402508,
+          "true": false
+        },
+        {
+          "x": 2402382,
+          "true": true
+        },
+        {
+          "x": 2403678,
+          "true": true
+        },
+        {
+          "x": 2403588,
+          "true": true
+        },
+        {
+          "x": 2403210,
+          "true": true
+        },
+        {
+          "x": 2403888,
+          "true": true
+        },
+        {
+          "x": 2403912,
+          "true": true
+        },
+        {
+          "x": 2403882,
+          "true": true
+        },
+        {
+          "x": 2403690,
+          "true": true
+        },
+        {
+          "x": 2404068,
+          "true": true
+        },
+        {
+          "x": 2404290,
+          "true": true
+        },
+        {
+          "x": 2403552,
+          "true": true
+        },
+        {
+          "x": 2404542,
+          "true": true
+        },
+        {
+          "x": 2405070,
+          "true": true
+        },
+        {
+          "x": 2404992,
+          "true": true
+        },
+        {
+          "x": 2404878,
+          "true": true
+        },
+        {
+          "x": 2404932,
+          "true": true
+        },
+        {
+          "x": 2405148,
+          "true": true
+        },
+        {
+          "x": 2405442,
+          "true": true
+        },
+        {
+          "x": 2405562,
+          "true": true
+        },
+        {
+          "x": 2405832,
+          "true": true
+        },
+        {
+          "x": 2405748,
+          "true": true
+        },
+        {
+          "x": 2405982,
+          "true": true
+        },
+        {
+          "x": 2406462,
+          "true": true
+        },
+        {
+          "x": 2406618,
+          "true": true
+        },
+        {
+          "x": 2406630,
+          "true": true
+        },
+        {
+          "x": 2407578,
+          "true": true
+        },
+        {
+          "x": 2408010,
+          "true": true
+        },
+        {
+          "x": 2408310,
+          "true": true
+        },
+        {
+          "x": 2408280,
+          "true": true
+        },
+        {
+          "x": 2408562,
+          "true": true
+        },
+        {
+          "x": 2409192,
+          "true": true
+        },
+        {
+          "x": 2408982,
+          "true": true
+        },
+        {
+          "x": 2408970,
+          "true": true
+        },
+        {
+          "x": 2409132,
+          "true": true
+        },
+        {
+          "x": 2409300,
+          "true": true
+        },
+        {
+          "x": 2409270,
+          "true": true
+        },
+        {
+          "x": 2408760,
+          "true": true
+        },
+        {
+          "x": 2409468,
+          "true": true
+        },
+        {
+          "x": 2409312,
+          "true": true
+        },
+        {
+          "x": 2409390,
+          "true": true
+        },
+        {
+          "x": 2408502,
+          "true": true
+        },
+        {
+          "x": 2410182,
+          "true": true
+        },
+        {
+          "x": 2410338,
+          "true": true
+        },
+        {
+          "x": 2411010,
+          "true": true
+        },
+        {
+          "x": 2410998,
+          "true": true
+        },
+        {
+          "x": 2410938,
+          "true": true
+        },
+        {
+          "x": 2410830,
+          "true": true
+        },
+        {
+          "x": 2411028,
+          "true": true
+        },
+        {
+          "x": 2411220,
+          "true": true
+        },
+        {
+          "x": 2411208,
+          "true": true
+        },
+        {
+          "x": 2411292,
+          "true": true
+        },
+        {
+          "x": 2412300,
+          "true": true
+        },
+        {
+          "x": 2411640,
+          "true": true
+        },
+        {
+          "x": 2411868,
+          "true": true
+        },
+        {
+          "x": 2412198,
+          "true": true
+        },
+        {
+          "x": 2412408,
+          "true": true
+        },
+        {
+          "x": 2412960,
+          "true": true
+        },
+        {
+          "x": 2412798,
+          "true": true
+        },
+        {
+          "x": 2413638,
+          "true": true
+        },
+        {
+          "x": 2413602,
+          "true": true
+        },
+        {
+          "x": 2413518,
+          "true": true
+        },
+        {
+          "x": 2413470,
+          "true": true
+        },
+        {
+          "x": 2414100,
+          "true": true
+        },
+        {
+          "x": 2414130,
+          "true": true
+        },
+        {
+          "x": 2414262,
+          "true": true
+        },
+        {
+          "x": 2414412,
+          "true": true
+        },
+        {
+          "x": 2414592,
+          "true": true
+        },
+        {
+          "x": 2414550,
+          "true": true
+        },
+        {
+          "x": 2414850,
+          "true": true
+        },
+        {
+          "x": 2414982,
+          "true": true
+        },
+        {
+          "x": 2415558,
+          "true": true
+        },
+        {
+          "x": 2415702,
+          "true": true
+        },
+        {
+          "x": 2415630,
+          "true": true
+        },
+        {
+          "x": 2415690,
+          "true": true
+        },
+        {
+          "x": 2415408,
+          "true": true
+        },
+        {
+          "x": 2416302,
+          "true": true
+        },
+        {
+          "x": 2416230,
+          "true": true
+        },
+        {
+          "x": 2416242,
+          "true": true
+        },
+        {
+          "x": 2416860,
+          "true": true
+        },
+        {
+          "x": 2417028,
+          "true": true
+        },
+        {
+          "x": 2417118,
+          "true": true
+        },
+        {
+          "x": 2417088,
+          "true": true
+        },
+        {
+          "x": 2417202,
+          "true": true
+        },
+        {
+          "x": 2417340,
+          "true": true
+        },
+        {
+          "x": 2417772,
+          "true": true
+        },
+        {
+          "x": 2417742,
+          "true": true
+        },
+        {
+          "x": 2417940,
+          "true": true
+        },
+        {
+          "x": 2418678,
+          "true": true
+        },
+        {
+          "x": 2418348,
+          "true": true
+        },
+        {
+          "x": 2418078,
+          "true": true
+        },
+        {
+          "x": 2418000,
+          "true": true
+        },
+        {
+          "x": 2417982,
+          "true": true
+        },
+        {
+          "x": 2418510,
+          "true": true
+        },
+        {
+          "x": 2418672,
+          "true": true
+        },
+        {
+          "x": 2419620,
+          "true": true
+        },
+        {
+          "x": 2419602,
+          "true": true
+        },
+        {
+          "x": 2420610,
+          "true": true
+        },
+        {
+          "x": 2419872,
+          "true": true
+        },
+        {
+          "x": 2419980,
+          "true": true
+        },
+        {
+          "x": 2419722,
+          "true": true
+        },
+        {
+          "x": 2419800,
+          "true": true
+        },
+        {
+          "x": 2420112,
+          "true": true
+        },
+        {
+          "x": 2420568,
+          "true": true
+        },
+        {
+          "x": 2420700,
+          "true": true
+        },
+        {
+          "x": 2420688,
+          "true": true
+        },
+        {
+          "x": 2421468,
+          "true": true
+        },
+        {
+          "x": 2421282,
+          "true": true
+        },
+        {
+          "x": 2421450,
+          "true": true
+        },
+        {
+          "x": 2421822,
+          "true": true
+        },
+        {
+          "x": 2421918,
+          "true": true
+        },
+        {
+          "x": 2422422,
+          "true": true
+        },
+        {
+          "x": 2422170,
+          "true": true
+        },
+        {
+          "x": 2422242,
+          "true": true
+        },
+        {
+          "x": 2422488,
+          "true": true
+        },
+        {
+          "x": 2422560,
+          "true": true
+        },
+        {
+          "x": 2422758,
+          "true": true
+        },
+        {
+          "x": 2422698,
+          "true": true
+        },
+        {
+          "x": 2422998,
+          "true": true
+        },
+        {
+          "x": 2423412,
+          "true": true
+        },
+        {
+          "x": 2423040,
+          "true": true
+        },
+        {
+          "x": 2423148,
+          "true": true
+        },
+        {
+          "x": 2423568,
+          "true": true
+        },
+        {
+          "x": 2423418,
+          "true": true
+        },
+        {
+          "x": 2423802,
+          "true": true
+        },
+        {
+          "x": 2424090,
+          "true": true
+        },
+        {
+          "x": 2425260,
+          "true": true
+        },
+        {
+          "x": 2424972,
+          "true": true
+        },
+        {
+          "x": 2424492,
+          "true": true
+        },
+        {
+          "x": 2425020,
+          "true": true
+        },
+        {
+          "x": 2425230,
+          "true": true
+        },
+        {
+          "x": 2425458,
+          "true": true
+        },
+        {
+          "x": 2425698,
+          "true": true
+        },
+        {
+          "x": 2426058,
+          "true": true
+        },
+        {
+          "x": 2426268,
+          "true": true
+        },
+        {
+          "x": 2426820,
+          "true": true
+        },
+        {
+          "x": 2426442,
+          "true": true
+        },
+        {
+          "x": 2426382,
+          "true": true
+        },
+        {
+          "x": 2426778,
+          "true": true
+        },
+        {
+          "x": 2426952,
+          "true": true
+        },
+        {
+          "x": 2427462,
+          "true": true
+        },
+        {
+          "x": 2427780,
+          "true": true
+        },
+        {
+          "x": 2428170,
+          "true": true
+        },
+        {
+          "x": 2428158,
+          "true": true
+        },
+        {
+          "x": 2428242,
+          "true": true
+        },
+        {
+          "x": 2428650,
+          "true": true
+        },
+        {
+          "x": 2428452,
+          "true": true
+        }
+      ],
+      "intersection": 165,
+      "union": 165
+    },
+    "stageEx": null,
+    "maxPair": {
+      "J": 2317440,
+      "s": 2348652,
+      "q": 317,
+      "a": 2348328,
+      "b": 2348322,
+      "aCount": 195,
+      "bCount": 195,
+      "intersection": 195,
+      "union": 195
+    }
+  }
+]
