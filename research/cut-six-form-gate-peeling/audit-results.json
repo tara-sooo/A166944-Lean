@@ -1,0 +1,2569 @@
+[
+  {
+    "w": 401,
+    "X": 20100,
+    "h": 198,
+    "H": 24,
+    "B": 18,
+    "cuts": 96,
+    "totals": {
+      "old": 178,
+      "old0": 61,
+      "old1": 88,
+      "old2plus": 29,
+      "oldmultiFar": 2,
+      "removed": 149,
+      "retained": 29,
+      "newGates": 147,
+      "newNear": 119,
+      "newChain": 22,
+      "newTwo": 4,
+      "newThree": 2,
+      "firstActual": 170,
+      "secondActual": 158,
+      "firstFlow": 180,
+      "secondFlow": 175,
+      "firstUnion": 276,
+      "secondUnion": 249
+    },
+    "largest": {
+      "J": 5394,
+      "h": 198,
+      "H": 24,
+      "B": 18,
+      "S": 2,
+      "trap": 5,
+      "old": 3,
+      "oldcounts": [
+        1,
+        1,
+        1
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 1,
+      "removed": 2,
+      "retained": 1,
+      "newGates": 2,
+      "newcounts": {
+        "near": 1,
+        "chain": 1,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 5448,
+          "gate": 5436,
+          "seed": 5430,
+          "q": 13,
+          "r": 5
+        }
+      },
+      "first": {
+        "actualGate": 3,
+        "f": 2,
+        "union": 5,
+        "trueReachable": 2,
+        "maxOne": 5,
+        "one": {
+          "x": 5550,
+          "stops": [
+            {
+              "x": 5424,
+              "true": false
+            },
+            {
+              "x": 5460,
+              "true": false
+            },
+            {
+              "x": 5478,
+              "true": true
+            },
+            {
+              "x": 5502,
+              "true": true
+            },
+            {
+              "x": 5520,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 3,
+        "f": 2,
+        "union": 5,
+        "trueReachable": 2,
+        "maxOne": 5,
+        "one": {
+          "x": 5550,
+          "stops": [
+            {
+              "x": 5424,
+              "true": false
+            },
+            {
+              "x": 5472,
+              "true": false
+            },
+            {
+              "x": 5478,
+              "true": true
+            },
+            {
+              "x": 5502,
+              "true": true
+            },
+            {
+              "x": 5520,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "worse": {
+      "J": 5028,
+      "h": 198,
+      "H": 24,
+      "B": 18,
+      "S": 2,
+      "trap": 4,
+      "old": 1,
+      "oldcounts": [
+        0,
+        1,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 1,
+      "retained": 0,
+      "newGates": 2,
+      "newcounts": {
+        "near": 2,
+        "chain": 0,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {},
+      "first": {
+        "actualGate": 1,
+        "f": 2,
+        "union": 2,
+        "trueReachable": 2,
+        "maxOne": 2,
+        "one": {
+          "x": 5130,
+          "stops": [
+            {
+              "x": 5058,
+              "true": false
+            },
+            {
+              "x": 5100,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 2,
+        "f": 2,
+        "union": 3,
+        "trueReachable": 2,
+        "maxOne": 3,
+        "one": {
+          "x": 5130,
+          "stops": [
+            {
+              "x": 5064,
+              "true": false
+            },
+            {
+              "x": 5070,
+              "true": false
+            },
+            {
+              "x": 5100,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "loss": {
+      "J": 5238,
+      "h": 198,
+      "H": 24,
+      "B": 18,
+      "S": 2,
+      "trap": 4,
+      "old": 2,
+      "oldcounts": [
+        1,
+        1,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 2,
+      "retained": 0,
+      "newGates": 1,
+      "newcounts": {
+        "near": 1,
+        "chain": 0,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {},
+      "first": {
+        "actualGate": 2,
+        "f": 2,
+        "union": 2,
+        "trueReachable": 2,
+        "maxOne": 2,
+        "one": {
+          "x": 5370,
+          "stops": [
+            {
+              "x": 5280,
+              "true": true
+            },
+            {
+              "x": 5310,
+              "true": false
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 1,
+        "f": 1,
+        "union": 1,
+        "trueReachable": 2,
+        "maxOne": 1,
+        "one": {
+          "x": 5340,
+          "stops": [
+            {
+              "x": 5280,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "patternCount": 0,
+    "patternExample": null
+  },
+  {
+    "w": 1009,
+    "X": 127260,
+    "h": 504,
+    "H": 24,
+    "B": 18,
+    "cuts": 96,
+    "totals": {
+      "old": 279,
+      "old0": 88,
+      "old1": 156,
+      "old2plus": 35,
+      "oldmultiFar": 2,
+      "removed": 244,
+      "retained": 35,
+      "newGates": 219,
+      "newNear": 128,
+      "newChain": 71,
+      "newTwo": 16,
+      "newThree": 4,
+      "firstActual": 245,
+      "secondActual": 219,
+      "firstFlow": 429,
+      "secondFlow": 423,
+      "firstUnion": 576,
+      "secondUnion": 546
+    },
+    "largest": {
+      "J": 31818,
+      "h": 504,
+      "H": 24,
+      "B": 18,
+      "S": 6,
+      "trap": 6,
+      "old": 3,
+      "oldcounts": [
+        1,
+        2,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 3,
+      "retained": 0,
+      "newGates": 6,
+      "newcounts": {
+        "near": 0,
+        "chain": 6,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 31896,
+          "gate": 31890,
+          "seed": 31878,
+          "q": 5,
+          "r": 11
+        }
+      },
+      "first": {
+        "actualGate": 3,
+        "f": 5,
+        "union": 9,
+        "trueReachable": 6,
+        "maxOne": 9,
+        "one": {
+          "x": 32220,
+          "stops": [
+            {
+              "x": 31848,
+              "true": true
+            },
+            {
+              "x": 31884,
+              "true": false
+            },
+            {
+              "x": 31890,
+              "true": false
+            },
+            {
+              "x": 31920,
+              "true": false
+            },
+            {
+              "x": 32028,
+              "true": true
+            },
+            {
+              "x": 32058,
+              "true": true
+            },
+            {
+              "x": 32118,
+              "true": true
+            },
+            {
+              "x": 32142,
+              "true": true
+            },
+            {
+              "x": 32190,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 4,
+        "f": 5,
+        "union": 10,
+        "trueReachable": 6,
+        "maxOne": 10,
+        "one": {
+          "x": 32220,
+          "stops": [
+            {
+              "x": 31848,
+              "true": true
+            },
+            {
+              "x": 31896,
+              "true": false
+            },
+            {
+              "x": 31902,
+              "true": false
+            },
+            {
+              "x": 31908,
+              "true": false
+            },
+            {
+              "x": 31926,
+              "true": false
+            },
+            {
+              "x": 32028,
+              "true": true
+            },
+            {
+              "x": 32058,
+              "true": true
+            },
+            {
+              "x": 32118,
+              "true": true
+            },
+            {
+              "x": 32142,
+              "true": true
+            },
+            {
+              "x": 32190,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "worse": {
+      "J": 31818,
+      "h": 504,
+      "H": 24,
+      "B": 18,
+      "S": 6,
+      "trap": 6,
+      "old": 3,
+      "oldcounts": [
+        1,
+        2,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 3,
+      "retained": 0,
+      "newGates": 6,
+      "newcounts": {
+        "near": 0,
+        "chain": 6,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 31896,
+          "gate": 31890,
+          "seed": 31878,
+          "q": 5,
+          "r": 11
+        }
+      },
+      "first": {
+        "actualGate": 3,
+        "f": 5,
+        "union": 9,
+        "trueReachable": 6,
+        "maxOne": 9,
+        "one": {
+          "x": 32220,
+          "stops": [
+            {
+              "x": 31848,
+              "true": true
+            },
+            {
+              "x": 31884,
+              "true": false
+            },
+            {
+              "x": 31890,
+              "true": false
+            },
+            {
+              "x": 31920,
+              "true": false
+            },
+            {
+              "x": 32028,
+              "true": true
+            },
+            {
+              "x": 32058,
+              "true": true
+            },
+            {
+              "x": 32118,
+              "true": true
+            },
+            {
+              "x": 32142,
+              "true": true
+            },
+            {
+              "x": 32190,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 4,
+        "f": 5,
+        "union": 10,
+        "trueReachable": 6,
+        "maxOne": 10,
+        "one": {
+          "x": 32220,
+          "stops": [
+            {
+              "x": 31848,
+              "true": true
+            },
+            {
+              "x": 31896,
+              "true": false
+            },
+            {
+              "x": 31902,
+              "true": false
+            },
+            {
+              "x": 31908,
+              "true": false
+            },
+            {
+              "x": 31926,
+              "true": false
+            },
+            {
+              "x": 32028,
+              "true": true
+            },
+            {
+              "x": 32058,
+              "true": true
+            },
+            {
+              "x": 32118,
+              "true": true
+            },
+            {
+              "x": 32142,
+              "true": true
+            },
+            {
+              "x": 32190,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "loss": {
+      "J": 32376,
+      "h": 504,
+      "H": 24,
+      "B": 18,
+      "S": 5,
+      "trap": 4,
+      "old": 1,
+      "oldcounts": [
+        0,
+        1,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 1,
+      "retained": 0,
+      "newGates": 0,
+      "newcounts": {
+        "near": 0,
+        "chain": 0,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {},
+      "first": {
+        "actualGate": 1,
+        "f": 5,
+        "union": 5,
+        "trueReachable": 5,
+        "maxOne": 5,
+        "one": {
+          "x": 32760,
+          "stops": [
+            {
+              "x": 32406,
+              "true": false
+            },
+            {
+              "x": 32412,
+              "true": true
+            },
+            {
+              "x": 32562,
+              "true": true
+            },
+            {
+              "x": 32610,
+              "true": true
+            },
+            {
+              "x": 32718,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 0,
+        "f": 4,
+        "union": 4,
+        "trueReachable": 5,
+        "maxOne": 4,
+        "one": {
+          "x": 32760,
+          "stops": [
+            {
+              "x": 32412,
+              "true": true
+            },
+            {
+              "x": 32562,
+              "true": true
+            },
+            {
+              "x": 32610,
+              "true": true
+            },
+            {
+              "x": 32718,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "patternCount": 0,
+    "patternExample": null
+  },
+  {
+    "w": 2003,
+    "X": 501498,
+    "h": 996,
+    "H": 30,
+    "B": 22,
+    "cuts": 96,
+    "totals": {
+      "old": 352,
+      "old0": 127,
+      "old1": 191,
+      "old2plus": 34,
+      "oldmultiFar": 2,
+      "removed": 318,
+      "retained": 34,
+      "newGates": 306,
+      "newNear": 168,
+      "newChain": 107,
+      "newTwo": 30,
+      "newThree": 1,
+      "firstActual": 287,
+      "secondActual": 271,
+      "firstFlow": 790,
+      "secondFlow": 772,
+      "firstUnion": 875,
+      "secondUnion": 856
+    },
+    "largest": {
+      "J": 136368,
+      "h": 996,
+      "H": 30,
+      "B": 22,
+      "S": 10,
+      "trap": 9,
+      "old": 6,
+      "oldcounts": [
+        2,
+        4,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 6,
+      "retained": 0,
+      "newGates": 6,
+      "newcounts": {
+        "near": 1,
+        "chain": 5,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 136548,
+          "gate": 136542,
+          "seed": 136530,
+          "q": 7,
+          "r": 11
+        }
+      },
+      "first": {
+        "actualGate": 3,
+        "f": 10,
+        "union": 15,
+        "trueReachable": 10,
+        "maxOne": 15,
+        "one": {
+          "x": 137160,
+          "stops": [
+            {
+              "x": 136404,
+              "true": false
+            },
+            {
+              "x": 136482,
+              "true": true
+            },
+            {
+              "x": 136542,
+              "true": false
+            },
+            {
+              "x": 136572,
+              "true": false
+            },
+            {
+              "x": 136602,
+              "true": true
+            },
+            {
+              "x": 136650,
+              "true": true
+            },
+            {
+              "x": 136692,
+              "true": true
+            },
+            {
+              "x": 136710,
+              "true": true
+            },
+            {
+              "x": 136752,
+              "true": true
+            },
+            {
+              "x": 136812,
+              "true": true
+            },
+            {
+              "x": 136860,
+              "true": true
+            },
+            {
+              "x": 136950,
+              "true": true
+            },
+            {
+              "x": 136992,
+              "true": true
+            },
+            {
+              "x": 137088,
+              "true": true
+            },
+            {
+              "x": 137118,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 6,
+        "f": 10,
+        "union": 18,
+        "trueReachable": 8,
+        "maxOne": 18,
+        "one": {
+          "x": 137160,
+          "stops": [
+            {
+              "x": 136410,
+              "true": false
+            },
+            {
+              "x": 136482,
+              "true": true
+            },
+            {
+              "x": 136548,
+              "true": false
+            },
+            {
+              "x": 136560,
+              "true": false
+            },
+            {
+              "x": 136578,
+              "true": false
+            },
+            {
+              "x": 136602,
+              "true": true
+            },
+            {
+              "x": 136650,
+              "true": true
+            },
+            {
+              "x": 136692,
+              "true": true
+            },
+            {
+              "x": 136710,
+              "true": true
+            },
+            {
+              "x": 136752,
+              "true": true
+            },
+            {
+              "x": 136770,
+              "true": false
+            },
+            {
+              "x": 136812,
+              "true": true
+            },
+            {
+              "x": 136860,
+              "true": true
+            },
+            {
+              "x": 136890,
+              "true": false
+            },
+            {
+              "x": 136950,
+              "true": true
+            },
+            {
+              "x": 136992,
+              "true": true
+            },
+            {
+              "x": 137088,
+              "true": true
+            },
+            {
+              "x": 137118,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "worse": {
+      "J": 125376,
+      "h": 996,
+      "H": 30,
+      "B": 22,
+      "S": 10,
+      "trap": 9,
+      "old": 5,
+      "oldcounts": [
+        1,
+        4,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 5,
+      "retained": 0,
+      "newGates": 4,
+      "newcounts": {
+        "near": 1,
+        "chain": 3,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 125568,
+          "gate": 125556,
+          "seed": 125550,
+          "q": 13,
+          "r": 5
+        }
+      },
+      "first": {
+        "actualGate": 2,
+        "f": 7,
+        "union": 7,
+        "trueReachable": 10,
+        "maxOne": 7,
+        "one": {
+          "x": 125970,
+          "stops": [
+            {
+              "x": 125412,
+              "true": false
+            },
+            {
+              "x": 125430,
+              "true": false
+            },
+            {
+              "x": 125508,
+              "true": true
+            },
+            {
+              "x": 125640,
+              "true": true
+            },
+            {
+              "x": 125790,
+              "true": true
+            },
+            {
+              "x": 125898,
+              "true": true
+            },
+            {
+              "x": 125928,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 4,
+        "f": 9,
+        "union": 9,
+        "trueReachable": 10,
+        "maxOne": 9,
+        "one": {
+          "x": 125970,
+          "stops": [
+            {
+              "x": 125418,
+              "true": false
+            },
+            {
+              "x": 125508,
+              "true": true
+            },
+            {
+              "x": 125568,
+              "true": false
+            },
+            {
+              "x": 125592,
+              "true": false
+            },
+            {
+              "x": 125634,
+              "true": false
+            },
+            {
+              "x": 125640,
+              "true": true
+            },
+            {
+              "x": 125790,
+              "true": true
+            },
+            {
+              "x": 125898,
+              "true": true
+            },
+            {
+              "x": 125928,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "loss": {
+      "J": 125814,
+      "h": 996,
+      "H": 30,
+      "B": 22,
+      "S": 10,
+      "trap": 6,
+      "old": 4,
+      "oldcounts": [
+        3,
+        0,
+        1
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 1,
+      "removed": 3,
+      "retained": 1,
+      "newGates": 2,
+      "newcounts": {
+        "near": 2,
+        "chain": 0,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {},
+      "first": {
+        "actualGate": 4,
+        "f": 8,
+        "union": 8,
+        "trueReachable": 10,
+        "maxOne": 8,
+        "one": {
+          "x": 126510,
+          "stops": [
+            {
+              "x": 125850,
+              "true": false
+            },
+            {
+              "x": 125862,
+              "true": false
+            },
+            {
+              "x": 125898,
+              "true": true
+            },
+            {
+              "x": 125928,
+              "true": true
+            },
+            {
+              "x": 126000,
+              "true": false
+            },
+            {
+              "x": 126030,
+              "true": false
+            },
+            {
+              "x": 126228,
+              "true": true
+            },
+            {
+              "x": 126492,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 3,
+        "f": 7,
+        "union": 7,
+        "trueReachable": 10,
+        "maxOne": 7,
+        "one": {
+          "x": 126510,
+          "stops": [
+            {
+              "x": 125850,
+              "true": false
+            },
+            {
+              "x": 125868,
+              "true": false
+            },
+            {
+              "x": 125892,
+              "true": false
+            },
+            {
+              "x": 125898,
+              "true": true
+            },
+            {
+              "x": 125928,
+              "true": true
+            },
+            {
+              "x": 126228,
+              "true": true
+            },
+            {
+              "x": 126492,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "patternCount": 0,
+    "patternExample": null
+  },
+  {
+    "w": 4001,
+    "X": 2001000,
+    "h": 1998,
+    "H": 42,
+    "B": 31,
+    "cuts": 96,
+    "totals": {
+      "old": 404,
+      "old0": 131,
+      "old1": 217,
+      "old2plus": 56,
+      "oldmultiFar": 2,
+      "removed": 348,
+      "retained": 56,
+      "newGates": 284,
+      "newNear": 143,
+      "newChain": 119,
+      "newTwo": 19,
+      "newThree": 3,
+      "firstActual": 336,
+      "secondActual": 264,
+      "firstFlow": 1376,
+      "secondFlow": 1301,
+      "firstUnion": 1397,
+      "secondUnion": 1317
+    },
+    "largest": {
+      "J": 517800,
+      "h": 1998,
+      "H": 42,
+      "B": 31,
+      "S": 20,
+      "trap": 11,
+      "old": 4,
+      "oldcounts": [
+        1,
+        3,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 4,
+      "retained": 0,
+      "newGates": 6,
+      "newcounts": {
+        "near": 2,
+        "chain": 2,
+        "two": 2,
+        "three": 0
+      },
+      "examples": {
+        "multi": {
+          "v": 517884,
+          "labels": [
+            5,
+            19
+          ],
+          "targets": [
+            517878,
+            517866
+          ]
+        },
+        "chain": {
+          "v": 517926,
+          "gate": 517920,
+          "seed": 517902,
+          "q": 5,
+          "r": 19
+        }
+      },
+      "first": {
+        "actualGate": 4,
+        "f": 18,
+        "union": 21,
+        "trueReachable": 20,
+        "maxOne": 21,
+        "one": {
+          "x": 519390,
+          "stops": [
+            {
+              "x": 517848,
+              "true": false
+            },
+            {
+              "x": 517866,
+              "true": false
+            },
+            {
+              "x": 517920,
+              "true": false
+            },
+            {
+              "x": 518058,
+              "true": true
+            },
+            {
+              "x": 518100,
+              "true": true
+            },
+            {
+              "x": 518130,
+              "true": true
+            },
+            {
+              "x": 518208,
+              "true": true
+            },
+            {
+              "x": 518238,
+              "true": true
+            },
+            {
+              "x": 518250,
+              "true": false
+            },
+            {
+              "x": 518388,
+              "true": true
+            },
+            {
+              "x": 518430,
+              "true": true
+            },
+            {
+              "x": 518472,
+              "true": true
+            },
+            {
+              "x": 518742,
+              "true": true
+            },
+            {
+              "x": 518760,
+              "true": true
+            },
+            {
+              "x": 518802,
+              "true": true
+            },
+            {
+              "x": 518808,
+              "true": true
+            },
+            {
+              "x": 518982,
+              "true": true
+            },
+            {
+              "x": 519090,
+              "true": true
+            },
+            {
+              "x": 519120,
+              "true": true
+            },
+            {
+              "x": 519228,
+              "true": true
+            },
+            {
+              "x": 519372,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 4,
+        "f": 18,
+        "union": 21,
+        "trueReachable": 20,
+        "maxOne": 21,
+        "one": {
+          "x": 519390,
+          "stops": [
+            {
+              "x": 517854,
+              "true": false
+            },
+            {
+              "x": 517884,
+              "true": false
+            },
+            {
+              "x": 517926,
+              "true": false
+            },
+            {
+              "x": 517932,
+              "true": false
+            },
+            {
+              "x": 518058,
+              "true": true
+            },
+            {
+              "x": 518100,
+              "true": true
+            },
+            {
+              "x": 518130,
+              "true": true
+            },
+            {
+              "x": 518208,
+              "true": true
+            },
+            {
+              "x": 518238,
+              "true": true
+            },
+            {
+              "x": 518388,
+              "true": true
+            },
+            {
+              "x": 518430,
+              "true": true
+            },
+            {
+              "x": 518472,
+              "true": true
+            },
+            {
+              "x": 518742,
+              "true": true
+            },
+            {
+              "x": 518760,
+              "true": true
+            },
+            {
+              "x": 518802,
+              "true": true
+            },
+            {
+              "x": 518808,
+              "true": true
+            },
+            {
+              "x": 518982,
+              "true": true
+            },
+            {
+              "x": 519090,
+              "true": true
+            },
+            {
+              "x": 519120,
+              "true": true
+            },
+            {
+              "x": 519228,
+              "true": true
+            },
+            {
+              "x": 519372,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "worse": {
+      "J": 502002,
+      "h": 1998,
+      "H": 42,
+      "B": 31,
+      "S": 20,
+      "trap": 10,
+      "old": 5,
+      "oldcounts": [
+        2,
+        3,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 5,
+      "retained": 0,
+      "newGates": 5,
+      "newcounts": {
+        "near": 4,
+        "chain": 1,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 502338,
+          "gate": 502326,
+          "seed": 502320,
+          "q": 11,
+          "r": 5
+        }
+      },
+      "first": {
+        "actualGate": 4,
+        "f": 13,
+        "union": 13,
+        "trueReachable": 20,
+        "maxOne": 13,
+        "one": {
+          "x": 503580,
+          "stops": [
+            {
+              "x": 502050,
+              "true": false
+            },
+            {
+              "x": 502068,
+              "true": false
+            },
+            {
+              "x": 502080,
+              "true": true
+            },
+            {
+              "x": 502092,
+              "true": false
+            },
+            {
+              "x": 502218,
+              "true": false
+            },
+            {
+              "x": 502260,
+              "true": true
+            },
+            {
+              "x": 502500,
+              "true": true
+            },
+            {
+              "x": 502632,
+              "true": true
+            },
+            {
+              "x": 502770,
+              "true": true
+            },
+            {
+              "x": 502920,
+              "true": true
+            },
+            {
+              "x": 503232,
+              "true": true
+            },
+            {
+              "x": 503382,
+              "true": true
+            },
+            {
+              "x": 503550,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 5,
+        "f": 14,
+        "union": 14,
+        "trueReachable": 20,
+        "maxOne": 14,
+        "one": {
+          "x": 503580,
+          "stops": [
+            {
+              "x": 502056,
+              "true": false
+            },
+            {
+              "x": 502080,
+              "true": true
+            },
+            {
+              "x": 502110,
+              "true": false
+            },
+            {
+              "x": 502224,
+              "true": false
+            },
+            {
+              "x": 502260,
+              "true": true
+            },
+            {
+              "x": 502338,
+              "true": false
+            },
+            {
+              "x": 502500,
+              "true": true
+            },
+            {
+              "x": 502590,
+              "true": false
+            },
+            {
+              "x": 502632,
+              "true": true
+            },
+            {
+              "x": 502770,
+              "true": true
+            },
+            {
+              "x": 502920,
+              "true": true
+            },
+            {
+              "x": 503232,
+              "true": true
+            },
+            {
+              "x": 503382,
+              "true": true
+            },
+            {
+              "x": 503550,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "loss": {
+      "J": 500250,
+      "h": 1998,
+      "H": 42,
+      "B": 31,
+      "S": 20,
+      "trap": 10,
+      "old": 7,
+      "oldcounts": [
+        1,
+        6,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 7,
+      "retained": 0,
+      "newGates": 6,
+      "newcounts": {
+        "near": 1,
+        "chain": 4,
+        "two": 1,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 500406,
+          "gate": 500400,
+          "seed": 500388,
+          "q": 5,
+          "r": 11
+        },
+        "multi": {
+          "v": 500598,
+          "labels": [
+            11,
+            17
+          ],
+          "targets": [
+            500586,
+            500580
+          ]
+        }
+      },
+      "first": {
+        "actualGate": 5,
+        "f": 14,
+        "union": 14,
+        "trueReachable": 20,
+        "maxOne": 13,
+        "one": {
+          "x": 501720,
+          "stops": [
+            {
+              "x": 500298,
+              "true": false
+            },
+            {
+              "x": 500322,
+              "true": false
+            },
+            {
+              "x": 500400,
+              "true": false
+            },
+            {
+              "x": 500412,
+              "true": false
+            },
+            {
+              "x": 500472,
+              "true": true
+            },
+            {
+              "x": 500742,
+              "true": false
+            },
+            {
+              "x": 500808,
+              "true": true
+            },
+            {
+              "x": 500910,
+              "true": true
+            },
+            {
+              "x": 500922,
+              "true": true
+            },
+            {
+              "x": 501030,
+              "true": true
+            },
+            {
+              "x": 501132,
+              "true": true
+            },
+            {
+              "x": 501342,
+              "true": true
+            },
+            {
+              "x": 501702,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 3,
+        "f": 12,
+        "union": 12,
+        "trueReachable": 20,
+        "maxOne": 11,
+        "one": {
+          "x": 501720,
+          "stops": [
+            {
+              "x": 500304,
+              "true": false
+            },
+            {
+              "x": 500430,
+              "true": false
+            },
+            {
+              "x": 500472,
+              "true": true
+            },
+            {
+              "x": 500724,
+              "true": false
+            },
+            {
+              "x": 500808,
+              "true": true
+            },
+            {
+              "x": 500910,
+              "true": true
+            },
+            {
+              "x": 500922,
+              "true": true
+            },
+            {
+              "x": 501030,
+              "true": true
+            },
+            {
+              "x": 501132,
+              "true": true
+            },
+            {
+              "x": 501342,
+              "true": true
+            },
+            {
+              "x": 501702,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "patternCount": 0,
+    "patternExample": null
+  },
+  {
+    "w": 8009,
+    "X": 8018010,
+    "h": 4002,
+    "H": 60,
+    "B": 45,
+    "cuts": 96,
+    "totals": {
+      "old": 566,
+      "old0": 182,
+      "old1": 299,
+      "old2plus": 85,
+      "oldmultiFar": 7,
+      "removed": 481,
+      "retained": 85,
+      "newGates": 359,
+      "newNear": 163,
+      "newChain": 155,
+      "newTwo": 41,
+      "newThree": 0,
+      "firstActual": 448,
+      "secondActual": 346,
+      "firstFlow": 2132,
+      "secondFlow": 2024,
+      "firstUnion": 2136,
+      "secondUnion": 2029
+    },
+    "largest": {
+      "J": 2581236,
+      "h": 4002,
+      "H": 60,
+      "B": 45,
+      "S": 40,
+      "trap": 15,
+      "old": 8,
+      "oldcounts": [
+        5,
+        3,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 8,
+      "retained": 0,
+      "newGates": 8,
+      "newcounts": {
+        "near": 4,
+        "chain": 4,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 2581374,
+          "gate": 2581368,
+          "seed": 2581362,
+          "q": 5,
+          "r": 7
+        }
+      },
+      "first": {
+        "actualGate": 7,
+        "f": 33,
+        "union": 33,
+        "trueReachable": 40,
+        "maxOne": 32,
+        "one": {
+          "x": 2584380,
+          "stops": [
+            {
+              "x": 2581308,
+              "true": false
+            },
+            {
+              "x": 2581356,
+              "true": false
+            },
+            {
+              "x": 2581368,
+              "true": false
+            },
+            {
+              "x": 2581392,
+              "true": true
+            },
+            {
+              "x": 2581518,
+              "true": false
+            },
+            {
+              "x": 2581560,
+              "true": true
+            },
+            {
+              "x": 2581698,
+              "true": true
+            },
+            {
+              "x": 2581722,
+              "true": false
+            },
+            {
+              "x": 2581770,
+              "true": true
+            },
+            {
+              "x": 2581920,
+              "true": true
+            },
+            {
+              "x": 2581962,
+              "true": true
+            },
+            {
+              "x": 2581992,
+              "true": false
+            },
+            {
+              "x": 2582088,
+              "true": true
+            },
+            {
+              "x": 2582160,
+              "true": true
+            },
+            {
+              "x": 2582400,
+              "true": true
+            },
+            {
+              "x": 2582442,
+              "true": true
+            },
+            {
+              "x": 2582610,
+              "true": true
+            },
+            {
+              "x": 2582730,
+              "true": true
+            },
+            {
+              "x": 2582772,
+              "true": true
+            },
+            {
+              "x": 2582778,
+              "true": false
+            },
+            {
+              "x": 2583018,
+              "true": true
+            },
+            {
+              "x": 2583102,
+              "true": true
+            },
+            {
+              "x": 2583180,
+              "true": true
+            },
+            {
+              "x": 2583240,
+              "true": true
+            },
+            {
+              "x": 2583462,
+              "true": true
+            },
+            {
+              "x": 2583630,
+              "true": true
+            },
+            {
+              "x": 2583768,
+              "true": true
+            },
+            {
+              "x": 2583858,
+              "true": true
+            },
+            {
+              "x": 2584008,
+              "true": true
+            },
+            {
+              "x": 2584032,
+              "true": true
+            },
+            {
+              "x": 2584080,
+              "true": true
+            },
+            {
+              "x": 2584368,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 7,
+        "f": 33,
+        "union": 33,
+        "trueReachable": 40,
+        "maxOne": 32,
+        "one": {
+          "x": 2584380,
+          "stops": [
+            {
+              "x": 2581314,
+              "true": false
+            },
+            {
+              "x": 2581320,
+              "true": false
+            },
+            {
+              "x": 2581374,
+              "true": false
+            },
+            {
+              "x": 2581392,
+              "true": true
+            },
+            {
+              "x": 2581428,
+              "true": false
+            },
+            {
+              "x": 2581542,
+              "true": false
+            },
+            {
+              "x": 2581560,
+              "true": true
+            },
+            {
+              "x": 2581698,
+              "true": true
+            },
+            {
+              "x": 2581740,
+              "true": false
+            },
+            {
+              "x": 2581770,
+              "true": true
+            },
+            {
+              "x": 2581920,
+              "true": true
+            },
+            {
+              "x": 2581962,
+              "true": true
+            },
+            {
+              "x": 2582010,
+              "true": false
+            },
+            {
+              "x": 2582088,
+              "true": true
+            },
+            {
+              "x": 2582160,
+              "true": true
+            },
+            {
+              "x": 2582400,
+              "true": true
+            },
+            {
+              "x": 2582442,
+              "true": true
+            },
+            {
+              "x": 2582610,
+              "true": true
+            },
+            {
+              "x": 2582730,
+              "true": true
+            },
+            {
+              "x": 2582772,
+              "true": true
+            },
+            {
+              "x": 2583018,
+              "true": true
+            },
+            {
+              "x": 2583102,
+              "true": true
+            },
+            {
+              "x": 2583180,
+              "true": true
+            },
+            {
+              "x": 2583240,
+              "true": true
+            },
+            {
+              "x": 2583462,
+              "true": true
+            },
+            {
+              "x": 2583630,
+              "true": true
+            },
+            {
+              "x": 2583768,
+              "true": true
+            },
+            {
+              "x": 2583858,
+              "true": true
+            },
+            {
+              "x": 2584008,
+              "true": true
+            },
+            {
+              "x": 2584032,
+              "true": true
+            },
+            {
+              "x": 2584080,
+              "true": true
+            },
+            {
+              "x": 2584368,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "worse": {
+      "J": 2187366,
+      "h": 4002,
+      "H": 60,
+      "B": 45,
+      "S": 40,
+      "trap": 14,
+      "old": 4,
+      "oldcounts": [
+        1,
+        3,
+        0
+      ],
+      "oldmultiFar": 0,
+      "oldmultiNear": 0,
+      "removed": 4,
+      "retained": 0,
+      "newGates": 4,
+      "newcounts": {
+        "near": 2,
+        "chain": 2,
+        "two": 0,
+        "three": 0
+      },
+      "examples": {
+        "chain": {
+          "v": 2187570,
+          "gate": 2187438,
+          "seed": 2187432,
+          "q": 131,
+          "r": 7
+        }
+      },
+      "first": {
+        "actualGate": 3,
+        "f": 23,
+        "union": 23,
+        "trueReachable": 40,
+        "maxOne": 23,
+        "one": {
+          "x": 2190540,
+          "stops": [
+            {
+              "x": 2187438,
+              "true": false
+            },
+            {
+              "x": 2187468,
+              "true": false
+            },
+            {
+              "x": 2187960,
+              "true": true
+            },
+            {
+              "x": 2188032,
+              "true": true
+            },
+            {
+              "x": 2188158,
+              "true": true
+            },
+            {
+              "x": 2188170,
+              "true": true
+            },
+            {
+              "x": 2188260,
+              "true": false
+            },
+            {
+              "x": 2188410,
+              "true": true
+            },
+            {
+              "x": 2188608,
+              "true": true
+            },
+            {
+              "x": 2188788,
+              "true": true
+            },
+            {
+              "x": 2188872,
+              "true": true
+            },
+            {
+              "x": 2189028,
+              "true": true
+            },
+            {
+              "x": 2189220,
+              "true": true
+            },
+            {
+              "x": 2189322,
+              "true": true
+            },
+            {
+              "x": 2189418,
+              "true": true
+            },
+            {
+              "x": 2189460,
+              "true": true
+            },
+            {
+              "x": 2189742,
+              "true": true
+            },
+            {
+              "x": 2189880,
+              "true": true
+            },
+            {
+              "x": 2189988,
+              "true": true
+            },
+            {
+              "x": 2190078,
+              "true": true
+            },
+            {
+              "x": 2190192,
+              "true": true
+            },
+            {
+              "x": 2190270,
+              "true": true
+            },
+            {
+              "x": 2190480,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 4,
+        "f": 24,
+        "union": 24,
+        "trueReachable": 40,
+        "maxOne": 24,
+        "one": {
+          "x": 2190540,
+          "stops": [
+            {
+              "x": 2187444,
+              "true": false
+            },
+            {
+              "x": 2187462,
+              "true": false
+            },
+            {
+              "x": 2187570,
+              "true": false
+            },
+            {
+              "x": 2187960,
+              "true": true
+            },
+            {
+              "x": 2188032,
+              "true": true
+            },
+            {
+              "x": 2188158,
+              "true": true
+            },
+            {
+              "x": 2188170,
+              "true": true
+            },
+            {
+              "x": 2188266,
+              "true": false
+            },
+            {
+              "x": 2188410,
+              "true": true
+            },
+            {
+              "x": 2188608,
+              "true": true
+            },
+            {
+              "x": 2188788,
+              "true": true
+            },
+            {
+              "x": 2188872,
+              "true": true
+            },
+            {
+              "x": 2189028,
+              "true": true
+            },
+            {
+              "x": 2189220,
+              "true": true
+            },
+            {
+              "x": 2189322,
+              "true": true
+            },
+            {
+              "x": 2189418,
+              "true": true
+            },
+            {
+              "x": 2189460,
+              "true": true
+            },
+            {
+              "x": 2189742,
+              "true": true
+            },
+            {
+              "x": 2189880,
+              "true": true
+            },
+            {
+              "x": 2189988,
+              "true": true
+            },
+            {
+              "x": 2190078,
+              "true": true
+            },
+            {
+              "x": 2190192,
+              "true": true
+            },
+            {
+              "x": 2190270,
+              "true": true
+            },
+            {
+              "x": 2190480,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "loss": {
+      "J": 2004504,
+      "h": 4002,
+      "H": 60,
+      "B": 45,
+      "S": 40,
+      "trap": 16,
+      "old": 7,
+      "oldcounts": [
+        2,
+        4,
+        1
+      ],
+      "oldmultiFar": 1,
+      "oldmultiNear": 0,
+      "removed": 6,
+      "retained": 1,
+      "newGates": 5,
+      "newcounts": {
+        "near": 1,
+        "chain": 0,
+        "two": 4,
+        "three": 0
+      },
+      "examples": {
+        "multi": {
+          "v": 2004666,
+          "labels": [
+            5,
+            7,
+            13
+          ],
+          "targets": [
+            2004660,
+            2004654
+          ]
+        }
+      },
+      "first": {
+        "actualGate": 6,
+        "f": 27,
+        "union": 28,
+        "trueReachable": 40,
+        "maxOne": 28,
+        "one": {
+          "x": 2007690,
+          "stops": [
+            {
+              "x": 2004570,
+              "true": false
+            },
+            {
+              "x": 2004678,
+              "true": false
+            },
+            {
+              "x": 2004810,
+              "true": true
+            },
+            {
+              "x": 2004918,
+              "true": false
+            },
+            {
+              "x": 2004930,
+              "true": false
+            },
+            {
+              "x": 2005020,
+              "true": true
+            },
+            {
+              "x": 2005038,
+              "true": true
+            },
+            {
+              "x": 2005122,
+              "true": false
+            },
+            {
+              "x": 2005182,
+              "true": true
+            },
+            {
+              "x": 2005230,
+              "true": true
+            },
+            {
+              "x": 2005248,
+              "true": false
+            },
+            {
+              "x": 2005428,
+              "true": true
+            },
+            {
+              "x": 2005878,
+              "true": true
+            },
+            {
+              "x": 2006298,
+              "true": true
+            },
+            {
+              "x": 2006340,
+              "true": true
+            },
+            {
+              "x": 2006442,
+              "true": true
+            },
+            {
+              "x": 2006490,
+              "true": true
+            },
+            {
+              "x": 2006658,
+              "true": true
+            },
+            {
+              "x": 2006898,
+              "true": true
+            },
+            {
+              "x": 2007012,
+              "true": true
+            },
+            {
+              "x": 2007078,
+              "true": true
+            },
+            {
+              "x": 2007150,
+              "true": true
+            },
+            {
+              "x": 2007390,
+              "true": true
+            },
+            {
+              "x": 2007432,
+              "true": true
+            },
+            {
+              "x": 2007492,
+              "true": true
+            },
+            {
+              "x": 2007612,
+              "true": true
+            },
+            {
+              "x": 2007618,
+              "true": true
+            },
+            {
+              "x": 2007660,
+              "true": true
+            }
+          ]
+        }
+      },
+      "second": {
+        "actualGate": 5,
+        "f": 26,
+        "union": 27,
+        "trueReachable": 40,
+        "maxOne": 27,
+        "one": {
+          "x": 2007690,
+          "stops": [
+            {
+              "x": 2004576,
+              "true": false
+            },
+            {
+              "x": 2004666,
+              "true": false
+            },
+            {
+              "x": 2004672,
+              "true": false
+            },
+            {
+              "x": 2004702,
+              "true": false
+            },
+            {
+              "x": 2004810,
+              "true": true
+            },
+            {
+              "x": 2004918,
+              "true": false
+            },
+            {
+              "x": 2005020,
+              "true": true
+            },
+            {
+              "x": 2005038,
+              "true": true
+            },
+            {
+              "x": 2005182,
+              "true": true
+            },
+            {
+              "x": 2005230,
+              "true": true
+            },
+            {
+              "x": 2005428,
+              "true": true
+            },
+            {
+              "x": 2005878,
+              "true": true
+            },
+            {
+              "x": 2006298,
+              "true": true
+            },
+            {
+              "x": 2006340,
+              "true": true
+            },
+            {
+              "x": 2006442,
+              "true": true
+            },
+            {
+              "x": 2006490,
+              "true": true
+            },
+            {
+              "x": 2006658,
+              "true": true
+            },
+            {
+              "x": 2006898,
+              "true": true
+            },
+            {
+              "x": 2007012,
+              "true": true
+            },
+            {
+              "x": 2007078,
+              "true": true
+            },
+            {
+              "x": 2007150,
+              "true": true
+            },
+            {
+              "x": 2007390,
+              "true": true
+            },
+            {
+              "x": 2007432,
+              "true": true
+            },
+            {
+              "x": 2007492,
+              "true": true
+            },
+            {
+              "x": 2007612,
+              "true": true
+            },
+            {
+              "x": 2007618,
+              "true": true
+            },
+            {
+              "x": 2007660,
+              "true": true
+            }
+          ]
+        }
+      }
+    },
+    "patternCount": 0,
+    "patternExample": null
+  }
+]
