@@ -1,0 +1,289 @@
+[
+  {
+    "w": 401,
+    "X": 20100,
+    "H": 24,
+    "B": 17,
+    "h": 1602,
+    "s0": 3.9591694824489685,
+    "Q": 7.650660200682811,
+    "total": {
+      "cuts": 64,
+      "old": 118,
+      "removed": 95,
+      "oldMulti": 23,
+      "new": 96,
+      "near": 80,
+      "chain": 13,
+      "critical": 0,
+      "noncritical": 13,
+      "criticalBothLarge": 0,
+      "multi": 3,
+      "actualBefore": 112,
+      "actualAfter": 106,
+      "starts": 857,
+      "beforeReachTrue": 857,
+      "afterReachTrue": 857
+    },
+    "maxProd": 1769,
+    "criticalExample": null,
+    "noncriticalExample": {
+      "J": 5370,
+      "v": 5448,
+      "g": 5436,
+      "x": 5430,
+      "q": 13,
+      "r": 5,
+      "prod": 65,
+      "s": 7.813535584717501,
+      "s0": 3.9591694824489685,
+      "Q": 7.650660200682811
+    },
+    "worse": {
+      "J": 5028,
+      "old": 1,
+      "new": 2
+    },
+    "largestUnion": {
+      "J": 5448,
+      "start": 7050,
+      "total": 29,
+      "gateCount": 0,
+      "true": 29
+    }
+  },
+  {
+    "w": 1009,
+    "X": 127260,
+    "H": 24,
+    "B": 17,
+    "h": 4032,
+    "s0": 4.386429312577764,
+    "Q": 12.557093283399047,
+    "total": {
+      "cuts": 64,
+      "old": 191,
+      "removed": 167,
+      "oldMulti": 24,
+      "new": 144,
+      "near": 58,
+      "chain": 66,
+      "critical": 0,
+      "noncritical": 66,
+      "criticalBothLarge": 0,
+      "multi": 20,
+      "actualBefore": 170,
+      "actualAfter": 142,
+      "starts": 2150,
+      "beforeReachTrue": 2150,
+      "afterReachTrue": 2150
+    },
+    "maxProd": 7387,
+    "criticalExample": null,
+    "noncriticalExample": {
+      "J": 31818,
+      "v": 31896,
+      "g": 31890,
+      "x": 31878,
+      "q": 5,
+      "r": 11,
+      "prod": 55,
+      "s": 9.826096855474749,
+      "s0": 4.386429312577764,
+      "Q": 12.557093283399047
+    },
+    "worse": {
+      "J": 31818,
+      "old": 3,
+      "new": 4
+    },
+    "largestUnion": {
+      "J": 39894,
+      "start": 43920,
+      "total": 41,
+      "gateCount": 3,
+      "true": 39
+    }
+  },
+  {
+    "w": 2003,
+    "X": 501498,
+    "H": 24,
+    "B": 17,
+    "h": 8010,
+    "s0": 4.686694369996029,
+    "Q": 18.46185969121315,
+    "total": {
+      "cuts": 64,
+      "old": 257,
+      "removed": 235,
+      "oldMulti": 22,
+      "new": 226,
+      "near": 97,
+      "chain": 102,
+      "critical": 1,
+      "noncritical": 101,
+      "criticalBothLarge": 1,
+      "multi": 27,
+      "actualBefore": 204,
+      "actualAfter": 185,
+      "starts": 4274,
+      "beforeReachTrue": 4274,
+      "afterReachTrue": 4274
+    },
+    "maxProd": 64963,
+    "criticalExample": {
+      "J": 162522,
+      "v": 163158,
+      "g": 162990,
+      "x": 162600,
+      "q": 167,
+      "r": 389,
+      "prod": 64963,
+      "s": 4.123229515296435,
+      "s0": 4.686694369996029,
+      "Q": 18.46185969121315
+    },
+    "noncriticalExample": {
+      "J": 125376,
+      "v": 125568,
+      "g": 125556,
+      "x": 125550,
+      "q": 13,
+      "r": 5,
+      "prod": 65,
+      "s": 11.030415401435999,
+      "s0": 4.686694369996029,
+      "Q": 18.46185969121315
+    },
+    "worse": {
+      "J": 125376,
+      "old": 3,
+      "new": 4
+    },
+    "largestUnion": {
+      "J": 125376,
+      "start": 133380,
+      "total": 70,
+      "gateCount": 4,
+      "true": 66
+    }
+  },
+  {
+    "w": 4001,
+    "X": 2001000,
+    "H": 24,
+    "B": 17,
+    "h": 16002,
+    "s0": 4.97720259740453,
+    "Q": 27.580169316554322,
+    "total": {
+      "cuts": 64,
+      "old": 342,
+      "removed": 321,
+      "oldMulti": 21,
+      "new": 296,
+      "near": 107,
+      "chain": 151,
+      "critical": 1,
+      "noncritical": 150,
+      "criticalBothLarge": 1,
+      "multi": 38,
+      "actualBefore": 237,
+      "actualAfter": 229,
+      "starts": 8537,
+      "beforeReachTrue": 8537,
+      "afterReachTrue": 8537
+    },
+    "maxProd": 225481,
+    "criticalExample": {
+      "J": 516126,
+      "v": 517170,
+      "g": 516708,
+      "x": 516222,
+      "q": 463,
+      "r": 487,
+      "prod": 225481,
+      "s": 4.262608040545646,
+      "s0": 4.97720259740453,
+      "Q": 27.580169316554322
+    },
+    "noncriticalExample": {
+      "J": 500250,
+      "v": 500406,
+      "g": 500400,
+      "x": 500388,
+      "q": 5,
+      "r": 11,
+      "prod": 55,
+      "s": 12.581266032481999,
+      "s0": 4.97720259740453,
+      "Q": 27.580169316554322
+    },
+    "worse": {
+      "J": 500250,
+      "old": 4,
+      "new": 5
+    },
+    "largestUnion": {
+      "J": 627294,
+      "start": 643290,
+      "total": 122,
+      "gateCount": 1,
+      "true": 121
+    }
+  },
+  {
+    "w": 8009,
+    "X": 8018010,
+    "H": 24,
+    "B": 17,
+    "h": 32034,
+    "s0": 5.257658769352107,
+    "Q": 41.706726342388244,
+    "total": {
+      "cuts": 64,
+      "old": 458,
+      "removed": 434,
+      "oldMulti": 24,
+      "new": 401,
+      "near": 113,
+      "chain": 231,
+      "critical": 0,
+      "noncritical": 231,
+      "criticalBothLarge": 0,
+      "multi": 57,
+      "actualBefore": 295,
+      "actualAfter": 248,
+      "starts": 17088,
+      "beforeReachTrue": 17088,
+      "afterReachTrue": 17088
+    },
+    "maxProd": 95861,
+    "criticalExample": null,
+    "noncriticalExample": {
+      "J": 2004504,
+      "v": 2004684,
+      "g": 2004678,
+      "x": 2004648,
+      "q": 5,
+      "r": 31,
+      "prod": 155,
+      "s": 12.933217259728117,
+      "s0": 5.257658769352107,
+      "Q": 41.706726342388244
+    },
+    "worse": {
+      "J": 2121162,
+      "old": 5,
+      "new": 6
+    },
+    "largestUnion": {
+      "J": 2004504,
+      "start": 2036520,
+      "total": 217,
+      "gateCount": 3,
+      "true": 214
+    }
+  }
+]
