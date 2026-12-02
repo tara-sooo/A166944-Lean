@@ -1,0 +1,106 @@
+{
+  "intervals": [
+    {
+      "X": 1024,
+      "D": 16,
+      "vaughan_cutoffs": [
+        5,
+        2
+      ],
+      "vaughan": 1024,
+      "bridge": 1024,
+      "two_tags": 484,
+      "least_factor": 484,
+      "prime_right": 137,
+      "twin": 26,
+      "small_composite": 71,
+      "rough_semiprime": 5,
+      "squareful_right_prime": 35,
+      "A_types": [
+        26,
+        19,
+        1
+      ],
+      "twice_mixed": -62
+    },
+    {
+      "X": 4096,
+      "D": 32,
+      "vaughan_cutoffs": [
+        8,
+        2
+      ],
+      "vaughan": 4096,
+      "bridge": 4096,
+      "two_tags": 2027,
+      "least_factor": 2027,
+      "prime_right": 464,
+      "twin": 70,
+      "small_composite": 253,
+      "rough_semiprime": 22,
+      "squareful_right_prime": 119,
+      "A_types": [
+        70,
+        63,
+        7
+      ],
+      "twice_mixed": -168
+    },
+    {
+      "X": 16384,
+      "D": 64,
+      "vaughan_cutoffs": [
+        11,
+        3
+      ],
+      "vaughan": 16384,
+      "bridge": 16384,
+      "two_tags": 8346,
+      "least_factor": 8346,
+      "prime_right": 1612,
+      "twin": 215,
+      "small_composite": 927,
+      "rough_semiprime": 64,
+      "squareful_right_prime": 406,
+      "A_types": [
+        215,
+        188,
+        12
+      ],
+      "twice_mixed": -493
+    }
+  ],
+  "rough_boxes": [
+    {
+      "X": 65536,
+      "w": 27,
+      "q_count": 1,
+      "r_count": 28,
+      "composite_witnesses": 6,
+      "first_box_center": 82080,
+      "first_rough_center": 30
+    },
+    {
+      "X": 1048576,
+      "w": 64,
+      "q_count": 1,
+      "r_count": 132,
+      "composite_witnesses": 25,
+      "first_box_center": 1298082,
+      "first_rough_center": 72
+    }
+  ],
+  "fixed_factor": {
+    "odd_modulus_coefficients": 1950,
+    "small_factor_unions": 2499
+  },
+  "approximate_constants": {
+    "E_half_level_threshold": 0.4658744295019097,
+    "J3_3_over_11": 0.07620144665024245,
+    "K_factor_density_benchmark": -0.09537219363851626,
+    "K_separate_bound": -0.1846289004139562,
+    "mixed_threshold": -0.34382951227397807,
+    "mixed_Type_I_coefficient": -1.1238875434695008,
+    "J3_8_over_25": 0.0036042819837580416
+  }
+}
