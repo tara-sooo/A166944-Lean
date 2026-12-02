@@ -1,0 +1,333 @@
+[
+  {
+    "q": 13,
+    "P": 2310,
+    "total": {
+      "lifts": 1066,
+      "multiPhases": 43,
+      "testedPhases": 82,
+      "narrowPhases": 53,
+      "narrowLifts": 689,
+      "narrowCollision": 0,
+      "badRoots": 250,
+      "replacements": 262,
+      "collisionLoss": 58,
+      "grew": 16,
+      "shrunk": 62,
+      "unchanged": 988,
+      "emptyFirstRepair": 2,
+      "fullGreater": 124,
+      "fullShrunk": 56
+    },
+    "growEx": {
+      "x": 39414,
+      "E": [
+        39408,
+        39378
+      ],
+      "B": [
+        39378
+      ],
+      "good": [
+        39408
+      ],
+      "repairs": [
+        {
+          "s": 39378,
+          "repair": [
+            39342,
+            39330
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        39408,
+        39342,
+        39330
+      ],
+      "fullSet": [
+        39408,
+        39342,
+        39330
+      ],
+      "span": 30,
+      "loss": 0
+    },
+    "collisionEx": {
+      "x": 34728,
+      "E": [
+        34722,
+        34710
+      ],
+      "B": [
+        34722
+      ],
+      "good": [
+        34710
+      ],
+      "repairs": [
+        {
+          "s": 34722,
+          "repair": [
+            34710
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        34710
+      ],
+      "fullSet": [
+        34710
+      ],
+      "span": 12,
+      "loss": 1
+    },
+    "narrowGrow": null
+  },
+  {
+    "q": 17,
+    "P": 30030,
+    "total": {
+      "lifts": 4760,
+      "multiPhases": 1010,
+      "testedPhases": 280,
+      "narrowPhases": 165,
+      "narrowLifts": 2805,
+      "narrowCollision": 0,
+      "badRoots": 1172,
+      "replacements": 1338,
+      "collisionLoss": 312,
+      "grew": 140,
+      "shrunk": 312,
+      "unchanged": 4308,
+      "emptyFirstRepair": 2,
+      "fullGreater": 803,
+      "fullShrunk": 269
+    },
+    "growEx": {
+      "x": 512064,
+      "E": [
+        512052,
+        512022
+      ],
+      "B": [
+        512022
+      ],
+      "good": [
+        512052
+      ],
+      "repairs": [
+        {
+          "s": 512022,
+          "repair": [
+            511998,
+            511992
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        512052,
+        511998,
+        511992
+      ],
+      "fullSet": [
+        512052,
+        511998,
+        511992
+      ],
+      "span": 30,
+      "loss": 0
+    },
+    "collisionEx": {
+      "x": 600666,
+      "E": [
+        600660,
+        600642
+      ],
+      "B": [
+        600660
+      ],
+      "good": [
+        600642
+      ],
+      "repairs": [
+        {
+          "s": 600660,
+          "repair": [
+            600642
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        600642
+      ],
+      "fullSet": [
+        600642
+      ],
+      "span": 18,
+      "loss": 1
+    },
+    "narrowGrow": {
+      "x": 752478,
+      "E": [
+        752472,
+        752460
+      ],
+      "B": [
+        752472
+      ],
+      "good": [
+        752460
+      ],
+      "repairs": [
+        {
+          "s": 752472,
+          "repair": [
+            752448,
+            752442
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        752460,
+        752448,
+        752442
+      ],
+      "fullSet": [
+        752448,
+        752442,
+        752460
+      ],
+      "span": 12,
+      "loss": 0
+    }
+  },
+  {
+    "q": 19,
+    "P": 510510,
+    "total": {
+      "lifts": 5320,
+      "multiPhases": 25349,
+      "testedPhases": 280,
+      "narrowPhases": 120,
+      "narrowLifts": 2280,
+      "narrowCollision": 0,
+      "badRoots": 1284,
+      "replacements": 1713,
+      "collisionLoss": 558,
+      "grew": 226,
+      "shrunk": 429,
+      "unchanged": 4665,
+      "emptyFirstRepair": 1,
+      "fullGreater": 815,
+      "fullShrunk": 385
+    },
+    "growEx": {
+      "x": 17874654,
+      "E": [
+        17874642,
+        17874630,
+        17874612
+      ],
+      "B": [
+        17874612
+      ],
+      "good": [
+        17874642,
+        17874630
+      ],
+      "repairs": [
+        {
+          "s": 17874612,
+          "repair": [
+            17874588,
+            17874582
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        17874642,
+        17874630,
+        17874588,
+        17874582
+      ],
+      "fullSet": [
+        17874642,
+        17874630,
+        17874588,
+        17874582
+      ],
+      "span": 30,
+      "loss": 0
+    },
+    "collisionEx": {
+      "x": 10720776,
+      "E": [
+        10720770,
+        10720752
+      ],
+      "B": [
+        10720770
+      ],
+      "good": [
+        10720752
+      ],
+      "repairs": [
+        {
+          "s": 10720770,
+          "repair": [
+            10720752
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        10720752
+      ],
+      "fullSet": [
+        10720752
+      ],
+      "span": 18,
+      "loss": 1
+    },
+    "narrowGrow": {
+      "x": 11265366,
+      "E": [
+        11265348,
+        11265342
+      ],
+      "B": [
+        11265348
+      ],
+      "good": [
+        11265342
+      ],
+      "repairs": [
+        {
+          "s": 11265348,
+          "repair": [
+            11265312,
+            11265300,
+            11265282,
+            11265252
+          ]
+        }
+      ],
+      "firstRepairSet": [
+        11265342,
+        11265312,
+        11265300,
+        11265282,
+        11265252
+      ],
+      "fullSet": [
+        11265312,
+        11265300,
+        11265282,
+        11265252,
+        11265342
+      ],
+      "span": 6,
+      "loss": 0
+    }
+  }
+]
