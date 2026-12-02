@@ -1,0 +1,240 @@
+[
+  {
+    "w": 101,
+    "X": 1272,
+    "J": 342,
+    "U": 5,
+    "T": 11,
+    "P": 30,
+    "Ksrc": 1,
+    "Klabel": 1,
+    "S": {
+      "n": 3,
+      "greedy": 2,
+      "flow": 3,
+      "outsideB": 3,
+      "outsideV4": 3
+    },
+    "two": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "private": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "privateExample": null,
+    "counter": {
+      "x": 390,
+      "edges": [
+        [
+          17,
+          372
+        ],
+        [
+          23,
+          366
+        ]
+      ],
+      "uniqueStop": 360
+    }
+  },
+  {
+    "w": 401,
+    "X": 20100,
+    "J": 5466,
+    "U": 5,
+    "T": 23,
+    "P": 30,
+    "Ksrc": 3,
+    "Klabel": 3,
+    "S": {
+      "n": 14,
+      "greedy": 8,
+      "flow": 12,
+      "outsideB": 14,
+      "outsideV4": 14
+    },
+    "two": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "private": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "privateExample": null,
+    "counter": {
+      "x": 5598,
+      "edges": [
+        [
+          11,
+          5586
+        ],
+        [
+          29,
+          5568
+        ]
+      ],
+      "uniqueStop": 5568
+    }
+  },
+  {
+    "w": 1009,
+    "X": 127260,
+    "J": 32772,
+    "U": 7,
+    "T": 37,
+    "P": 210,
+    "Ksrc": 5,
+    "Klabel": 8,
+    "S": {
+      "n": 5,
+      "greedy": 4,
+      "flow": 5,
+      "outsideB": 5,
+      "outsideV4": 5
+    },
+    "two": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "private": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "privateExample": null,
+    "counter": {
+      "x": 32820,
+      "edges": [
+        [
+          23,
+          32796
+        ],
+        [
+          37,
+          32784
+        ]
+      ],
+      "uniqueStop": 32778
+    }
+  },
+  {
+    "w": 2003,
+    "X": 501498,
+    "J": 144954,
+    "U": 5,
+    "T": 101,
+    "P": 30,
+    "Ksrc": 11,
+    "Klabel": 12,
+    "S": {
+      "n": 67,
+      "greedy": 22,
+      "flow": 34,
+      "outsideB": 67,
+      "outsideV4": 67
+    },
+    "two": {
+      "n": 3,
+      "greedy": 3,
+      "flow": 3,
+      "outsideB": 3,
+      "outsideV4": 3
+    },
+    "private": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "privateExample": null,
+    "counter": {
+      "x": 144990,
+      "edges": [
+        [
+          7,
+          144984
+        ],
+        [
+          11,
+          144978
+        ],
+        [
+          13,
+          144978
+        ],
+        [
+          19,
+          144972
+        ]
+      ],
+      "uniqueStop": 144972
+    }
+  },
+  {
+    "w": 4001,
+    "X": 2001000,
+    "J": 562572,
+    "U": 5,
+    "T": 101,
+    "P": 30,
+    "Ksrc": 20,
+    "Klabel": 21,
+    "S": {
+      "n": 133,
+      "greedy": 28,
+      "flow": 55,
+      "outsideB": 133,
+      "outsideV4": 133
+    },
+    "two": {
+      "n": 6,
+      "greedy": 5,
+      "flow": 6,
+      "outsideB": 6,
+      "outsideV4": 6
+    },
+    "private": {
+      "n": 0,
+      "greedy": 0,
+      "flow": 0,
+      "outsideB": 0,
+      "outsideV4": 0
+    },
+    "privateExample": null,
+    "counter": {
+      "x": 563094,
+      "edges": [
+        [
+          5,
+          563088
+        ],
+        [
+          13,
+          563082
+        ]
+      ],
+      "uniqueStop": 563082
+    }
+  }
+]
