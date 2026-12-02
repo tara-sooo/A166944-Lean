@@ -1,0 +1,160 @@
+{
+  "J": 518910,
+  "h": 300,
+  "b": 301,
+  "starts": [
+    519144,
+    519156,
+    519168,
+    519180,
+    519192,
+    519204,
+    519210
+  ],
+  "items": [
+    {
+      "x": 518982,
+      "firstCapture": 43,
+      "sides": [
+        {
+          "n": 518981,
+          "center": 1329,
+          "cutoff": 212
+        },
+        {
+          "n": 518983,
+          "center": 922,
+          "cutoff": 346
+        }
+      ],
+      "deadline": 346,
+      "Q": [
+        331
+      ],
+      "witnesses": [
+        {
+          "q": 331,
+          "u": 326,
+          "v": 337,
+          "sides": [
+            {
+              "n": 518983,
+              "lo": 1541,
+              "hi": 1591,
+              "residue": 103,
+              "r": 1573,
+              "productSlack": 1680
+            }
+          ]
+        }
+      ],
+      "Qstrong": []
+    },
+    {
+      "x": 519090,
+      "firstCapture": 43,
+      "sides": [
+        {
+          "n": 519089,
+          "center": 915,
+          "cutoff": 350
+        },
+        {
+          "n": 519091,
+          "center": 1000,
+          "cutoff": 306
+        }
+      ],
+      "deadline": 350,
+      "Q": [
+        307
+      ],
+      "witnesses": [
+        {
+          "q": 307,
+          "u": 302,
+          "v": 313,
+          "sides": [
+            {
+              "n": 519089,
+              "lo": 1659,
+              "hi": 1718,
+              "residue": 17,
+              "r": 1697,
+              "productSlack": 1890
+            }
+          ]
+        }
+      ],
+      "Qstrong": [
+        307
+      ]
+    },
+    {
+      "x": 519120,
+      "firstCapture": 19,
+      "sides": [
+        {
+          "n": 519119,
+          "center": 1170,
+          "cutoff": 248
+        },
+        {
+          "n": 519121,
+          "center": 991,
+          "cutoff": 310
+        }
+      ],
+      "deadline": 310,
+      "Q": [
+        307
+      ],
+      "witnesses": [
+        {
+          "q": 307,
+          "u": 302,
+          "v": 313,
+          "sides": [
+            {
+              "n": 519121,
+              "lo": 1659,
+              "hi": 1718,
+              "residue": 13,
+              "r": 1693,
+              "productSlack": 630
+            }
+          ]
+        }
+      ],
+      "Qstrong": [
+        307
+      ]
+    }
+  ],
+  "old": [
+    {
+      "deadline": 310,
+      "prefix": 1,
+      "capacity": 1
+    },
+    {
+      "deadline": 346,
+      "prefix": 2,
+      "capacity": 6
+    },
+    {
+      "deadline": 350,
+      "prefix": 3,
+      "capacity": 8
+    }
+  ],
+  "HallPair": [
+    519090,
+    519120
+  ],
+  "union": [
+    307
+  ],
+  "certifiedTwinsAtLeast": 1,
+  "selectionUsesTargetTrialDivisionOnlyThrough": 301
+}
