@@ -1,0 +1,121 @@
+{
+  "fixed": 24995,
+  "mass": [
+    {
+      "V": 10,
+      "mass": 2.1419646236175276,
+      "leading_ratio": 1.9174937013327538
+    },
+    {
+      "V": 100,
+      "mass": 7.156212955210723,
+      "leading_ratio": 1.601566281220552
+    },
+    {
+      "V": 1000,
+      "mass": 14.407727921828652,
+      "leading_ratio": 1.4330938800558914
+    },
+    {
+      "V": 10000,
+      "mass": 23.893261787422432,
+      "leading_ratio": 1.3368328565197254
+    },
+    {
+      "V": 100000,
+      "mass": 35.6129101129521,
+      "leading_ratio": 1.275231720912095
+    },
+    {
+      "V": 1000000,
+      "mass": 49.566713680980385,
+      "leading_ratio": 1.232563427351283
+    }
+  ],
+  "capacity": [
+    {
+      "q": 101,
+      "w": 97,
+      "X": 10194,
+      "z": 7,
+      "y": 48,
+      "R": 728,
+      "Sminus": 341,
+      "Splus": 347,
+      "O": 162,
+      "Oy": 119,
+      "partialCapacity": 569,
+      "certificate": 159,
+      "T": 202,
+      "first": 102,
+      "Ry": 257,
+      "top": 62,
+      "topPrime": 4,
+      "topSemi": 58,
+      "topCertificate": 195
+    },
+    {
+      "q": 251,
+      "w": 241,
+      "X": 62994,
+      "z": 7,
+      "y": 120,
+      "R": 4499,
+      "Sminus": 2526,
+      "Splus": 2564,
+      "O": 1409,
+      "Oy": 1157,
+      "partialCapacity": 3933,
+      "certificate": 566,
+      "T": 818,
+      "first": 270,
+      "Ry": 1013,
+      "top": 217,
+      "topPrime": 14,
+      "topSemi": 203,
+      "topCertificate": 796
+    },
+    {
+      "q": 503,
+      "w": 499,
+      "X": 253002,
+      "z": 7,
+      "y": 249,
+      "R": 18070,
+      "Sminus": 11124,
+      "Splus": 11152,
+      "O": 6791,
+      "Oy": 5921,
+      "partialCapacity": 16355,
+      "certificate": 1715,
+      "T": 2585,
+      "first": 522,
+      "Ry": 3097,
+      "top": 557,
+      "topPrime": 14,
+      "topSemi": 543,
+      "topCertificate": 2540
+    },
+    {
+      "q": 1009,
+      "w": 997,
+      "X": 1018074,
+      "z": 7,
+      "y": 498,
+      "R": 72719,
+      "Sminus": 47812,
+      "Splus": 47832,
+      "O": 31203,
+      "Oy": 28257,
+      "partialCapacity": 67387,
+      "certificate": 5332,
+      "T": 8278,
+      "first": 1020,
+      "Ry": 9826,
+      "top": 1661,
+      "topPrime": 22,
+      "topSemi": 1639,
+      "topCertificate": 8165
+    }
+  ]
+}
