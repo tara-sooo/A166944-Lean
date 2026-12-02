@@ -1,0 +1,433 @@
+{
+  "totals": [
+    {
+      "base": 100002,
+      "h": 120,
+      "windows": 80,
+      "captures": 289,
+      "loss": 1057,
+      "remaining": 14,
+      "earlyDeaths": 172,
+      "lateDeaths": 56,
+      "survivors": 61,
+      "lateControl": 0,
+      "allStartCapture": 0,
+      "allStartLoss": 0,
+      "atB": 117,
+      "strict": 60,
+      "positive": 170,
+      "nontrivial": 0
+    },
+    {
+      "base": 500004,
+      "h": 300,
+      "windows": 80,
+      "captures": 739,
+      "loss": 2688,
+      "remaining": 13,
+      "earlyDeaths": 503,
+      "lateDeaths": 88,
+      "survivors": 148,
+      "lateControl": 0,
+      "allStartCapture": 0,
+      "allStartLoss": 0,
+      "atB": 236,
+      "strict": 118,
+      "positive": 247,
+      "nontrivial": 4
+    },
+    {
+      "base": 1200000,
+      "h": 480,
+      "windows": 80,
+      "captures": 1169,
+      "loss": 4340,
+      "remaining": 11,
+      "earlyDeaths": 867,
+      "lateDeaths": 80,
+      "survivors": 222,
+      "lateControl": 0,
+      "allStartCapture": 0,
+      "allStartLoss": 0,
+      "atB": 302,
+      "strict": 148,
+      "positive": 278,
+      "nontrivial": 0
+    },
+    {
+      "base": 2400000,
+      "h": 720,
+      "windows": 80,
+      "captures": 1663,
+      "loss": 6641,
+      "remaining": 16,
+      "earlyDeaths": 1256,
+      "lateDeaths": 127,
+      "survivors": 280,
+      "lateControl": 0,
+      "allStartCapture": 0,
+      "allStartLoss": 0,
+      "atB": 407,
+      "strict": 144,
+      "positive": 262,
+      "nontrivial": 4
+    },
+    {
+      "base": 3600000,
+      "h": 960,
+      "windows": 80,
+      "captures": 2158,
+      "loss": 8948,
+      "remaining": 14,
+      "earlyDeaths": 1612,
+      "lateDeaths": 140,
+      "survivors": 406,
+      "lateControl": 0,
+      "allStartCapture": 0,
+      "allStartLoss": 0,
+      "atB": 546,
+      "strict": 179,
+      "positive": 309,
+      "nontrivial": 3
+    }
+  ],
+  "checks": 8040,
+  "strict": 649,
+  "positive": 1266,
+  "nontrivial": 11,
+  "wholeOldZero": 7,
+  "example": {
+    "J": 104112,
+    "h": 120,
+    "starts": [
+      104214,
+      104226,
+      104232
+    ],
+    "M": 330,
+    "width": 12,
+    "old": 0,
+    "items": [
+      {
+        "x": 104148,
+        "deadline": 133,
+        "Q": []
+      }
+    ],
+    "match": {
+      "matching": 0,
+      "deficit": 1,
+      "witness": [
+        {
+          "x": 104148,
+          "deadline": 133,
+          "Q": []
+        }
+      ],
+      "union": []
+    },
+    "ledger": {
+      "initial": 17,
+      "captures": 6,
+      "loss": 11,
+      "remaining": 0,
+      "late": 0,
+      "atB": [
+        104148
+      ],
+      "survivors": 1,
+      "earlyDeaths": 5,
+      "lateDeaths": 0,
+      "rows": [
+        [
+          5,
+          2,
+          6,
+          9
+        ],
+        [
+          7,
+          1,
+          0,
+          8
+        ],
+        [
+          11,
+          1,
+          1,
+          6
+        ],
+        [
+          13,
+          0,
+          2,
+          4
+        ],
+        [
+          19,
+          2,
+          1,
+          1
+        ],
+        [
+          73,
+          0,
+          1,
+          0
+        ]
+      ],
+      "capture": [
+        [
+          104208,
+          5
+        ],
+        [
+          104220,
+          5
+        ],
+        [
+          104202,
+          7
+        ],
+        [
+          104190,
+          11
+        ],
+        [
+          104130,
+          19
+        ],
+        [
+          104148,
+          19
+        ]
+      ],
+      "final": [
+        104148
+      ]
+    }
+  },
+  "exampleNoEmpty": {
+    "J": 518910,
+    "h": 300,
+    "starts": [
+      519144,
+      519156,
+      519168,
+      519180,
+      519192,
+      519204,
+      519210
+    ],
+    "M": 210,
+    "width": 12,
+    "old": 0,
+    "wholeOld": 0,
+    "items": [
+      {
+        "x": 518982,
+        "deadline": 346,
+        "Q": [
+          331
+        ]
+      },
+      {
+        "x": 519090,
+        "deadline": 350,
+        "Q": [
+          307
+        ]
+      },
+      {
+        "x": 519120,
+        "deadline": 310,
+        "Q": [
+          307
+        ]
+      }
+    ],
+    "match": {
+      "matching": 2,
+      "deficit": 1,
+      "witness": [
+        {
+          "x": 519120,
+          "deadline": 310,
+          "Q": [
+            307
+          ]
+        },
+        {
+          "x": 519090,
+          "deadline": 350,
+          "Q": [
+            307
+          ]
+        }
+      ],
+      "union": [
+        307
+      ]
+    },
+    "ledger": {
+      "initial": 43,
+      "captures": 11,
+      "loss": 32,
+      "remaining": 0,
+      "late": 0,
+      "atB": [
+        518982,
+        519090,
+        519120
+      ],
+      "survivors": 3,
+      "earlyDeaths": 8,
+      "lateDeaths": 0,
+      "rows": [
+        [
+          5,
+          3,
+          17,
+          23
+        ],
+        [
+          7,
+          1,
+          6,
+          16
+        ],
+        [
+          11,
+          1,
+          4,
+          11
+        ],
+        [
+          13,
+          0,
+          1,
+          10
+        ],
+        [
+          17,
+          0,
+          1,
+          9
+        ],
+        [
+          19,
+          1,
+          0,
+          8
+        ],
+        [
+          23,
+          1,
+          0,
+          7
+        ],
+        [
+          41,
+          0,
+          1,
+          6
+        ],
+        [
+          43,
+          4,
+          0,
+          2
+        ],
+        [
+          47,
+          0,
+          1,
+          1
+        ],
+        [
+          61,
+          0,
+          1,
+          0
+        ]
+      ],
+      "capture": [
+        [
+          519138,
+          5
+        ],
+        [
+          519150,
+          5
+        ],
+        [
+          519198,
+          5
+        ],
+        [
+          519162,
+          7
+        ],
+        [
+          519132,
+          11
+        ],
+        [
+          519120,
+          19
+        ],
+        [
+          519108,
+          23
+        ],
+        [
+          518940,
+          43
+        ],
+        [
+          518952,
+          43
+        ],
+        [
+          518982,
+          43
+        ],
+        [
+          519090,
+          43
+        ]
+      ],
+      "final": [
+        518982,
+        519090,
+        519120
+      ]
+    }
+  },
+  "unionExample": {
+    "J": 102468,
+    "h": 120,
+    "M": 210,
+    "width": 12,
+    "items": [
+      {
+        "x": 102498,
+        "deadline": 70,
+        "Q": []
+      },
+      {
+        "x": 102522,
+        "deadline": 157,
+        "Q": [
+          127,
+          131,
+          137,
+          139,
+          157
+        ]
+      }
+    ],
+    "unionSize": 5,
+    "oldCapacity": 7
+  }
+}
