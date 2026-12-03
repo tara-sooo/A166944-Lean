@@ -29,13 +29,13 @@ function roundFive(){
    }
   }
  }
- const rows=[],examples={pairSkip:null,pairVisit:null,primeSkip:null,smallSkip:null,coveredAllSkipped:null,bothOrientations:null,largestCoveredSkip:null},byOwner={},recheck=[];
+ const rows=[],examples={pairSkip:null,pairVisit:null,primeSkip:null,smallSkip:null,coveredAllSkipped:null,bothOrientations:null,largestCoveredSkip:null,pairSmallSkip:null,pairPlusAllSkipped:null,pairAllSkipped:null},byOwner={},recheck=[];
  for(let X of [100000,1000000,3000000])for(let exponent of [.345,.4]){
   let w=Math.floor(X**exponent),row={X,w,exponent,roots:0,events:0,zero:0,fullyCovered:0,coveredEvents:0,totalGain:0,marks:0,visit:0,skip:0,pairVisit:0,pairSkip:0,primeVisit:0,primeSkip:0,plusVisit:0,plusSkip:0,minusVisit:0,minusSkip:0,selfPlus:0,selfMinus:0,plusSkippedBy3:0,ownerCoprime:0,smallOwner:0,tickChecks:0,coveredPathsWithMarks:0,coveredAllSkipped:0,intervalIdentityChecks:0,thresholdSettings:0,shallowChecks:0,ownerLabels:0};
-  let owners=new Set();
+  let owners=new Set();row.ownerTripleGroups=0;row.ownerTriplePoints=0;row.ownerTripleCapacity=0;row.actualPlusSkipped=0;row.actualPlusSkippedSmall=0;row.ownerSupportPair=0;row.ownerSupportPrime=0;row.maxOffsetsPerLabel=0;row.coveredPlusAllSkipped=0;row.pairSmallOwner=0;row.maxFullPathEvents=0;row.truncatedCoveredPaths=0;
   for(let A=6*Math.ceil(X/6);A<=2*X;A+=6){
    let p=m(A);if(!(p>w&&p*p<=A+1))continue;
-   let e0=event(A,3-A/2,p);ok(e0&&e0.q===p,"first canonical");let a=e0.b,t=e0.at,ev=[],found=[],allCovered=true,visitedGain=0,gain=0;
+   let e0=event(A,3-A/2,p);ok(e0&&e0.q===p,"first canonical");let a=e0.b,t=e0.at,ev=[],found=[],allCovered=true,visitedGain=0,gain=0,actualEvents=0;
    row.roots++;
    while(a>0){let e=event(a,t,w);if(!e)break;
     if(ev.length<100)ev.push(e);
@@ -53,7 +53,7 @@ function roundFive(){
        }found.push(rec)
       }
     }}
-    row.events++;a=e.b;t=e.at;
+    row.events++;actualEvents++;a=e.b;t=e.at;
    }
    if(a===0)row.zero++;
    let end=Math.max(X,a),start=Math.min(2*X,e0.b);
@@ -64,9 +64,9 @@ function roundFive(){
     row.intervalIdentityChecks++;
    }
    ok(found.filter(f=>f.visit).length<=Math.floor((gain+2*w)/(X**.13-1)),"visit count");
-   if(allCovered&&start>end){row.fullyCovered++;row.coveredEvents+=ev.length;row.totalGain+=gain;
+   if(allCovered&&start>end){row.fullyCovered++;row.coveredEvents+=actualEvents;row.maxFullPathEvents=Math.max(row.maxFullPathEvents,actualEvents);if(actualEvents>ev.length)row.truncatedCoveredPaths++;row.totalGain+=gain;
     if(found.length){row.coveredPathsWithMarks++;if(found.every(f=>!f.visit))row.coveredAllSkipped++}
-    let snap=()=>({X,w,A,p,first:e0,terminal:a,coverage:[end,start],gain,marks:found,events:ev,eventsTruncated:ev.length===100});
+    let snap=()=>({X,w,A,p,first:e0,terminal:a,coverage:[end,start],gain,marks:found,events:ev,eventsTruncated:actualEvents>ev.length});
     for(let f of found){row.marks++;row[f.visit?"visit":"skip"]++;row[f.kind+(f.visit?"Visit":"Skip")]++;row[(f.e===1?"plus":"minus")+(f.visit?"Visit":"Skip")]++;
      if(!f.visit){owners.add(f.owner);byOwner[f.owner]=(byOwner[f.owner]||0)+1;if(f.e===1&&f.owner===f.u)row.selfPlus++;if(f.e===-1&&f.owner===f.u)row.selfMinus++}
      if(f.kind==="pair"&&f.e===1&&!f.visit&&!examples.pairSkip)examples.pairSkip=snap();
@@ -74,6 +74,24 @@ function roundFive(){
      if(f.kind==="prime"&&f.e===1&&!f.visit&&!examples.primeSkip)examples.primeSkip=snap();
      if(f.e===1&&!f.visit&&f.owner===5&&!examples.smallSkip)examples.smallSkip=snap();
     }
+    let plus=found.filter(f=>f.e===1),plusSkipped=plus.filter(f=>!f.visit);
+    row.actualPlusSkipped+=plusSkipped.length;row.actualPlusSkippedSmall+=plusSkipped.filter(f=>f.owner<=7).length;
+    if(plus.length&&plus.every(f=>!f.visit))row.coveredPlusAllSkipped++;
+    if(plus.some(f=>f.kind==="pair")&&plus.every(f=>!f.visit)&&!examples.pairPlusAllSkipped)examples.pairPlusAllSkipped=snap();
+    if(found.some(f=>f.kind==="pair"&&f.e===1)&&found.every(f=>!f.visit)&&!examples.pairAllSkipped)examples.pairAllSkipped=snap();
+    let pairSmall=plusSkipped.filter(f=>f.kind==="pair"&&f.owner<=7);row.pairSmallOwner+=pairSmall.length;if(pairSmall.length&&!examples.pairSmallSkip)examples.pairSmallSkip=snap();
+    let groups=new Map(),offsets=new Map(),pairSupport=new Set(),primeSupport=new Set();
+    for(let f of plusSkipped){
+     let {u,q,owner:ell,ownerSide:s,d,x,kind}=f;
+     ok(ell!==u&&(kind!=="pair"||ell!==q),"distinct owner primes");
+     ok(mod(x+ s+d,ell)===0&&mod(x-1,u)===0&&mod(x,6)===0,"triple congruence");
+     if(kind==="pair"){ok(mod(x+1,q)===0,"pair side congruence");pairSupport.add(q+","+u)}else primeSupport.add(String(u));
+     let key=[kind,u,q||0,ell,s,d].join(","),M=6*u*ell*(q||1),a=mod(x,M),g=groups.get(key)||{M,a,points:[]};
+     ok(g.M===M&&g.a===a,"CRT residue");g.points.push(x);groups.set(key,g);
+     let base=[kind,u,q||0,ell].join(","),o=offsets.get(base)||new Set();o.add(s+","+d);offsets.set(base,o);
+    }
+    for(let {M,a,points} of groups.values()){let capacity=Math.floor((start-a)/M)-Math.floor((end-a)/M);ok(new Set(points).size===points.length&&points.length<=capacity,"exact raw owner CRT capacity");row.ownerTripleGroups++;row.ownerTriplePoints+=points.length;row.ownerTripleCapacity+=capacity;}
+    row.ownerSupportPair+=pairSupport.size;row.ownerSupportPrime+=primeSupport.size;for(let o of offsets.values())row.maxOffsetsPerLabel=Math.max(row.maxOffsetsPerLabel,o.size);
     if(found.length>=2&&found.every(f=>!f.visit)&&!examples.coveredAllSkipped)examples.coveredAllSkipped=snap();
     if(found.some(f=>f.e===1&&!f.visit)&&found.some(f=>f.e===-1&&!f.visit)&&!examples.bothOrientations)examples.bothOrientations=snap();
     if(found.filter(f=>!f.visit).length>(examples.largestCoveredSkip?.marks.filter(f=>!f.visit).length||0)&&ev.length<100)examples.largestCoveredSkip=snap();
@@ -91,7 +109,7 @@ function roundFive(){
      row.thresholdSettings++;
     }
    }
-   if(row.tickChecks<200&&ev.length<100){let a1=e0.b,t1=e0.at;for(let e of ev){let ls=labels(a1,w),q=0,s=0;do{t1++;let side=t1%2===0?1:-1;for(let l of ls)if(l.s===side&&mod(side===1?t1:t1-2,l.q)===0&&(!q||l.q<q)){q=l.q;s=side}}while(!q);ok(q===e.q&&s===e.s&&t1===e.at&&a1===e.a,"tick");a1-=q-1}ok(a1===a&&!labels(a,w).length||a===0,"tick terminal");row.tickChecks++}
+   if(row.tickChecks<200&&actualEvents===ev.length){let a1=e0.b,t1=e0.at;for(let e of ev){let ls=labels(a1,w),q=0,s=0;do{t1++;let side=t1%2===0?1:-1;for(let l of ls)if(l.s===side&&mod(side===1?t1:t1-2,l.q)===0&&(!q||l.q<q)){q=l.q;s=side}}while(!q);ok(q===e.q&&s===e.s&&t1===e.at&&a1===e.a,"tick");a1-=q-1}ok(a1===a&&!labels(a,w).length||a===0,"tick terminal");row.tickChecks++}
   }
   row.ownerLabels=owners.size;rows.push(row)
  }
