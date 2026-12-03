@@ -78,6 +78,6 @@ function round3(){
    }
   }fake.push(tot)
  }
- return {sep,totals,checks,strict,positives,example,nonemptyExample,records,recNonTwin,clockFormulaChecks:allCut,control,fake}
+ return {sep,totals,checks,strict,positives,example,nonemptyExample,recordCount:records.length,firstRecords:records.slice(0,12),lastRecords:records.slice(-12),recNonTwin,clockFormulaChecks:allCut,control,fake}
 }
 console.log(JSON.stringify(round3(),null,2));
