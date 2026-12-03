@@ -1,0 +1,79 @@
+{
+  "constants": {
+    "four_high_cost": "4129/56700",
+    "remaining_margin": "627683301435314674448625802309/2724937497547001856000000000000",
+    "Maynard_upper_exponents": [
+      "24/25",
+      "387/100",
+      "39/4"
+    ],
+    "terminal_uncentered_upper": "5021680/26609229",
+    "terminal_centered_cost_upper": "40173440/239483061"
+  },
+  "four_active": {
+    "exponent_grid_tuples": 7315
+  },
+  "vaughan": [
+    {
+      "X": 512,
+      "actual_right_prime_rows": 75,
+      "twins": 12,
+      "prime_power_correction": "0",
+      "odd_squarefree_moduli": 414,
+      "eligible_semiprime_coefficients": 58,
+      "nonzero_high_coefficients": 232
+    },
+    {
+      "X": 2048,
+      "actual_right_prime_rows": 255,
+      "twins": 45,
+      "prime_power_correction": "0",
+      "odd_squarefree_moduli": 1660,
+      "eligible_semiprime_coefficients": 342,
+      "nonzero_high_coefficients": 1066
+    },
+    {
+      "X": 4096,
+      "actual_right_prime_rows": 464,
+      "twins": 70,
+      "prime_power_correction": "1/8",
+      "odd_squarefree_moduli": 3320,
+      "eligible_semiprime_coefficients": 759,
+      "nonzero_high_coefficients": 2240
+    }
+  ],
+  "physical": [
+    {
+      "X": 65536,
+      "cap": 45,
+      "orientations": {
+        "1": {
+          "actual_centers": 150,
+          "interior_side_tests": 3610
+        },
+        "-1": {
+          "actual_centers": 166,
+          "interior_side_tests": 4026
+        }
+      },
+      "terminal_semiprimes": 538,
+      "terminal_semiprimes_with_prime_plus_two": 56
+    },
+    {
+      "X": 131072,
+      "cap": 58,
+      "orientations": {
+        "1": {
+          "actual_centers": 223,
+          "interior_side_tests": 7132
+        },
+        "-1": {
+          "actual_centers": 226,
+          "interior_side_tests": 7318
+        }
+      },
+      "terminal_semiprimes": 413,
+      "terminal_semiprimes_with_prime_plus_two": 49
+    }
+  ]
+}
