@@ -116,6 +116,46 @@ def tests(X,a):
             if min(f)>max(Y,V):assert c=={p:-1 for p in f};cell+=1
     return dict(X=X,Y=Y,V=V,groups=groups,moduli=terms,two_factor_cores=two,three_factor_cores=three,prime_neighbor_cancellations=hits,example=example,squarefree_checks=checks,prime_moduli=prime_checks,twins_excluded_from_typeII=twins,terminal_cell=cell)
 
+def general_blocks(a):
+    R=10
+    endpoints=sorted({F(1),F(R)}|{z for b in range(1,2*R+1,2) for z in (F(b,2),F(b),F(3*b,2)) if 1<z<R})
+    table=[];Ilo=F(0)
+    for l,r in zip(endpoints,endpoints[1:]):
+        y=(l+r)/2
+        W=sum(F(mu(fac(b,a)),phi(fac(b,a))) for b in range(1,2*R+1,2) if b<=2*y and not 2*y/3<b<=y)
+        assert W>=0
+        Ilo+=W*2*(r-l)/(r+l)
+        table.append([str(l),str(r),str(W)])
+    gain=Ilo*(F(316,375)-F(5,162))*F(2,3)
+    margin=1+gain-F(7840,54027)
+    assert gain>F(19,50) and margin>F(123,100)
+    rows=[]
+    for X in (2**14,2**16,2**18):
+        Y=1
+        while (Y+1)**5<=X:Y+=1
+        V=19;groups=hits=terms=0;used=set()
+        for k in range(X//R+1,2*X//3+1,2 if X//R%2==0 else 1):
+            if k%2==0:continue
+            y=F(X,k)
+            if y in endpoints:continue
+            f=fac(k,a)
+            if len(f)<2 or mu(f)==0 or min(f)<=max(Y,V) or min(f)**10<=X**3:continue
+            bs=[b for b in range(1,2*X//k+1,2) if mu(fac(b,a)) and not 2*X<3*b*k<=3*X]
+            ck=coeff(k,Y,V,a)
+            assert ck=={p:-mu(f) for p in f}
+            for b in bs:
+                assert b*k not in used;used.add(b*k)
+                assert coeff(b*k,Y,V,a)=={p:mu(fac(b,a))*e for p,e in ck.items()}
+            W=sum(F(mu(fac(b,a)),phi(fac(b,a))) for b in bs)
+            assert W>=0
+            for n in range((X//k+1)*k,2*X+1,k):
+                if n%2==0:continue
+                assert sum(mu(fac(b,a)) for b in bs if n%(b*k)==0)==0
+                if a[n+2]==n+2:hits+=1
+            groups+=1;terms+=len(bs)
+        rows.append(dict(X=X,Y=Y,V=V,groups=groups,moduli=terms,prime_neighbor_cancellations=hits))
+    return dict(table=table,integral_lower=str(Ilo),gain_lower=str(gain),gain_decimal=float(gain),new_margin=str(margin),new_margin_decimal=float(margin),finite=rows)
+
 if __name__=='__main__':
     Xs=(2**14,2**16,2**18);a=spf(2*max(Xs)+2)
-    print(json.dumps(dict(constants=constants(),finite=[tests(X,a) for X in Xs]),indent=2))
+    print(json.dumps(dict(constants=constants(),finite=[tests(X,a) for X in Xs],general=general_blocks(a)),indent=2))
