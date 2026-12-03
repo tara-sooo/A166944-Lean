@@ -233,5 +233,51 @@
     "r": 3,
     "remaining": "-log(3)"
   },
-  "localChecks": 60
+  "localChecks": 60,
+  "extension": {
+    "rational": {
+      "extraCost": 0.01803667089412766,
+      "extraCostExact": "847723532024000/47000000000000000",
+      "groupLower": 0.398630818727259,
+      "groupLowerExact": "112413890881087040000000000000000/282000000000000000000000000000000"
+    },
+    "finite": {
+      "X": 262144,
+      "Y": 16,
+      "V": 5,
+      "coreLower": "X/10",
+      "groups": 19797,
+      "moduli": 33352,
+      "rows": 20392,
+      "realPrimeRows": 3485,
+      "positive": 676,
+      "negative": 26,
+      "powerRows": 0,
+      "witness": {
+        "positive": {
+          "b": 26219,
+          "f": [
+            157,
+            167
+          ],
+          "r": 13,
+          "n": 340847,
+          "p": 340849,
+          "sign": 1
+        },
+        "negative": {
+          "b": 27347,
+          "f": [
+            23,
+            29,
+            41
+          ],
+          "r": 13,
+          "n": 355511,
+          "p": 355513,
+          "sign": -1
+        }
+      }
+    }
+  }
 }
