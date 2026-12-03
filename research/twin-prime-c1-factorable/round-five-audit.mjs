@@ -45,4 +45,38 @@ function audit(){
  let J3=0;const nn=20000;for(let i=0;i<nn;i++){let t=.25+(1/3-.25)*(i+.5)/nn;J3+=Math.log((1-2*t)/t)/(t*(1-t))*(1/3-.25)/nn}
  return {rational:{J3Upper:J.toString()+"/"+S.toString(),singularLower:sn.toString()+"/"+sd.toString(),groupLower:cn.toString()+"/"+cd.toString(),terminalCostUpper:tn.toString()+"/"+td.toString(),groupLowerDecimal:Number(cn)/Number(cd),terminalCostUpperDecimal:Number(tn)/Number(td)},display:{J2:Math.log(3),J3,groupCoefficientUsingSapprox:(1-Math.log(2)/1.32032363169)*(Math.log(3)-J3)},finite:[run(2**16),run(2**18)],failure:{X,Y:16,V0:2,b,f,n,p:n+2,r:3,remaining:"-log(3)"},localChecks:local.length};
 }
-console.log(JSON.stringify(audit(),null,2));
+function extensionAudit(){
+ const S=10n**12n,J=148861766012n;
+ const costN=50n*(11n*S+40n*J),costD=100n*47n*10n*S; // (1/100)*(50/47)*(11/10+4J/S)
+ const CN=2500004937728320n,CD=6000000000000000n,TN=1968498560n,TD=13890017538n;
+ const lowerN=CN*costD-costN*CD,lowerD=CD*costD;
+ if(!(1000n*costN<19n*costD&&1000n*lowerN>398n*lowerD&&100n*(lowerN*TD-TN*lowerD)>25n*lowerD*TD))throw Error("extension budget");
+ const X=2**18,Y=16,V=5,top=2*X+2,spf=new Int32Array(top+1),mu=new Int8Array(top+1),phi=new Int32Array(top+1);mu[1]=1;phi[1]=1;
+ for(let p=2;p<=top;p++)if(!spf[p])for(let k=p;k<=top;k+=p)if(!spf[k])spf[k]=p;
+ for(let n=2;n<=top;n++){let p=spf[n],m=n/p;mu[n]=m%p===0?0:-mu[m];phi[n]=phi[m]*(m%p===0?p:p-1)}
+ const fac=n=>{let f=[];while(n>1){f.push(spf[n]);n/=spf[n]}return f},prime=n=>n>=2&&spf[n]===n;
+ const gcd=(a,b)=>{if(a<0n)a=-a;while(b){let c=a%b;a=b;b=c}return a},fr=(n,d=1n)=>{let g=gcd(n,d);return[n/g,d/g]},add=(a,b)=>fr(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],mul=(a,b)=>fr(a[0]*b[0],a[1]*b[1]);
+ const push=(m,key,v)=>{m.set(key,add(m.get(key)||fr(0n),v))};
+ const same=(m,n)=>[...new Set([...m.keys(),...n.keys()])].every(p=>eq(m.get(p)||fr(0n),n.get(p)||fr(0n)));
+ let groups=0,moduli=0,rows=0,realPrimeRows=0,positive=0,negative=0,powerRows=0,witness={};
+ for(let b=Math.floor(X/10)+1;b<=X;b++){if(b%2===0||!mu[b])continue;const f=fac(b);if((f.length!==2&&f.length!==3)||f[0]**4<=X||f[0]<=20)continue;groups++;
+  let ds=[],actual=new Map(),formula=new Map(),H=fr(0n),K=new Map();
+  for(let d=1;d*b<=2*X;d+=2){if(!mu[d])continue;const k=d*b;if(k>2*X/3&&k<=X)continue;ds.push(d);moduli++;
+   let fd=fac(d),fk=fac(k),a=-mu[k],expected=-mu[b]*mu[d];if(a!==expected||fk.length!==fd.length+f.length)throw Error("factor");
+   const eligible=fk.filter(l=>l>V&&k/l>Y);if(eligible.length!==f.length+fd.filter(l=>l>V).length)throw Error("eligible");
+   for(let l of eligible)push(actual,l,fr(BigInt(a),BigInt(phi[k])));
+   H=add(H,fr(BigInt(mu[d]),BigInt(phi[d])));for(let l of fd)if(l>V)push(K,l,fr(BigInt(mu[d]),BigInt(phi[d])));
+  }
+  for(let l of f)push(formula,l,mul(fr(BigInt(-mu[b]),BigInt(phi[b])),H));
+  for(let [l,v] of K)push(formula,l,mul(fr(BigInt(-mu[b]),BigInt(phi[b])),v));
+  if(!same(actual,formula))throw Error("center split");
+  for(let r=3;r*b<=2*X;r+=2){let n=r*b;if(n<=X)continue;rows++;let actualR=new Map(),expectR=new Map();for(let d of ds)if(r%d===0){let k=d*b;for(let l of fac(k))if(l>V&&k/l>Y)push(actualR,l,fr(BigInt(-mu[k])))}
+   let rf=fac(r),isPower=rf.every(l=>l===rf[0])&&rf[0]>V;
+   if(isPower)push(expectR,rf[0],fr(BigInt(mu[b])));
+   if(!same(actualR,expectR))throw Error("extended cancellation");
+   if(prime(n+2)){realPrimeRows++;if(isPower){if(rf.length>1)powerRows++;if(mu[b]>0)positive++;else negative++;let key=mu[b]>0?"positive":"negative";if(!witness[key])witness[key]={b,f,r,n,p:n+2,sign:mu[b]}}}
+  }
+ }
+ return {rational:{extraCost:Number(costN)/Number(costD),extraCostExact:costN.toString()+"/"+costD.toString(),groupLower:Number(lowerN)/Number(lowerD),groupLowerExact:lowerN.toString()+"/"+lowerD.toString()},finite:{X,Y,V,coreLower:"X/10",groups,moduli,rows,realPrimeRows,positive,negative,powerRows,witness}};
+}
+console.log(JSON.stringify({...audit(),extension:extensionAudit()},null,2));
