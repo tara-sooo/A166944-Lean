@@ -32,7 +32,7 @@ function roundFive(){
  const rows=[],examples={pairSkip:null,pairVisit:null,primeSkip:null,smallSkip:null,coveredAllSkipped:null,bothOrientations:null,largestCoveredSkip:null,pairSmallSkip:null,pairPlusAllSkipped:null,pairAllSkipped:null},byOwner={},recheck=[];
  for(let X of [100000,1000000,3000000])for(let exponent of [.345,.4]){
   let w=Math.floor(X**exponent),row={X,w,exponent,roots:0,events:0,zero:0,fullyCovered:0,coveredEvents:0,totalGain:0,marks:0,visit:0,skip:0,pairVisit:0,pairSkip:0,primeVisit:0,primeSkip:0,plusVisit:0,plusSkip:0,minusVisit:0,minusSkip:0,selfPlus:0,selfMinus:0,plusSkippedBy3:0,ownerCoprime:0,smallOwner:0,tickChecks:0,coveredPathsWithMarks:0,coveredAllSkipped:0,intervalIdentityChecks:0,thresholdSettings:0,shallowChecks:0,ownerLabels:0};
-  let owners=new Set();row.ownerTripleGroups=0;row.ownerTriplePoints=0;row.ownerTripleCapacity=0;row.actualPlusSkipped=0;row.actualPlusSkippedSmall=0;row.ownerSupportPair=0;row.ownerSupportPrime=0;row.maxOffsetsPerLabel=0;row.coveredPlusAllSkipped=0;row.pairSmallOwner=0;row.maxFullPathEvents=0;row.truncatedCoveredPaths=0;
+  let owners=new Set();row.collapsedResidueGroups=0;row.collapsedResiduePoints=0;row.competingWitness=0;row.competingSlowExcluded=0;row.ownerTripleGroups=0;row.ownerTriplePoints=0;row.ownerTripleCapacity=0;row.actualPlusSkipped=0;row.actualPlusSkippedSmall=0;row.ownerSupportPair=0;row.ownerSupportPrime=0;row.maxOffsetsPerLabel=0;row.coveredPlusAllSkipped=0;row.pairSmallOwner=0;row.maxFullPathEvents=0;row.truncatedCoveredPaths=0;
   for(let A=6*Math.ceil(X/6);A<=2*X;A+=6){
    let p=m(A);if(!(p>w&&p*p<=A+1))continue;
    let e0=event(A,3-A/2,p);ok(e0&&e0.q===p,"first canonical");let a=e0.b,t=e0.at,ev=[],found=[],allCovered=true,visitedGain=0,gain=0,actualEvents=0;
@@ -80,7 +80,7 @@ function roundFive(){
     if(plus.some(f=>f.kind==="pair")&&plus.every(f=>!f.visit)&&!examples.pairPlusAllSkipped)examples.pairPlusAllSkipped=snap();
     if(found.some(f=>f.kind==="pair"&&f.e===1)&&found.every(f=>!f.visit)&&!examples.pairAllSkipped)examples.pairAllSkipped=snap();
     let pairSmall=plusSkipped.filter(f=>f.kind==="pair"&&f.owner<=7);row.pairSmallOwner+=pairSmall.length;if(pairSmall.length&&!examples.pairSmallSkip)examples.pairSmallSkip=snap();
-    let groups=new Map(),offsets=new Map(),pairSupport=new Set(),primeSupport=new Set();
+    let groups=new Map(),collapsed=new Map(),offsets=new Map(),pairSupport=new Set(),primeSupport=new Set();
     for(let f of plusSkipped){
      let {u,q,owner:ell,ownerSide:s,d,x,kind}=f;
      ok(ell!==u&&(kind!=="pair"||ell!==q),"distinct owner primes");
@@ -88,9 +88,19 @@ function roundFive(){
      if(kind==="pair"){ok(mod(x+1,q)===0,"pair side congruence");pairSupport.add(q+","+u)}else primeSupport.add(String(u));
      let key=[kind,u,q||0,ell,s,d].join(","),M=6*u*ell*(q||1),a=mod(x,M),g=groups.get(key)||{M,a,points:[]};
      ok(g.M===M&&g.a===a,"CRT residue");g.points.push(x);groups.set(key,g);
+     let j=mod(x,2*ell);ok(j>=2&&j<=ell-3&&j%2===0,"collapsed owner residue");
+     let dp=ell-1-j,dm=ell+1-j;ok(d===(s===1?dp:dm),"two possible signed offsets");
+     let ck=[kind,u,q||0,ell,j].join(","),cg=collapsed.get(ck)||{M,a,points:[]};ok(cg.a===a&&cg.M===M,"collapsed CRT");cg.points.push(x);collapsed.set(ck,cg);
+     if(mod(d,u)===0||mod(d+2,u)===0){
+      let us=mod(d,u)===0?-1:1,ut=f.ownerT+1+mod((us===1?0:u+2)-f.ownerT-1,2*u);
+      ok(f.ownerAt<ut||(f.ownerAt===ut&&ell<u),"actual witness competitor");
+      row.competingWitness++;
+      if(ell-1>=8*u){ok(4*(f.ownerAt-f.ownerT)<=ell-1,"slow owner forbidden");row.competingSlowExcluded++}
+     }
      let base=[kind,u,q||0,ell].join(","),o=offsets.get(base)||new Set();o.add(s+","+d);offsets.set(base,o);
     }
     for(let {M,a,points} of groups.values()){let capacity=Math.floor((start-a)/M)-Math.floor((end-a)/M);ok(new Set(points).size===points.length&&points.length<=capacity,"exact raw owner CRT capacity");row.ownerTripleGroups++;row.ownerTriplePoints+=points.length;row.ownerTripleCapacity+=capacity;}
+    for(let {M,a,points} of collapsed.values()){let capacity=Math.floor((start-a)/M)-Math.floor((end-a)/M);ok(new Set(points).size===points.length&&points.length<=capacity,"collapsed exact CRT capacity");row.collapsedResidueGroups++;row.collapsedResiduePoints+=points.length}
     row.ownerSupportPair+=pairSupport.size;row.ownerSupportPrime+=primeSupport.size;for(let o of offsets.values())row.maxOffsetsPerLabel=Math.max(row.maxOffsetsPerLabel,o.size);
     if(found.length>=2&&found.every(f=>!f.visit)&&!examples.coveredAllSkipped)examples.coveredAllSkipped=snap();
     if(found.some(f=>f.e===1&&!f.visit)&&found.some(f=>f.e===-1&&!f.visit)&&!examples.bothOrientations)examples.bothOrientations=snap();
