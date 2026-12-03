@@ -1,0 +1,675 @@
+{
+  "sep": 301,
+  "totals": [
+    {
+      "base": 200004,
+      "h": 240,
+      "w": 121,
+      "windows": 48,
+      "captures": 353,
+      "loss": 1253,
+      "remaining": 26,
+      "atW": 140,
+      "atB": 105,
+      "trueAtW": 77,
+      "lateDeaths": 63,
+      "strict": 0,
+      "positive": 66,
+      "nonemptyStrict": 0
+    },
+    {
+      "base": 800004,
+      "h": 480,
+      "w": 241,
+      "windows": 48,
+      "captures": 697,
+      "loss": 2594,
+      "remaining": 21,
+      "atW": 254,
+      "atB": 188,
+      "trueAtW": 143,
+      "lateDeaths": 111,
+      "strict": 0,
+      "positive": 30,
+      "nonemptyStrict": 0
+    },
+    {
+      "base": 2000004,
+      "h": 720,
+      "w": 361,
+      "windows": 48,
+      "captures": 995,
+      "loss": 3980,
+      "remaining": 17,
+      "atW": 347,
+      "atB": 265,
+      "trueAtW": 201,
+      "lateDeaths": 146,
+      "strict": 0,
+      "positive": 4,
+      "nonemptyStrict": 0
+    },
+    {
+      "base": 5000004,
+      "h": 1200,
+      "w": 601,
+      "windows": 48,
+      "captures": 1558,
+      "loss": 6767,
+      "remaining": 27,
+      "atW": 441,
+      "atB": 311,
+      "trueAtW": 228,
+      "lateDeaths": 213,
+      "strict": 0,
+      "positive": 2,
+      "nonemptyStrict": 0
+    },
+    {
+      "base": 9000000,
+      "h": 1800,
+      "w": 901,
+      "windows": 48,
+      "captures": 2307,
+      "loss": 10256,
+      "remaining": 13,
+      "atW": 629,
+      "atB": 451,
+      "trueAtW": 347,
+      "lateDeaths": 282,
+      "strict": 0,
+      "positive": 0,
+      "nonemptyStrict": 0
+    }
+  ],
+  "checks": 5433,
+  "strict": 0,
+  "positives": 102,
+  "example": null,
+  "nonemptyExample": null,
+  "recordCount": 69010,
+  "firstRecords": [
+    {
+      "x": 6,
+      "p": 5,
+      "prior": 3,
+      "twin": true,
+      "first": {
+        "q": 5,
+        "s": -1,
+        "t": 7,
+        "tau": 7,
+        "k": 1,
+        "afterHeight": 16
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 12,
+      "p": 11,
+      "prior": 5,
+      "twin": true,
+      "first": {
+        "q": 11,
+        "s": -1,
+        "t": 13,
+        "tau": 16,
+        "k": 1,
+        "afterHeight": 28
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 18,
+      "p": 17,
+      "prior": 11,
+      "twin": true,
+      "first": {
+        "q": 17,
+        "s": -1,
+        "t": 19,
+        "tau": 25,
+        "k": 1,
+        "afterHeight": 40
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 30,
+      "p": 29,
+      "prior": 17,
+      "twin": true,
+      "first": {
+        "q": 29,
+        "s": -1,
+        "t": 31,
+        "tau": 43,
+        "k": 1,
+        "afterHeight": 64
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 42,
+      "p": 41,
+      "prior": 29,
+      "twin": true,
+      "first": {
+        "q": 41,
+        "s": -1,
+        "t": 43,
+        "tau": 61,
+        "k": 1,
+        "afterHeight": 88
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 60,
+      "p": 59,
+      "prior": 41,
+      "twin": true,
+      "first": {
+        "q": 59,
+        "s": -1,
+        "t": 61,
+        "tau": 88,
+        "k": 1,
+        "afterHeight": 124
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 72,
+      "p": 71,
+      "prior": 59,
+      "twin": true,
+      "first": {
+        "q": 71,
+        "s": -1,
+        "t": 73,
+        "tau": 106,
+        "k": 1,
+        "afterHeight": 148
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 102,
+      "p": 101,
+      "prior": 71,
+      "twin": true,
+      "first": {
+        "q": 101,
+        "s": -1,
+        "t": 103,
+        "tau": 151,
+        "k": 1,
+        "afterHeight": 208
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 108,
+      "p": 107,
+      "prior": 101,
+      "twin": true,
+      "first": {
+        "q": 107,
+        "s": -1,
+        "t": 109,
+        "tau": 160,
+        "k": 1,
+        "afterHeight": 220
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 138,
+      "p": 137,
+      "prior": 107,
+      "twin": true,
+      "first": {
+        "q": 137,
+        "s": -1,
+        "t": 139,
+        "tau": 205,
+        "k": 1,
+        "afterHeight": 280
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 150,
+      "p": 149,
+      "prior": 137,
+      "twin": true,
+      "first": {
+        "q": 149,
+        "s": -1,
+        "t": 151,
+        "tau": 223,
+        "k": 1,
+        "afterHeight": 304
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 180,
+      "p": 179,
+      "prior": 149,
+      "twin": true,
+      "first": {
+        "q": 179,
+        "s": -1,
+        "t": 181,
+        "tau": 268,
+        "k": 1,
+        "afterHeight": 364
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    }
+  ],
+  "lastRecords": [
+    {
+      "x": 11998032,
+      "p": 11998031,
+      "prior": 11997917,
+      "twin": true,
+      "first": {
+        "q": 11998031,
+        "s": -1,
+        "t": 11998033,
+        "tau": 17997046,
+        "k": 1,
+        "afterHeight": 23996068
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11998122,
+      "p": 11998121,
+      "prior": 11998031,
+      "twin": true,
+      "first": {
+        "q": 11998121,
+        "s": -1,
+        "t": 11998123,
+        "tau": 17997181,
+        "k": 1,
+        "afterHeight": 23996248
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11998740,
+      "p": 11998739,
+      "prior": 11998121,
+      "twin": true,
+      "first": {
+        "q": 11998739,
+        "s": -1,
+        "t": 11998741,
+        "tau": 17998108,
+        "k": 1,
+        "afterHeight": 23997484
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11998950,
+      "p": 11998949,
+      "prior": 11998739,
+      "twin": true,
+      "first": {
+        "q": 11998949,
+        "s": -1,
+        "t": 11998951,
+        "tau": 17998423,
+        "k": 1,
+        "afterHeight": 23997904
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999172,
+      "p": 11999171,
+      "prior": 11998949,
+      "twin": true,
+      "first": {
+        "q": 11999171,
+        "s": -1,
+        "t": 11999173,
+        "tau": 17998756,
+        "k": 1,
+        "afterHeight": 23998348
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999178,
+      "p": 11999177,
+      "prior": 11999171,
+      "twin": true,
+      "first": {
+        "q": 11999177,
+        "s": -1,
+        "t": 11999179,
+        "tau": 17998765,
+        "k": 1,
+        "afterHeight": 23998360
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999292,
+      "p": 11999291,
+      "prior": 11999177,
+      "twin": true,
+      "first": {
+        "q": 11999291,
+        "s": -1,
+        "t": 11999293,
+        "tau": 17998936,
+        "k": 1,
+        "afterHeight": 23998588
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999682,
+      "p": 11999681,
+      "prior": 11999291,
+      "twin": true,
+      "first": {
+        "q": 11999681,
+        "s": -1,
+        "t": 11999683,
+        "tau": 17999521,
+        "k": 1,
+        "afterHeight": 23999368
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999748,
+      "p": 11999747,
+      "prior": 11999681,
+      "twin": true,
+      "first": {
+        "q": 11999747,
+        "s": -1,
+        "t": 11999749,
+        "tau": 17999620,
+        "k": 1,
+        "afterHeight": 23999500
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999790,
+      "p": 11999789,
+      "prior": 11999747,
+      "twin": true,
+      "first": {
+        "q": 11999789,
+        "s": -1,
+        "t": 11999791,
+        "tau": 17999683,
+        "k": 1,
+        "afterHeight": 23999584
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999928,
+      "p": 11999927,
+      "prior": 11999789,
+      "twin": true,
+      "first": {
+        "q": 11999927,
+        "s": -1,
+        "t": 11999929,
+        "tau": 17999890,
+        "k": 1,
+        "afterHeight": 23999860
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    },
+    {
+      "x": 11999988,
+      "p": 11999987,
+      "prior": 11999927,
+      "twin": true,
+      "first": {
+        "q": 11999987,
+        "s": -1,
+        "t": 11999989,
+        "tau": 17999980,
+        "k": 1,
+        "afterHeight": 23999980
+      },
+      "events": 2,
+      "lowerCapEvents": 2
+    }
+  ],
+  "recNonTwin": 0,
+  "clockFormulaChecks": 69009,
+  "control": {
+    "sources": 1190,
+    "nonTwin": 1190,
+    "positiveTerminal": 1190,
+    "zero": 0,
+    "formula": 1190,
+    "examples": [
+      {
+        "x": 100002,
+        "p": 11,
+        "terminal": 99990,
+        "first": {
+          "q": 11,
+          "s": -1,
+          "t": -49993,
+          "tau": 5,
+          "k": 9091,
+          "afterHeight": 6
+        }
+      },
+      {
+        "x": 106008,
+        "p": 11,
+        "terminal": 105990,
+        "first": {
+          "q": 11,
+          "s": -1,
+          "t": -52985,
+          "tau": 16,
+          "k": 9637,
+          "afterHeight": 28
+        }
+      },
+      {
+        "x": 118020,
+        "p": 11,
+        "terminal": 118008,
+        "first": {
+          "q": 11,
+          "s": -1,
+          "t": -58991,
+          "tau": 16,
+          "k": 10729,
+          "afterHeight": 28
+        }
+      }
+    ]
+  },
+  "fake": [
+    {
+      "w": 31,
+      "base": 41994,
+      "width": 16,
+      "points": 12,
+      "eligible": 35,
+      "primeFake": 7,
+      "smallerMarked": 0,
+      "greater": 7,
+      "examples": [
+        {
+          "x": 42000,
+          "n": 41999,
+          "q": 73,
+          "r": 653,
+          "y": 47670,
+          "slack": 5670
+        },
+        {
+          "x": 42000,
+          "n": 42001,
+          "q": 73,
+          "r": 607,
+          "y": 44310,
+          "slack": 2310
+        },
+        {
+          "x": 42000,
+          "n": 42001,
+          "q": 89,
+          "r": 479,
+          "y": 42630,
+          "slack": 630
+        }
+      ]
+    },
+    {
+      "w": 61,
+      "base": 342390,
+      "width": 27,
+      "points": 12,
+      "eligible": 244,
+      "primeFake": 148,
+      "smallerMarked": 7,
+      "greater": 141,
+      "examples": [
+        {
+          "x": 342450,
+          "n": 342449,
+          "q": 127,
+          "r": 2837,
+          "y": 360300,
+          "slack": 17850
+        },
+        {
+          "x": 342450,
+          "n": 342451,
+          "q": 127,
+          "r": 2713,
+          "y": 344550,
+          "slack": 2100
+        },
+        {
+          "x": 342450,
+          "n": 342449,
+          "q": 131,
+          "r": 2659,
+          "y": 348330,
+          "slack": 5880
+        }
+      ]
+    },
+    {
+      "w": 101,
+      "base": 1634538,
+      "width": 41,
+      "points": 12,
+      "eligible": 380,
+      "primeFake": 259,
+      "smallerMarked": 64,
+      "greater": 195,
+      "examples": [
+        {
+          "x": 1634640,
+          "n": 1634639,
+          "q": 211,
+          "r": 8609,
+          "y": 1816500,
+          "slack": 181860
+        },
+        {
+          "x": 1634640,
+          "n": 1634641,
+          "q": 211,
+          "r": 8191,
+          "y": 1728300,
+          "slack": 93660
+        },
+        {
+          "x": 1634640,
+          "n": 1634639,
+          "q": 223,
+          "r": 7673,
+          "y": 1711080,
+          "slack": 76440
+        }
+      ]
+    },
+    {
+      "w": 151,
+      "base": 5686278,
+      "width": 56,
+      "points": 12,
+      "eligible": 600,
+      "primeFake": 533,
+      "smallerMarked": 113,
+      "greater": 420,
+      "examples": [
+        {
+          "x": 5686392,
+          "n": 5686391,
+          "q": 307,
+          "r": 19463,
+          "y": 5975142,
+          "slack": 288750
+        },
+        {
+          "x": 5686392,
+          "n": 5686393,
+          "q": 307,
+          "r": 18859,
+          "y": 5789712,
+          "slack": 103320
+        },
+        {
+          "x": 5686392,
+          "n": 5686391,
+          "q": 311,
+          "r": 18451,
+          "y": 5738262,
+          "slack": 51870
+        }
+      ]
+    }
+  ]
+}
