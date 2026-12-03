@@ -12,6 +12,7 @@ function roundFour(){
   if(events.length){let e0=events.at(-1);assert(k*q===e0.q*(e0.k-1)+1+s-e0.s,"H");if(q===e0.q)assert(q===3&&e0.s===-1&&s===1&&tau===1,"adjacent repeated label")}
   events.push({a,t,q,s,k,tau,at,H,Hnext,slow});a=nextA;t=at;
  }return {A,p,terminal:a,events}}
+ let packing={paths:0,groups:0,relays:0,spaceChecks:0,clockChecks:0,lowBlocks:0,positivePairGain:0,maxPairGain:0,maxDistinctKeys:0,thresholds:{3:0,5:0,7:0}};
  let scan={sources:0,events:0,suffixEvents:0,adjacentChecks:0,highSlow:0,highSlowAdjacent:0,highSlowGain:0,suffixGain:0,maxHighRun:0,maxHighRunExample:null,maxSuffixRatio:0,maxSuffixRatioExample:null,lowRelayChecks:0,repeatedLabels:0,shortRepeat:0,localScaleNonTwinZero:0,tickChecks:0};
  // Controls only: not records. Scan all composite-centred canonical starts in
  // p^2<=A+1 and A<=p^(16/5), p>=11, up to N.
@@ -21,9 +22,50 @@ function roundFour(){
   for(let i=0;i<e.length;i++){let a=e[i];if(i)sg+=a.q-1;
    if(i&&a.q>=Q&&a.slow){hg+=a.q-1;scan.highSlow++;if(i>1&&e[i-1].q>=Q&&e[i-1].slow)scan.highSlowAdjacent++}
    if(a.q>=Q&&a.slow){if(!run)runStart=i;run++;if(run>scan.maxHighRun){scan.maxHighRun=run;scan.maxHighRunExample={A,p,Q,terminal:z.terminal,start:runStart,events:e.slice(runStart,i+1)}}}else run=0;
-   if(a.q>=Q){if(last>=0){let relay=e.slice(last+1,i);if(relay.every(v=>v.q<=7)){let g=relay.reduce((s,v)=>s+v.q-1,0),b=e[last];scan.lowRelayChecks++;assert(a.k*a.q===b.q*(b.k-1)+1+a.s-b.s-g,"relay H");if(a.q===b.q){scan.repeatedLabels++;assert(g>=a.q-3,"same-label spacing");if(g<a.q-3)scan.shortRepeat++}}}last=i}
+   if(a.q>=Q){if(last>=0){let relay=e.slice(last+1,i);if(relay.every(v=>v.q<=7)){let g=relay.reduce((s,v)=>s+v.q-1,0),b=e[last];scan.lowRelayChecks++;assert(a.k*a.q===b.q*(b.k-1)+1+a.s-b.s-g,"relay H");if(a.q===b.q){scan.repeatedLabels++;assert(g>=a.q-1,"same-label spacing");if(g<a.q-1)scan.shortRepeat++}}}last=i}
   }
-  scan.suffixGain+=sg;scan.highSlowGain+=hg;if(sg&&hg/sg>scan.maxSuffixRatio){scan.maxSuffixRatio=hg/sg;scan.maxSuffixRatioExample={A,p,Q,terminal:z.terminal,events:e}}
+  scan.suffixGain+=sg;scan.highSlowGain+=hg;
+  // Actual suffix packing: no abstract label word or hypothetical gate.
+  for(let z0 of [3,5,7]){
+   let B=z0===3?4:z0===5?28:208;if(B>=Q-1)continue;
+   let ev=e.slice(1),D=ev.reduce((s,v)=>s+v.q-1,0),L=0,mid=0,hi=0,block=0,lowWait=0,prev=null,breakGain=0,pairGain=0,groups=new Map();
+   for(let v of ev){
+    if(v.q<=z0){L+=v.q-1;block+=v.q-1;lowWait+=v.tau;assert(block<=B,"conductor bound");continue}
+    if(block)packing.lowBlocks++;
+    if(v.q<Q)mid++;else{
+     hi++;
+     if(v.slow){
+      if(!prev||prev.q<Q)breakGain+=v.q-1;
+      else{
+       assert(prev.q!==v.q,"no repeat below conductor threshold");
+       assert(v.k*v.q===prev.q*(prev.k-1)+1+v.s-prev.s-block,"physical relay equation");
+       assert(v.H===prev.Hnext+2*lowWait-block&&lowWait<=3*block,"height transfer across actual relay");
+       const rho=v.s===1?(v.k-1)*v.q:(v.k+1)*v.q+6;
+       let tau0=1+mod((rho-v.H+v.q-1)/2-1,2*v.q);
+       assert(tau0===v.tau,"exact selected gate with inherited height");
+       let key=[prev.q,prev.s,v.q,v.s].join(","),a=groups.get(key)||{q:prev.q,r:v.q,sites:[],g:[]};a.sites.push(prev.a);a.g.push(block);groups.set(key,a);pairGain+=v.q-1;packing.relays++;packing.clockChecks++;
+      }
+     }
+    }
+    prev=v;block=0;lowWait=0;
+   }
+   if(block)packing.lowBlocks++;
+   assert(L<=B*(1+mid+hi)&&L<=B*(1+mid+D/(Q-1)),"whole low budget");
+   assert(hg===breakGain+pairGain&&breakGain<=(p-1)*(1+mid),"slow partition");
+   let C1=0,C2=0,G=0,actual=0;
+   for(let {q,r,sites,g} of groups.values()){
+    let span=Math.max(...sites)-Math.min(...sites),c=1+Math.floor(span/(2*q*r)),occ=new Map(),sum=g.reduce((s,v)=>s+v,0);
+    for(let v of g)occ.set(v,(occ.get(v)||0)+1);
+    assert([...occ.values()].every(n=>n<=c),"CRT capacity");packing.spaceChecks+=g.length;
+    let lower=g.reduce((s,_,i)=>s+2*Math.floor(i/c),0);
+    assert(sum>=lower&&c*(g.length+sum)>=g.length*g.length,"convex packing");
+    C1+=(r-1)*c;C2+=(r-1)**2*c;G+=sum;actual+=(r-1)*g.length;
+   }
+   assert(G<=L&&actual===pairGain,"no double count");
+   assert(BigInt(Math.max(0,pairGain-C1))**2n<=BigInt(C2)*BigInt(L),"weighted slow packing bound");
+   packing.paths++;packing.thresholds[z0]++;packing.groups+=groups.size;if(pairGain)packing.positivePairGain++;packing.maxPairGain=Math.max(packing.maxPairGain,pairGain);packing.maxDistinctKeys=Math.max(packing.maxDistinctKeys,groups.size);
+  }
+  if(sg&&hg/sg>scan.maxSuffixRatio){scan.maxSuffixRatio=hg/sg;scan.maxSuffixRatioExample={A,p,Q,terminal:z.terminal,events:e}}
   if(scan.tickChecks<1000){let a=A,t=3-A/2,i=0;while(a&&i<e.length){let allowed=labels(a,p),q=0,s=0;do{t++;let side=t%2===0?1:-1;for(let v of allowed)if(v.s===side&&mod(side===1?t:t-2,v.q)===0&&(!q||v.q<q)){q=v.q;s=side}}while(!q);assert(q===e[i].q&&s===e[i].s&&t===e[i].at,"tick independent");a-=q-1;i++}assert(a===z.terminal&&!labels(a,p).length||a===0,"tick terminal");scan.tickChecks++}
  }
  // Construct all-slow legal finite chains using CRT, testing exact q-eligibility
@@ -63,6 +105,6 @@ function roundFour(){
   return {k,p,labels:qs,displacement:D.at(-1),allSlow:true,marks,sourceBits:A.toString(2).length,conductorBits:M.toString(2).length,source:A.toString(),terminal:x.toString(),events}
  }
  let chains=[];for(let k of [2,4,6,8,10])chains.push(crtChain(k));
- return {N,scan,chains}
+ return {N,scan,packing,chains}
 }
 console.log(JSON.stringify(roundFour(),null,2));
