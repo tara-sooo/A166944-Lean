@@ -1,0 +1,20 @@
+// Node.js, no dependencies. node round-three-audit.mjs
+function audit(){
+  const assert=(b,s)=>{if(!b)throw Error(s)},L=Math.log;
+  function sieve(N){const sp=new Int32Array(N+1),mu=new Int8Array(N+1),om=new Uint8Array(N+1);mu[1]=1;for(let p=2;p<=N;p++)if(!sp[p])for(let n=p;n<=N;n+=p)if(!sp[n])sp[n]=p;for(let n=2;n<=N;n++){let p=sp[n],k=n/p;mu[n]=k%p? -mu[k]:0;om[n]=om[k]+1}return {sp,mu,om}}
+  function factors(n,sp){let a=[];while(n>1){let p=sp[n];a.push(p);while(n%p===0)n/=p;}return a}
+  function divisors(n,sp){let a=[1];for(let p of factors(n,sp)){let k=n,e=0;while(k%p===0){e++;k/=p}let len=a.length,pp=1;for(let j=1;j<=e;j++){pp*=p;for(let i=0;i<len;i++)a.push(a[i]*pp)}}return a}
+  function root(X,a,b){let l=0,r=X+1,A=BigInt(X)**BigInt(a);while(r-l>1){let m=(l+r)>>1;if(BigInt(m)**BigInt(b)<=A)l=m;else r=m}return l}
+  function wt(n,z,sp,mu,om){return mu[n]&&sp[n]>z?(om[n]===2?1:om[n]===1||om[n]===3?-3:0):0}
+  function A(n,D,sp,mu){if(!mu[n])return 0;let a=0;for(let d of divisors(n,sp))if(d<=D)a+=mu[d]*L(D/d);return a}
+  function IIexp(n,Y,Z,sp,mu){let f=factors(n,sp),ex=f.map(()=>0);for(let d of divisors(n,sp))if(d>Y&&mu[d])for(let i=0;i<f.length;i++){let p=f[i],c=p;while(c<=n/d&&(n/d)%c===0){if(c>Z)ex[i]+=mu[d];c*=p;}}return {f,ex}}
+  const S=1.320323631693739,rows=[];let pointwise=0;
+  for(const X of [2**16,2**18,2**20]){let {sp,mu,om}=sieve(2*X+2),z=root(X,3,11),D=root(X,1,4),Y=root(X,2,25),Z=root(X,1,25),a=root(X,3,25),b=root(X,1,5),c=root(X,1,4),scale=S*X/L(X);let row={X,z,D,Y,Z,a,b,c,types:[0,0,0],M2:0,Aw:0,Rw:0,Rsmall:0,Rband:0,Rrest:0,bandM2:0,bandWeighted:0,bandII:0,bandCounts:[0,0,0],lowCuts:[3,5,7,11,19,31].filter(y=>y<D).map(y=>({y,R:0,count:0})),Nw2:0};
+    for(let n=X+1;n<=2*X;n++){let w2=wt(n+2,z,sp,mu,om);if(!w2)continue;let w=w2/2,q=sp[n],p=sp[n]===n;row.Nw2+=w2;if(p){row.types[om[n+2]-1]++;row.M2+=w2}let ad=A(n,D,sp,mu),r=ad-(p?L(n):0);row.Aw+=w*ad;row.Rw+=w*r;if(q<=a)row.Rsmall+=w*r;else if(q<=b)row.Rband+=w*r;else row.Rrest+=w*r;for(let o of row.lowCuts)if(q<=o.y){o.R+=w*r;o.count++}if(mu[n]&&q>a&&q<=b&&q>Y){assert(!p,"band composite");let {f,ex}=IIexp(n,Y,Z,sp,mu);assert(ex.every(e=>e===-1),"II exact prime-log exponent");pointwise++;row.bandM2+=w2;row.bandCounts[om[n+2]-1]++;row.bandWeighted+=w*L(n);row.bandII+=w*ex.reduce((s,e,i)=>s+e*L(f[i]),0)}}
+    assert(Math.abs(row.Rw-row.Rsmall-row.Rband-row.Rrest)<1e-7*X,"R partition");assert(Math.abs(row.bandII+row.bandWeighted)<1e-7*X,"band II sign");row.normalized={M:row.M2/2/(S*X/L(X)**2),Aw:row.Aw/scale,Rw:row.Rw/scale,Rsmall:row.Rsmall/scale,Rband:row.Rband/scale,Rrest:row.Rrest/scale,bandII:row.bandII/scale};rows.push(row)}
+  const X=4096,H=512,{sp,mu,om}=sieve(2*X+2),z=root(X,3,11),den=16*H,num=45,gcd=(a,b)=>b?gcd(b,a%b):a,sg=n=>om[n]%2?-1:1;let actual=0,hybrid=0,removed=0,plus=0,na=0,nb=0,modelT=0,prod=0,loss=0,tc=0;for(let lo=X;lo<2*X;lo+=H){let aa=[],bb=[];for(let n=lo+1;n<=lo+H;n++){let m=n+2,w2=wt(m,z,sp,mu,om);if(sp[n]===n&&sp[m]===m)tc++;if(mu[n]&&sp[n]>5&&sp[n]<=19){if(w2){actual+=w2*den;na++;removed++}aa.push(n)}if(w2)bb.push(m)}let A=aa.length,C=aa.reduce((s,n)=>s+sg(n),0),B=bb.reduce((s,m)=>s+wt(m,z,sp,mu,om),0),D=bb.reduce((s,m)=>s+sg(m)*wt(m,z,sp,mu,om),0);let part=0,drop=0;for(let n of aa)for(let m of bb)if(sg(n)!==sg(m)){let w=wt(m,z,sp,mu,om)*num;if(gcd(n,m)>1){drop+=w;continue}part+=w;nb++;if(sp[n]===n&&sp[m]===m)modelT++;}assert(2*(part+drop)===num*(A*B-C*D),"hybrid signed formula");hybrid+=part;prod+=num*(A*B-C*D);loss+=drop;}
+  assert(modelT===0,"model T zero");assert(2*(hybrid+loss)===prod,"hybrid aggregate");
+  const q=400,lp={den:q,T:0,B2:33,B3:95,A:128,M2:33-3*95,M: (33-3*95)/(2*q)};assert(lp.T+lp.B2+lp.B3===lp.A&&lp.M===-.315,"rational LP");assert(95*605<144*400,"B3 lower bound for upper coefficient");assert(128*25===8*400,"A .32");assert(33*400>0,"Chen");
+  return {pointwise,rows,hybrid:{X,H,z,den,num,actualSigned2Numerator:actual,hybridSigned2Numerator:hybrid,actualCount:na,hybridAtoms:nb,gcdRemovedSigned2Numerator:loss,actualTwinCount:tc,modelTwinCount:modelT},lp};
+}
+console.log(JSON.stringify(audit(),null,2));
