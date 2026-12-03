@@ -1,0 +1,207 @@
+{
+  "constants": {
+    "J2_lower": "316/375",
+    "J3_upper": "5/162",
+    "gain_lower": "7874281/49207500",
+    "cost_upper": "7840/54027",
+    "new_margin": "33310747927/32821402500",
+    "new_margin_decimal": 1.0149093393251554,
+    "U1_caps": [
+      "1/72",
+      "1/360",
+      "1/15",
+      "13/10800",
+      "2/405",
+      "1/75600"
+    ],
+    "short_cut_margin": "627683301435314674448625802309/2724937497547001856000000000000"
+  },
+  "finite": [
+    {
+      "X": 16384,
+      "Y": 6,
+      "V": 5,
+      "groups": 372,
+      "moduli": 815,
+      "two_factor_cores": 372,
+      "three_factor_cores": 0,
+      "prime_neighbor_cancellations": 119,
+      "example": {
+        "k": 5497,
+        "factors": {
+          "23": 1,
+          "239": 1
+        },
+        "n": 16491,
+        "prime": 16493,
+        "moduli": [
+          5497,
+          16491
+        ]
+      },
+      "squarefree_checks": 13278,
+      "prime_moduli": 3511,
+      "twins_excluded_from_typeII": 215,
+      "terminal_cell": 120
+    },
+    {
+      "X": 65536,
+      "Y": 9,
+      "V": 5,
+      "groups": 1445,
+      "moduli": 3168,
+      "two_factor_cores": 1441,
+      "three_factor_cores": 4,
+      "prime_neighbor_cancellations": 379,
+      "example": {
+        "k": 21877,
+        "factors": {
+          "131": 1,
+          "167": 1
+        },
+        "n": 65631,
+        "prime": 65633,
+        "moduli": [
+          21877,
+          65631
+        ]
+      },
+      "squarefree_checks": 53122,
+      "prime_moduli": 12250,
+      "twins_excluded_from_typeII": 666,
+      "terminal_cell": 538
+    },
+    {
+      "X": 262144,
+      "Y": 12,
+      "V": 5,
+      "groups": 5232,
+      "moduli": 11468,
+      "two_factor_cores": 5213,
+      "three_factor_cores": 19,
+      "prime_neighbor_cancellations": 1210,
+      "example": {
+        "k": 87391,
+        "factors": {
+          "281": 1,
+          "311": 1
+        },
+        "n": 436955,
+        "prime": 436957,
+        "moduli": [
+          87391,
+          436955
+        ]
+      },
+      "squarefree_checks": 212487,
+      "prime_moduli": 43389,
+      "twins_excluded_from_typeII": 2071,
+      "terminal_cell": 1276
+    }
+  ],
+  "general": {
+    "table": [
+      [
+        "1",
+        "3/2",
+        "0"
+      ],
+      [
+        "3/2",
+        "5/2",
+        "1/2"
+      ],
+      [
+        "5/2",
+        "3",
+        "1/4"
+      ],
+      [
+        "3",
+        "7/2",
+        "3/4"
+      ],
+      [
+        "7/2",
+        "9/2",
+        "7/12"
+      ],
+      [
+        "9/2",
+        "5",
+        "1/12"
+      ],
+      [
+        "5",
+        "11/2",
+        "1/3"
+      ],
+      [
+        "11/2",
+        "13/2",
+        "7/30"
+      ],
+      [
+        "13/2",
+        "7",
+        "3/20"
+      ],
+      [
+        "7",
+        "15/2",
+        "19/60"
+      ],
+      [
+        "15/2",
+        "17/2",
+        "23/120"
+      ],
+      [
+        "17/2",
+        "9",
+        "31/240"
+      ],
+      [
+        "9",
+        "19/2",
+        "31/240"
+      ],
+      [
+        "19/2",
+        "10",
+        "53/720"
+      ]
+    ],
+    "integral_lower": "626927818997/881599118400",
+    "gain_lower": "10306066416491683/26778573221400000",
+    "gain_decimal": 0.3848624171005357,
+    "new_margin": "763570801047508709/615907184092200000",
+    "new_margin_decimal": 1.2397497882297859,
+    "finite": [
+      {
+        "X": 16384,
+        "Y": 6,
+        "V": 19,
+        "groups": 509,
+        "moduli": 1354,
+        "prime_neighbor_cancellations": 182
+      },
+      {
+        "X": 65536,
+        "Y": 9,
+        "V": 19,
+        "groups": 2341,
+        "moduli": 6384,
+        "prime_neighbor_cancellations": 757
+      },
+      {
+        "X": 262144,
+        "Y": 12,
+        "V": 19,
+        "groups": 8516,
+        "moduli": 23286,
+        "prime_neighbor_cancellations": 2413
+      }
+    ]
+  }
+}
