@@ -94,6 +94,22 @@
     "localScaleNonTwinZero": 0,
     "tickChecks": 1000
   },
+  "packing": {
+    "paths": 185171,
+    "groups": 2483,
+    "relays": 2483,
+    "spaceChecks": 2483,
+    "clockChecks": 2483,
+    "lowBlocks": 1150677,
+    "positivePairGain": 2378,
+    "maxPairGain": 1950,
+    "maxDistinctKeys": 3,
+    "thresholds": {
+      "3": 78902,
+      "5": 77278,
+      "7": 28991
+    }
+  },
   "chains": [
     {
       "k": 2,
