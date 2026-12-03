@@ -1,0 +1,89 @@
+{
+  "certificates": {
+    "gap_upper": "45/272",
+    "hard_threshold_lower": "1261863780528777229/3098250000000000000",
+    "marked_threshold_lower": "2475271014528501/4250000000000000",
+    "physical_difference_lower": "21554939/2000000000",
+    "rough_supply_lower": "878982347/2000000000",
+    "triple_integral_upper": "589481343/5000000000",
+    "triple_upper_inherited": "63035528557147/250000000000000",
+    "unmarked_four_upper": "25/186624",
+    "unmarked_three_upper": "7/40"
+  },
+  "clock": {
+    "events": 1837,
+    "paths": 598,
+    "relays": 1239,
+    "repeated_3": 17
+  },
+  "marked_identity": [
+    {
+      "X": 4096,
+      "excluded_nonpositive": 47,
+      "gap": 0,
+      "hard": 0,
+      "one_mark": 222,
+      "rough_three": 7,
+      "rough_twin": 70,
+      "rough_two": 63,
+      "rows": 464,
+      "squareful": 116
+    },
+    {
+      "X": 20736,
+      "excluded_nonpositive": 218,
+      "gap": 68,
+      "hard": 18,
+      "one_mark": 948,
+      "rough_three": 17,
+      "rough_twin": 253,
+      "rough_two": 236,
+      "rows": 2003,
+      "squareful": 494
+    },
+    {
+      "X": 65536,
+      "excluded_nonpositive": 848,
+      "gap": 96,
+      "hard": 121,
+      "one_mark": 2534,
+      "rough_three": 36,
+      "rough_twin": 666,
+      "rough_two": 601,
+      "rows": 5709,
+      "squareful": 1442
+    }
+  ],
+  "physical_switch": [
+    {
+      "X": 4096,
+      "opposite_types": {
+        "1": 37,
+        "2": 38,
+        "3": 1,
+        "squareful": 2
+      },
+      "switched": 78
+    },
+    {
+      "X": 20736,
+      "opposite_types": {
+        "1": 149,
+        "2": 130,
+        "3": 6,
+        "squareful": 3
+      },
+      "switched": 288
+    },
+    {
+      "X": 65536,
+      "opposite_types": {
+        "1": 396,
+        "2": 351,
+        "3": 40,
+        "squareful": 11
+      },
+      "switched": 798
+    }
+  ]
+}
