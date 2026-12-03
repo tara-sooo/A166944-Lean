@@ -1,0 +1,19 @@
+{
+  "X": 4096,
+  "H": 512,
+  "y": 5,
+  "b": 19,
+  "z": 9,
+  "den": 8192,
+  "num": 45,
+  "actualTwin": 70,
+  "actualCount": 114,
+  "modelCount": 19445,
+  "modelCongCount": 2204,
+  "actualSigned2Numerator": -1064960,
+  "actualCongSigned2Numerator": -1064960,
+  "modelSigned2Numerator": -2058075,
+  "modelCongSigned2Numerator": -216540,
+  "modelAbsCongNumerator": 257040,
+  "restoredBandTwinCount": 0
+}
