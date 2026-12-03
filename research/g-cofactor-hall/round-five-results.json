@@ -40,7 +40,19 @@
       "intervalIdentityChecks": 1405,
       "thresholdSettings": 2334,
       "shallowChecks": 2584,
-      "ownerLabels": 14
+      "ownerLabels": 14,
+      "ownerTripleGroups": 378,
+      "ownerTriplePoints": 378,
+      "ownerTripleCapacity": 378,
+      "actualPlusSkipped": 378,
+      "actualPlusSkippedSmall": 18,
+      "ownerSupportPair": 16,
+      "ownerSupportPrime": 339,
+      "maxOffsetsPerLabel": 2,
+      "coveredPlusAllSkipped": 119,
+      "pairSmallOwner": 1,
+      "maxFullPathEvents": 30,
+      "truncatedCoveredPaths": 0
     },
     {
       "X": 100000,
@@ -74,7 +86,19 @@
       "intervalIdentityChecks": 942,
       "thresholdSettings": 1341,
       "shallowChecks": 2270,
-      "ownerLabels": 23
+      "ownerLabels": 23,
+      "ownerTripleGroups": 335,
+      "ownerTriplePoints": 335,
+      "ownerTripleCapacity": 335,
+      "actualPlusSkipped": 335,
+      "actualPlusSkippedSmall": 7,
+      "ownerSupportPair": 0,
+      "ownerSupportPrime": 306,
+      "maxOffsetsPerLabel": 3,
+      "coveredPlusAllSkipped": 67,
+      "pairSmallOwner": 0,
+      "maxFullPathEvents": 31,
+      "truncatedCoveredPaths": 0
     },
     {
       "X": 1000000,
@@ -108,7 +132,19 @@
       "intervalIdentityChecks": 10299,
       "thresholdSettings": 13113,
       "shallowChecks": 13129,
-      "ownerLabels": 28
+      "ownerLabels": 28,
+      "ownerTripleGroups": 1765,
+      "ownerTriplePoints": 1765,
+      "ownerTripleCapacity": 1765,
+      "actualPlusSkipped": 1765,
+      "actualPlusSkippedSmall": 71,
+      "ownerSupportPair": 162,
+      "ownerSupportPrime": 1562,
+      "maxOffsetsPerLabel": 2,
+      "coveredPlusAllSkipped": 580,
+      "pairSmallOwner": 8,
+      "maxFullPathEvents": 34,
+      "truncatedCoveredPaths": 0
     },
     {
       "X": 1000000,
@@ -142,7 +178,19 @@
       "intervalIdentityChecks": 6429,
       "thresholdSettings": 6927,
       "shallowChecks": 8331,
-      "ownerLabels": 38
+      "ownerLabels": 38,
+      "ownerTripleGroups": 1239,
+      "ownerTriplePoints": 1239,
+      "ownerTripleCapacity": 1239,
+      "actualPlusSkipped": 1239,
+      "actualPlusSkippedSmall": 40,
+      "ownerSupportPair": 0,
+      "ownerSupportPrime": 1182,
+      "maxOffsetsPerLabel": 3,
+      "coveredPlusAllSkipped": 367,
+      "pairSmallOwner": 0,
+      "maxFullPathEvents": 37,
+      "truncatedCoveredPaths": 0
     },
     {
       "X": 3000000,
@@ -176,7 +224,19 @@
       "intervalIdentityChecks": 28061,
       "thresholdSettings": 34053,
       "shallowChecks": 35629,
-      "ownerLabels": 37
+      "ownerLabels": 37,
+      "ownerTripleGroups": 5012,
+      "ownerTriplePoints": 5012,
+      "ownerTripleCapacity": 5012,
+      "actualPlusSkipped": 5012,
+      "actualPlusSkippedSmall": 198,
+      "ownerSupportPair": 447,
+      "ownerSupportPrime": 4411,
+      "maxOffsetsPerLabel": 3,
+      "coveredPlusAllSkipped": 1630,
+      "pairSmallOwner": 24,
+      "maxFullPathEvents": 44,
+      "truncatedCoveredPaths": 0
     },
     {
       "X": 3000000,
@@ -210,7 +270,19 @@
       "intervalIdentityChecks": 17057,
       "thresholdSettings": 17076,
       "shallowChecks": 22383,
-      "ownerLabels": 52
+      "ownerLabels": 52,
+      "ownerTripleGroups": 3434,
+      "ownerTriplePoints": 3434,
+      "ownerTripleCapacity": 3434,
+      "actualPlusSkipped": 3434,
+      "actualPlusSkippedSmall": 120,
+      "ownerSupportPair": 0,
+      "ownerSupportPrime": 3292,
+      "maxOffsetsPerLabel": 3,
+      "coveredPlusAllSkipped": 955,
+      "pairSmallOwner": 0,
+      "maxFullPathEvents": 53,
+      "truncatedCoveredPaths": 0
     }
   ],
   "examples": {
@@ -1929,6 +2001,420 @@
           "s": 1,
           "at": -903054,
           "b": 1806318,
+          "tau": 1
+        }
+      ],
+      "eventsTruncated": false
+    },
+    "pairSmallSkip": {
+      "X": 100000,
+      "w": 53,
+      "A": 127332,
+      "p": 223,
+      "first": {
+        "a": 127332,
+        "t": -63663,
+        "q": 223,
+        "s": 1,
+        "at": -63332,
+        "b": 127110,
+        "tau": 331
+      },
+      "terminal": 127080,
+      "coverage": [
+        127080,
+        127110
+      ],
+      "gain": 30,
+      "marks": [
+        {
+          "x": 127104,
+          "kind": "prime",
+          "e": -1,
+          "u": 5,
+          "v": 25421,
+          "n": 127103,
+          "visit": false,
+          "d": 6,
+          "owner": 17,
+          "ownerSide": -1,
+          "ownerA": 127110,
+          "ownerB": 127094,
+          "ownerT": -63332,
+          "ownerAt": -63323
+        },
+        {
+          "x": 127092,
+          "kind": "pair",
+          "e": 1,
+          "u": 19,
+          "v": 6689,
+          "q": 73,
+          "r": 1741,
+          "visit": false,
+          "d": 2,
+          "owner": 5,
+          "ownerSide": 1,
+          "ownerA": 127094,
+          "ownerB": 127090,
+          "ownerT": -63323,
+          "ownerAt": -63320
+        }
+      ],
+      "events": [
+        {
+          "a": 127110,
+          "t": -63332,
+          "q": 17,
+          "s": -1,
+          "at": -63323,
+          "b": 127094,
+          "tau": 9
+        },
+        {
+          "a": 127094,
+          "t": -63323,
+          "q": 5,
+          "s": 1,
+          "at": -63320,
+          "b": 127090,
+          "tau": 3
+        },
+        {
+          "a": 127090,
+          "t": -63320,
+          "q": 3,
+          "s": -1,
+          "at": -63319,
+          "b": 127088,
+          "tau": 1
+        },
+        {
+          "a": 127088,
+          "t": -63319,
+          "q": 3,
+          "s": 1,
+          "at": -63318,
+          "b": 127086,
+          "tau": 1
+        },
+        {
+          "a": 127086,
+          "t": -63318,
+          "q": 5,
+          "s": -1,
+          "at": -63313,
+          "b": 127082,
+          "tau": 5
+        },
+        {
+          "a": 127082,
+          "t": -63313,
+          "q": 3,
+          "s": 1,
+          "at": -63312,
+          "b": 127080,
+          "tau": 1
+        }
+      ],
+      "eventsTruncated": false
+    },
+    "pairPlusAllSkipped": {
+      "X": 100000,
+      "w": 53,
+      "A": 101052,
+      "p": 139,
+      "first": {
+        "a": 101052,
+        "t": -50523,
+        "q": 139,
+        "s": 1,
+        "at": -50318,
+        "b": 100914,
+        "tau": 205
+      },
+      "terminal": 100830,
+      "coverage": [
+        100830,
+        100914
+      ],
+      "gain": 84,
+      "marks": [
+        {
+          "x": 100914,
+          "kind": "prime",
+          "e": -1,
+          "u": 5,
+          "v": 20183,
+          "n": 100913,
+          "visit": true,
+          "d": 0,
+          "owner": 5,
+          "ownerSide": 1,
+          "ownerA": 100914,
+          "ownerB": 100910,
+          "ownerT": -50318,
+          "ownerAt": -50310
+        },
+        {
+          "x": 100872,
+          "kind": "pair",
+          "e": 1,
+          "u": 19,
+          "v": 5309,
+          "q": 149,
+          "r": 677,
+          "visit": false,
+          "d": 36,
+          "owner": 47,
+          "ownerSide": 1,
+          "ownerA": 100908,
+          "ownerB": 100862,
+          "ownerT": -50304,
+          "ownerAt": -50290
+        },
+        {
+          "x": 100908,
+          "kind": "prime",
+          "e": -1,
+          "u": 19,
+          "v": 5311,
+          "n": 100907,
+          "visit": true,
+          "d": 0,
+          "owner": 47,
+          "ownerSide": 1,
+          "ownerA": 100908,
+          "ownerB": 100862,
+          "ownerT": -50304,
+          "ownerAt": -50290
+        },
+        {
+          "x": 100854,
+          "kind": "prime",
+          "e": -1,
+          "u": 5,
+          "v": 20171,
+          "n": 100853,
+          "visit": true,
+          "d": 0,
+          "owner": 5,
+          "ownerSide": 1,
+          "ownerA": 100854,
+          "ownerB": 100850,
+          "ownerT": -50286,
+          "ownerAt": -50280
+        },
+        {
+          "x": 100848,
+          "kind": "prime",
+          "e": -1,
+          "u": 7,
+          "v": 14407,
+          "n": 100847,
+          "visit": false,
+          "d": 2,
+          "owner": 7,
+          "ownerSide": -1,
+          "ownerA": 100850,
+          "ownerB": 100844,
+          "ownerT": -50280,
+          "ownerAt": -50279
+        }
+      ],
+      "events": [
+        {
+          "a": 100914,
+          "t": -50318,
+          "q": 5,
+          "s": 1,
+          "at": -50310,
+          "b": 100910,
+          "tau": 8
+        },
+        {
+          "a": 100910,
+          "t": -50310,
+          "q": 3,
+          "s": 1,
+          "at": -50304,
+          "b": 100908,
+          "tau": 6
+        },
+        {
+          "a": 100908,
+          "t": -50304,
+          "q": 47,
+          "s": 1,
+          "at": -50290,
+          "b": 100862,
+          "tau": 14
+        },
+        {
+          "a": 100862,
+          "t": -50290,
+          "q": 7,
+          "s": 1,
+          "at": -50288,
+          "b": 100856,
+          "tau": 2
+        },
+        {
+          "a": 100856,
+          "t": -50288,
+          "q": 3,
+          "s": 1,
+          "at": -50286,
+          "b": 100854,
+          "tau": 2
+        },
+        {
+          "a": 100854,
+          "t": -50286,
+          "q": 5,
+          "s": 1,
+          "at": -50280,
+          "b": 100850,
+          "tau": 6
+        },
+        {
+          "a": 100850,
+          "t": -50280,
+          "q": 7,
+          "s": -1,
+          "at": -50279,
+          "b": 100844,
+          "tau": 1
+        },
+        {
+          "a": 100844,
+          "t": -50279,
+          "q": 3,
+          "s": 1,
+          "at": -50274,
+          "b": 100842,
+          "tau": 5
+        },
+        {
+          "a": 100842,
+          "t": -50274,
+          "q": 13,
+          "s": -1,
+          "at": -50269,
+          "b": 100830,
+          "tau": 5
+        }
+      ],
+      "eventsTruncated": false
+    },
+    "pairAllSkipped": {
+      "X": 100000,
+      "w": 53,
+      "A": 127332,
+      "p": 223,
+      "first": {
+        "a": 127332,
+        "t": -63663,
+        "q": 223,
+        "s": 1,
+        "at": -63332,
+        "b": 127110,
+        "tau": 331
+      },
+      "terminal": 127080,
+      "coverage": [
+        127080,
+        127110
+      ],
+      "gain": 30,
+      "marks": [
+        {
+          "x": 127104,
+          "kind": "prime",
+          "e": -1,
+          "u": 5,
+          "v": 25421,
+          "n": 127103,
+          "visit": false,
+          "d": 6,
+          "owner": 17,
+          "ownerSide": -1,
+          "ownerA": 127110,
+          "ownerB": 127094,
+          "ownerT": -63332,
+          "ownerAt": -63323
+        },
+        {
+          "x": 127092,
+          "kind": "pair",
+          "e": 1,
+          "u": 19,
+          "v": 6689,
+          "q": 73,
+          "r": 1741,
+          "visit": false,
+          "d": 2,
+          "owner": 5,
+          "ownerSide": 1,
+          "ownerA": 127094,
+          "ownerB": 127090,
+          "ownerT": -63323,
+          "ownerAt": -63320
+        }
+      ],
+      "events": [
+        {
+          "a": 127110,
+          "t": -63332,
+          "q": 17,
+          "s": -1,
+          "at": -63323,
+          "b": 127094,
+          "tau": 9
+        },
+        {
+          "a": 127094,
+          "t": -63323,
+          "q": 5,
+          "s": 1,
+          "at": -63320,
+          "b": 127090,
+          "tau": 3
+        },
+        {
+          "a": 127090,
+          "t": -63320,
+          "q": 3,
+          "s": -1,
+          "at": -63319,
+          "b": 127088,
+          "tau": 1
+        },
+        {
+          "a": 127088,
+          "t": -63319,
+          "q": 3,
+          "s": 1,
+          "at": -63318,
+          "b": 127086,
+          "tau": 1
+        },
+        {
+          "a": 127086,
+          "t": -63318,
+          "q": 5,
+          "s": -1,
+          "at": -63313,
+          "b": 127082,
+          "tau": 5
+        },
+        {
+          "a": 127082,
+          "t": -63313,
+          "q": 3,
+          "s": 1,
+          "at": -63312,
+          "b": 127080,
           "tau": 1
         }
       ],
