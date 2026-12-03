@@ -1,0 +1,182 @@
+{
+  "constants": {
+    "rows": [
+      {
+        "beta": "6/25",
+        "Z_upper": "45/272",
+        "s0_3_upper": "7/40",
+        "s0_4_upper": "25/186624",
+        "margin": "1261863780528777229/3098250000000000000",
+        "margin_decimal": 0.40728275011015164
+      },
+      {
+        "beta": "249/1000",
+        "Z_upper": "1305/10988",
+        "s0_3_upper": "7337/68890",
+        "s0_4_upper": "4000/34597116009",
+        "margin": "12416483036387073592502810719/23759569419180750000000000000",
+        "margin_decimal": 0.5225887227721994
+      }
+    ],
+    "pair_cost_upper": "35502617407223/163840000000000",
+    "pair_cost_decimal": 0.21669078007338258,
+    "contributing_grid_cells": 608212,
+    "b3_independent_coarse_upper": "126935204043/500000000000",
+    "independent_margin": "118016906320871536166946543187/389276785363857408000000000000",
+    "independent_margin_decimal": 0.30316964884140474,
+    "scalar_T_zero": {
+      "T": 0,
+      "B2": "1/2",
+      "B3": "1/5",
+      "M": "-1/20",
+      "J_plus_Z": "33/40"
+    }
+  },
+  "physical": {
+    "c2_lower": "878982347/2000000000",
+    "J3_upper": "589481343/5000000000",
+    "original_gap": "21554939/2000000000",
+    "factorable_triple_upper": "15171603027/40000000000",
+    "improved_gap": "2408043913/40000000000",
+    "improved_gap_decimal": 0.060201097825
+  },
+  "arithmetic": {
+    "rows": [
+      {
+        "X": 4096,
+        "D": 8,
+        "z": 7,
+        "rows": 464,
+        "orig_positive_three": 0,
+        "paired_positive_three": 0,
+        "paired_nonpositive_three": 3,
+        "positive_fourplus": 0,
+        "negative_fourplus": 0
+      },
+      {
+        "X": 20736,
+        "D": 12,
+        "z": 11,
+        "rows": 2003,
+        "orig_positive_three": 15,
+        "paired_positive_three": 15,
+        "paired_nonpositive_three": 12,
+        "positive_fourplus": 3,
+        "negative_fourplus": 0
+      },
+      {
+        "X": 65536,
+        "D": 16,
+        "z": 15,
+        "rows": 5709,
+        "orig_positive_three": 103,
+        "paired_positive_three": 103,
+        "paired_nonpositive_three": 39,
+        "positive_fourplus": 17,
+        "negative_fourplus": 1
+      },
+      {
+        "X": 331776,
+        "D": 24,
+        "z": 23,
+        "rows": 25282,
+        "orig_positive_three": 848,
+        "paired_positive_three": 684,
+        "paired_nonpositive_three": 459,
+        "positive_fourplus": 167,
+        "negative_fourplus": 5
+      },
+      {
+        "X": 1048576,
+        "D": 32,
+        "z": 31,
+        "rows": 73586,
+        "orig_positive_three": 3001,
+        "paired_positive_three": 2529,
+        "paired_nonpositive_three": 1219,
+        "positive_fourplus": 784,
+        "negative_fourplus": 20
+      }
+    ],
+    "examples": {
+      "positive_fourplus": [
+        20736,
+        21943,
+        21945,
+        12,
+        11,
+        [
+          3,
+          5,
+          7,
+          11,
+          19
+        ],
+        "385/576",
+        4,
+        0,
+        -3
+      ],
+      "negative_fourplus": [
+        65536,
+        95093,
+        95095,
+        16,
+        15,
+        [
+          5,
+          7,
+          11,
+          13,
+          19
+        ],
+        "5005/4096",
+        4,
+        0,
+        -3
+      ],
+      "removed_three": [
+        331776,
+        332113,
+        332115,
+        24,
+        23,
+        [
+          3,
+          5,
+          7,
+          3163
+        ],
+        "1/3",
+        3,
+        2,
+        0
+      ]
+    }
+  },
+  "clock": {
+    "events": 1837,
+    "relays": 1239,
+    "repeated_three": 17,
+    "phase_not_sufficient": {
+      "start": 318,
+      "remaining": 302,
+      "time": -143,
+      "previous": [
+        5,
+        61,
+        -1
+      ],
+      "winner": [
+        5,
+        3,
+        1
+      ],
+      "losing_candidate": [
+        12,
+        7,
+        -1
+      ]
+    }
+  }
+}
