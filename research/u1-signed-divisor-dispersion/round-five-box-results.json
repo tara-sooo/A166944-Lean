@@ -1,0 +1,64 @@
+{
+  "four_box": {
+    "command": "python3 round-five-four-box.py 64",
+    "N": 64,
+    "scale": 10000,
+    "denominator": "1677721600000000",
+    "columns": [
+      "positive upper",
+      "positive lower",
+      "negative upper",
+      "negative lower"
+    ],
+    "numerators_by_exterior": [
+      [
+        "1146342252300882",
+        "502303090011161",
+        "602893230063180",
+        "191564573984681"
+      ],
+      [
+        "466286805495129",
+        "177469517598261",
+        "213013938203226",
+        "55760554432623"
+      ]
+    ],
+    "split_columns": [
+      "++ lower",
+      "-- lower",
+      "++ upper",
+      "-- upper"
+    ],
+    "split_numerators": [
+      [
+        "302625126418684",
+        "199677963592477",
+        "694383679753539",
+        "451960172547343"
+      ],
+      [
+        "177469517598261",
+        "0",
+        "465645285433403",
+        "641520061726"
+      ]
+    ]
+  },
+  "minus_box": {
+    "command": "python3 round-five-minus-box.py 128",
+    "N": 128,
+    "scale": 10000,
+    "cells": 11759475,
+    "denominator": "26843545600000000",
+    "half_numerators": [
+      "6126559642535639",
+      "703911473562"
+    ],
+    "factorable_numerators": [
+      "5374712500958365",
+      "703911473562"
+    ]
+  },
+  "source": "exact integer numerators transcribed from executed Python stdout; float display omitted"
+}
