@@ -302,12 +302,11 @@ theorem oddRecordHorizonBound_odd (M : Nat) :
         have hp : ((m + 1) * L) % 2 = 1 := by
           rw [Nat.mul_mod, h, hL]
         change Nat.lcm (m + 1) L % 2 = 1
-        by_contra hnot
-        have hz : Nat.lcm (m + 1) L % 2 = 0 := by
-          have := Nat.mod_lt (Nat.lcm (m + 1) L) (by decide : 0 < 2)
+        by_cases hz : Nat.lcm (m + 1) L % 2 = 0
+        · rw [hk, Nat.mul_mod, hz] at hp
+          simp at hp
+        · have hb := Nat.mod_lt (Nat.lcm (m + 1) L) (by decide : 0 < 2)
           omega
-        rw [hk, Nat.mul_mod, hz] at hp
-        simp at hp
       · simpa [oddRecordHorizonBound, h] using ih
 
 theorem oddRecordHorizonBound_pos (M : Nat) :
@@ -395,6 +394,9 @@ theorem exists_difference_record_above_by_odd_bound (M : Nat) (hM : 5 ≤ M) :
 
 example : oddRecordHorizonBound 5 = 15 := by decide
 example : oddRecordHorizonBound 13 = 45045 := by decide
+
+#print axioms exists_difference_record_above_by_odd_bound
+#print axioms D_le_odd_common_multiple_sub_three_of_interval
 
 theorem difference_records_unbounded (M : Nat) :
     ∃ R : Nat, M < R ∧ IsDifferenceRecord R := by
