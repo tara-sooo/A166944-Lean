@@ -1,4 +1,5 @@
 import Init.Data.Nat.Lcm
+import Mathlib.Tactic.ByContra
 import A166944.Lemmas
 
 /-!
@@ -302,11 +303,12 @@ theorem oddRecordHorizonBound_odd (M : Nat) :
         have hp : ((m + 1) * L) % 2 = 1 := by
           rw [Nat.mul_mod, h, hL]
         change Nat.lcm (m + 1) L % 2 = 1
-        by_cases hz : Nat.lcm (m + 1) L % 2 = 0
-        · rw [hk, Nat.mul_mod, hz] at hp
-          simp at hp
-        · have hb := Nat.mod_lt (Nat.lcm (m + 1) L) (by decide : 0 < 2)
+        by_contra hnot
+        have hz : Nat.lcm (m + 1) L % 2 = 0 := by
+          have hb := Nat.mod_lt (Nat.lcm (m + 1) L) (by decide : 0 < 2)
           omega
+        rw [hk, Nat.mul_mod, hz] at hp
+        simp at hp
       · simpa [oddRecordHorizonBound, h] using ih
 
 theorem oddRecordHorizonBound_pos (M : Nat) :
