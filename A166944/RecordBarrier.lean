@@ -1,4 +1,5 @@
 import Init.Data.Nat.Lcm
+import Mathlib.Tactic.ByContra
 import A166944.Lemmas
 
 /-!
@@ -262,6 +263,142 @@ theorem exists_difference_record_above_by_bound (M : Nat) :
     have hindex := capped_prefix_index_le_recordHorizonBound_add_two
       (by omega : 2 ≤ recordHorizonBound M + 3) hcap
     omega
+
+/-!
+## Odd common-multiple horizon (LtS note #768476)
+
+Credit: flash631, Left to Solve research note #768476 (2026-11-30 UTC),
+https://lefttosolve.com/api/board/OeisA166944.conjecture .
+The note sharpens the first-record index bound from 2L+3 to L for M >= 5,
+where L is the lcm of the positive odd integers <= M. It also points out
+that the existing low-residue barrier applies at L-3. We use that route,
+keeping the original even common-multiple bounds and their clients intact.
+-/
+
+/-- The least common multiple of the positive odd integers at most M. -/
+def oddRecordHorizonBound : Nat → Nat
+  | 0 => 1
+  | m + 1 =>
+      if (m + 1) % 2 = 1 then Nat.lcm (m + 1) (oddRecordHorizonBound m)
+      else oddRecordHorizonBound m
+
+private theorem oddRecordHorizonBound_dvd_succ (M : Nat) :
+    oddRecordHorizonBound M ∣ oddRecordHorizonBound (M + 1) := by
+  by_cases h : (M + 1) % 2 = 1
+  · simpa [oddRecordHorizonBound, h] using Nat.dvd_lcm_right (M + 1) (oddRecordHorizonBound M)
+  · simp [oddRecordHorizonBound, h]
+
+theorem oddRecordHorizonBound_odd (M : Nat) :
+    oddRecordHorizonBound M % 2 = 1 := by
+  induction M with
+  | zero => decide
+  | succ m ih =>
+      by_cases h : (m + 1) % 2 = 1
+      · rw [oddRecordHorizonBound, if_pos h]
+        let L := oddRecordHorizonBound m
+        have hL : L % 2 = 1 := ih
+        have hd : Nat.lcm (m + 1) L ∣ (m + 1) * L :=
+          Nat.lcm_dvd ⟨L, rfl⟩ ⟨m + 1, Nat.mul_comm _ _⟩
+        obtain ⟨k, hk⟩ := hd
+        have hp : ((m + 1) * L) % 2 = 1 := by
+          rw [Nat.mul_mod, h, hL]
+        change Nat.lcm (m + 1) L % 2 = 1
+        by_contra hnot
+        have hz : Nat.lcm (m + 1) L % 2 = 0 := by
+          have hb := Nat.mod_lt (Nat.lcm (m + 1) L) (by decide : 0 < 2)
+          omega
+        rw [hk, Nat.mul_mod, hz] at hp
+        simp at hp
+      · simpa [oddRecordHorizonBound, h] using ih
+
+theorem oddRecordHorizonBound_pos (M : Nat) :
+    0 < oddRecordHorizonBound M := by
+  have := oddRecordHorizonBound_odd M
+  omega
+
+theorem odd_dvd_oddRecordHorizonBound {e M : Nat} (he : e % 2 = 1) (hcap : e ≤ M) :
+    e ∣ oddRecordHorizonBound M := by
+  induction M with
+  | zero => omega
+  | succ M ih =>
+      by_cases h : e = M + 1
+      · subst e
+        simpa [oddRecordHorizonBound, he] using Nat.dvd_lcm_left (M + 1) (oddRecordHorizonBound M)
+      · exact Nat.dvd_trans (ih (by omega)) (oddRecordHorizonBound_dvd_succ M)
+
+/-- An odd common multiple of the nonunit increments gives the lower-residue
+barrier L-3, provided the initial state is at or below that barrier. -/
+theorem D_le_odd_common_multiple_sub_three_of_interval {s n L : Nat}
+    (hs : 2 ≤ s) (hsn : s ≤ n) (hLodd : L % 2 = 1)
+    (hstart : D s ≤ L - 3)
+    (hdiv : ∀ j : Nat, s < j → j ≤ n → 1 < d j → d j ∣ L) :
+    D n ≤ L - 3 := by
+  apply D_le_low_residue_barrier_of_interval hs hsn hstart
+  intro j hsj hj he
+  let e := d j
+  have heodd : e % 2 = 1 := d_mod_two_eq_one_of_three_le (by omega)
+  have he3 : 3 ≤ e := by omega
+  obtain ⟨q, hq⟩ := odd_multiple_block heodd hLodd (hdiv j hsj hj he)
+  have hform : L - 3 = (2 * e) * q + (e - 3) := by omega
+  have hlt : e - 3 < 2 * e := by omega
+  have hrem : (L - 3) % (2 * e) = e - 3 := by
+    rw [hform, Nat.add_comm ((2 * e) * q) (e - 3)]
+    simp [Nat.add_mod, Nat.mod_eq_of_lt hlt]
+  change (L - 3) % (2 * e) < e - 1
+  omega
+
+/-- A capped prefix stays below the sharper odd horizon. -/
+theorem D_le_oddRecordHorizonBound_sub_three_of_cap {M n : Nat}
+    (hM : 5 ≤ M) (hn : 2 ≤ n)
+    (hcap : ∀ j : Nat, 2 ≤ j → j ≤ n → d j ≤ M) :
+    D n ≤ oddRecordHorizonBound M - 3 := by
+  have h5 : 5 ∣ oddRecordHorizonBound M := odd_dvd_oddRecordHorizonBound (by decide) hM
+  have hLfive := Nat.le_of_dvd (oddRecordHorizonBound_pos M) h5
+  have hstart : D 2 ≤ oddRecordHorizonBound M - 3 := by
+    have hDtwo : D 2 = 2 := by decide
+    omega
+  exact D_le_odd_common_multiple_sub_three_of_interval (by decide : 2 ≤ 2) hn
+    (oddRecordHorizonBound_odd M) hstart
+    (fun j hj hle _ =>
+      odd_dvd_oddRecordHorizonBound (d_mod_two_eq_one_of_three_le (by omega))
+        (hcap j (by omega) hle))
+
+/-- A prefix with all increments at most M ends strictly before the odd lcm. -/
+theorem capped_prefix_index_le_odd_bound_sub_one {M n : Nat}
+    (hM : 5 ≤ M) (hn : 2 ≤ n)
+    (hcap : ∀ j : Nat, 2 ≤ j → j ≤ n → d j ≤ M) :
+    n ≤ oddRecordHorizonBound M - 1 := by
+  have hD := D_le_oddRecordHorizonBound_sub_three_of_cap hM hn hcap
+  have h5 : 5 ∣ oddRecordHorizonBound M := odd_dvd_oddRecordHorizonBound (by decide) hM
+  have hLfive := Nat.le_of_dvd (oddRecordHorizonBound_pos M) h5
+  have ha := two_mul_le_a_add_two hn
+  have heq : D n + n = a n := Nat.sub_add_cancel (index_le_a n)
+  omega
+
+/-- For M >= 5, a strict record exceeding M occurs by the odd lcm itself. -/
+theorem exists_difference_record_above_by_odd_bound (M : Nat) (hM : 5 ≤ M) :
+    ∃ n : Nat, 2 ≤ n ∧ n ≤ oddRecordHorizonBound M ∧ M < d n ∧
+      ∀ j : Nat, 2 ≤ j → j < n → d j < d n := by
+  by_cases h : ∃ n : Nat, 2 ≤ n ∧ n ≤ oddRecordHorizonBound M ∧ M < d n
+  · obtain ⟨n, hn, hbound, hnew⟩ := h
+    obtain ⟨j, hj, hjn, hjlarge, hjprior⟩ := record_at_or_before_of_large_increment hn hnew
+    exact ⟨j, hj, Nat.le_trans hjn hbound, hjlarge, hjprior⟩
+  · have h5 : 5 ∣ oddRecordHorizonBound M := odd_dvd_oddRecordHorizonBound (by decide) hM
+    have hLfive := Nat.le_of_dvd (oddRecordHorizonBound_pos M) h5
+    have hcap : ∀ j : Nat, 2 ≤ j → j ≤ oddRecordHorizonBound M → d j ≤ M := by
+      intro j hj hle
+      by_cases hlarge : M < d j
+      · exact False.elim (h ⟨j, hj, hle, hlarge⟩)
+      · omega
+    have hindex := capped_prefix_index_le_odd_bound_sub_one hM
+      (by omega : 2 ≤ oddRecordHorizonBound M) hcap
+    omega
+
+example : oddRecordHorizonBound 5 = 15 := by decide
+example : oddRecordHorizonBound 13 = 45045 := by decide
+
+#print axioms exists_difference_record_above_by_odd_bound
+#print axioms D_le_odd_common_multiple_sub_three_of_interval
 
 theorem difference_records_unbounded (M : Nat) :
     ∃ R : Nat, M < R ∧ IsDifferenceRecord R := by
