@@ -41,8 +41,8 @@ function audit(){
     check(rankSingles.every(x=>x===2)&&rankPairs.join(",")==="3,3,4","exchange counterexample");
     return {w:g.w,X:g.X,J,origins:origins.map((x,i)=>({x,labels:g.labels(x),children:pairs[i].map(y=>({y,stops:[...stops(y)].sort((a,b)=>a-b)}))})),rankSingles,rankPairs};
   }
-  function windows(w){
-    const g=graph(w),Q=121,Z=127,A=[127,251],B=[257,509],owner=new Int32Array(g.N+1);
+  function windows(w,Q=121,Z=127,A=[127,251],B=[257,509]){
+    const g=graph(w),owner=new Int32Array(g.N+1);
     let lowChecks=0;
     for(let x=6;x<=g.X;x+=6)for(const [q,y] of g.labels(x)){
       check(y>=0&&y<x&&y%6===0,"edge validity");
@@ -110,6 +110,6 @@ function audit(){
     }
     return {trials:300,maximizerSubsets:maxChecks,transversals,keptOld,maxDefPositive};
   }
-  return {pairExchange:arithmeticPairCounterexample(),windows:[windows(2003),windows(4001)],compression:compression()};
+  return {pairExchange:arithmeticPairCounterexample(),windows:[windows(2003),windows(4001),windows(4001,401,409,[409,797],[809,1301])],compression:compression()};
 }
 console.log(JSON.stringify(audit(),null,2));
