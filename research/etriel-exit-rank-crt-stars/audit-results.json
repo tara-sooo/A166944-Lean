@@ -1,0 +1,332 @@
+{
+  "windows": [
+    {
+      "w": 101,
+      "J": 342,
+      "R": 12,
+      "Q": 121,
+      "N": 0,
+      "distinctExits": 0,
+      "maxSmall": 0,
+      "maxLarge": 0,
+      "maxMult": 0,
+      "exitPacking": 0,
+      "threeBlockPacking": 0,
+      "threeBlockEarlyStops": 0,
+      "fullRank": 0,
+      "greedy": {
+        "occupied": 0,
+        "stopEnergy": 0,
+        "C": 0,
+        "D": 0,
+        "initialCross": 0
+      },
+      "split": {
+        "occupied": 0,
+        "stopEnergy": 0,
+        "C": 0,
+        "D": 0,
+        "initialCross": 0
+      },
+      "note": "disjoint roughness windows, not screened for marked ingress"
+    },
+    {
+      "w": 401,
+      "J": 5466,
+      "R": 12,
+      "Q": 121,
+      "N": 4,
+      "distinctExits": 4,
+      "maxSmall": 1,
+      "maxLarge": 0,
+      "maxMult": 1,
+      "exitPacking": 4,
+      "threeBlockPacking": 2,
+      "threeBlockEarlyStops": 1,
+      "fullRank": 4,
+      "greedy": {
+        "occupied": 2,
+        "stopEnergy": 8,
+        "C": 4,
+        "D": 0,
+        "initialCross": 2
+      },
+      "split": {
+        "occupied": 17,
+        "stopEnergy": 2.19376,
+        "C": 7.625859,
+        "D": 9.432098,
+        "initialCross": 2
+      },
+      "note": "disjoint roughness windows, not screened for marked ingress"
+    },
+    {
+      "w": 1009,
+      "J": 32772,
+      "R": 12,
+      "Q": 121,
+      "N": 7,
+      "distinctExits": 7,
+      "maxSmall": 1,
+      "maxLarge": 0,
+      "maxMult": 1,
+      "exitPacking": 7,
+      "threeBlockPacking": 4,
+      "threeBlockEarlyStops": 1,
+      "fullRank": 7,
+      "greedy": {
+        "occupied": 2,
+        "stopEnergy": 37,
+        "C": 30,
+        "D": 0,
+        "initialCross": 1
+      },
+      "split": {
+        "occupied": 32,
+        "stopEnergy": 3.600513,
+        "C": 16.70879,
+        "D": 20.108276,
+        "initialCross": 3
+      },
+      "note": "disjoint roughness windows, not screened for marked ingress"
+    },
+    {
+      "w": 2003,
+      "J": 144954,
+      "R": 12,
+      "Q": 121,
+      "N": 12,
+      "distinctExits": 12,
+      "maxSmall": 1,
+      "maxLarge": 0,
+      "maxMult": 1,
+      "exitPacking": 12,
+      "threeBlockPacking": 9,
+      "threeBlockEarlyStops": 6,
+      "fullRank": 11,
+      "greedy": {
+        "occupied": 8,
+        "stopEnergy": 22,
+        "C": 10,
+        "D": 0,
+        "initialCross": 2
+      },
+      "split": {
+        "occupied": 44,
+        "stopEnergy": 14.20403,
+        "C": 33.106272,
+        "D": 30.902241,
+        "initialCross": 7
+      },
+      "note": "disjoint roughness windows, not screened for marked ingress"
+    },
+    {
+      "w": 4001,
+      "J": 562572,
+      "R": 12,
+      "Q": 121,
+      "N": 26,
+      "distinctExits": 26,
+      "maxSmall": 1,
+      "maxLarge": 0,
+      "maxMult": 1,
+      "exitPacking": 26,
+      "threeBlockPacking": 14,
+      "threeBlockEarlyStops": 10,
+      "fullRank": 24,
+      "greedy": {
+        "occupied": 11,
+        "stopEnergy": 98,
+        "C": 72,
+        "D": 0,
+        "initialCross": 6
+      },
+      "split": {
+        "occupied": 89,
+        "stopEnergy": 25.707264,
+        "C": 94.255514,
+        "D": 94.54825,
+        "initialCross": 16
+      },
+      "note": "disjoint roughness windows, not screened for marked ingress"
+    }
+  ],
+  "forcedMerger": {
+    "w": 401,
+    "J": 5466,
+    "starts": [
+      6012,
+      6018
+    ],
+    "y": 6006,
+    "stops": [
+      5472,
+      5478,
+      5502,
+      5520,
+      5568,
+      5610,
+      5652,
+      5658,
+      5742,
+      5850,
+      5868,
+      5880
+    ],
+    "rank": 1,
+    "greedy": {
+      "occupied": 1,
+      "stopEnergy": 4,
+      "C": 2,
+      "D": 0,
+      "initialCross": 0
+    },
+    "split": {
+      "occupied": 11,
+      "stopEnergy": 0.445788,
+      "C": 3.631782,
+      "D": 5.185994,
+      "initialCross": 0
+    }
+  },
+  "stars": [
+    {
+      "U": 60,
+      "z": 7,
+      "pool": 4,
+      "labels": [
+        1009,
+        1021,
+        1033,
+        1039
+      ],
+      "diameter": 30,
+      "conductorDigits": 34,
+      "phase": "1746837940575080915933451125343060",
+      "conductor": "2125973932901063250647530442564010",
+      "T": 12000,
+      "B": 1200,
+      "hist": [
+        2135,
+        4550,
+        3856,
+        1295,
+        164
+      ],
+      "mean": 1.40025,
+      "predictedFullPeriodMean": 1.3981686199152197,
+      "pairMean": 1.4541666666666666,
+      "predictedFullPeriodPair": 1.4472208112862033
+    },
+    {
+      "U": 120,
+      "z": 10,
+      "pool": 6,
+      "labels": [
+        5641,
+        5659,
+        5689,
+        5701
+      ],
+      "diameter": 60,
+      "conductorDigits": 62,
+      "phase": "25233068313878014018665765371506719976949153939316974653070070",
+      "conductor": "32727137037283853614221816901382065795676137103146156119813090",
+      "T": 12000,
+      "B": 2400,
+      "hist": [
+        1642,
+        4179,
+        4115,
+        1781,
+        283
+      ],
+      "mean": 1.5736666666666668,
+      "predictedFullPeriodMean": 1.5671933651107546,
+      "pairMean": 1.8593333333333333,
+      "predictedFullPeriodPair": 1.8321238227897776
+    },
+    {
+      "U": 240,
+      "z": 15,
+      "pool": 8,
+      "labels": [
+        15289,
+        15319,
+        15331,
+        15349,
+        15361,
+        15373
+      ],
+      "diameter": 84,
+      "conductorDigits": 122,
+      "phase": "4698293334769147393132980396430469712483874936268476784311870513855274488515801288549262213883168786985715536955427664840",
+      "conductor": "13827094302443345765828584779962067909956505325113565449378796136600580664084163758343327150318405294851657847516502725610",
+      "T": 12000,
+      "B": 4800,
+      "hist": [
+        417,
+        1849,
+        3584,
+        3495,
+        2016,
+        559,
+        80
+      ],
+      "mean": 2.5700833333333333,
+      "predictedFullPeriodMean": 2.5613486962595786,
+      "pairMean": 5.4925,
+      "predictedFullPeriodPair": 5.453669594238317
+    },
+    {
+      "U": 500,
+      "z": 22,
+      "pool": 11,
+      "labels": [
+        87511,
+        87553,
+        87589,
+        87613,
+        87631,
+        87643,
+        87751
+      ],
+      "diameter": 240,
+      "conductorDigits": 241,
+      "phase": "199477545606803582624424484869846738561799150992526138192639244207534344430226582709049918269103390342692267576253010793027463130388154436089755470861741575959502419682129560373327995102211361221776863693634717228220759105998484422356479220",
+      "conductor": "4947152908280883824360849512846237463031023400702081609569923371866952622073140876679043560059244200665975336908620123023859894435620347954543605268346831607114638032247374195360157517739425694467492921641327803241238890445162467963243839970",
+      "T": 12000,
+      "B": 10000,
+      "hist": [
+        161,
+        871,
+        2495,
+        3521,
+        2983,
+        1493,
+        416,
+        60
+      ],
+      "mean": 3.228083333333333,
+      "predictedFullPeriodMean": 3.2306448826842584,
+      "pairMean": 8.897666666666666,
+      "predictedFullPeriodPair": 8.936594777115388
+    }
+  ],
+  "batch": {
+    "ds": [
+      0,
+      6,
+      12
+    ],
+    "qs": [
+      17,
+      19,
+      23
+    ],
+    "T": 7429,
+    "extinction": 48,
+    "negAssociationUpper": 161.6462148306793,
+    "mean": 2.1624713958810067
+  }
+}
