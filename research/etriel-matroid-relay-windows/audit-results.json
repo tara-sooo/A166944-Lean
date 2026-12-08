@@ -184,6 +184,103 @@
           "example": null
         }
       ]
+    },
+    {
+      "w": 4001,
+      "X": 2001000,
+      "Q": 401,
+      "Z": 409,
+      "A": [
+        409,
+        797
+      ],
+      "B": [
+        809,
+        1301
+      ],
+      "lowChecks": 133400,
+      "controls": [
+        {
+          "R": 6,
+          "candidates": 148,
+          "forwardGood": 13,
+          "privateGood": 2,
+          "checkedVertices": 8,
+          "example": {
+            "x": 1352568,
+            "labels": [
+              [
+                503,
+                1352064
+              ],
+              [
+                1163,
+                1351404
+              ],
+              [
+                2689,
+                1349880
+              ]
+            ],
+            "marks": [
+              [
+                503,
+                1352064
+              ],
+              [
+                1163,
+                1351404
+              ]
+            ]
+          }
+        },
+        {
+          "R": 12,
+          "candidates": 148,
+          "forwardGood": 4,
+          "privateGood": 1,
+          "checkedVertices": 6,
+          "example": {
+            "x": 1484940,
+            "labels": [
+              [
+                769,
+                1484172
+              ],
+              [
+                811,
+                1484130
+              ],
+              [
+                1831,
+                1483110
+              ],
+              [
+                1931,
+                1483008
+              ]
+            ],
+            "marks": [
+              [
+                769,
+                1484172
+              ],
+              [
+                811,
+                1484130
+              ]
+            ]
+          }
+        },
+        {
+          "R": 30,
+          "candidates": 148,
+          "forwardGood": 1,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        }
+      ]
     }
   ],
   "compression": {
