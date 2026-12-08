@@ -82,6 +82,42 @@ function batch(){
  assert(cnt<=T*(1-mu)**ds.length+1e-9,"negative association");assert(Math.abs(all/T-ds.length*mu)<1e-12,"mean");
  return {ds,qs,T,extinction:cnt,negAssociationUpper:T*(1-mu)**ds.length,mean:all/T};
 }
-return {windows:[[101,342],[401,5466],[1009,32772],[2003,144954],[4001,562572]].map(a=>windows(...a)),forcedMerger:collision(),stars:[60,120,240,500].map(star),batch:batch()};
+
+function forcedCRT(qs){
+ const Q=Math.max(...qs),sp=sieve(Q*Q),ps=[];for(let p=2;p<sp.length;p++)if(sp[p]===p)ps.push(p);
+ let a=0n,M=1n;
+ for(let p of ps){let v=0;if(!qs.includes(p)){while(qs.some(q=>mod(v+q-2,p)===0||mod(v+q,p)===0))v++;assert(v<p,"admissible residue")}else{assert(qs.every(q=>q===p||(mod(q-2,p)!==0&&mod(q,p)!==0)),"pin compatibility")}
+ [a,M]=crt(a,M,v,p)}
+ let y=a+M;assert(y%6n===0n,"landing lattice");let checks=0;
+ for(let q of qs){let x=y+BigInt(q-1);for(let p of ps){if(p>q*q)break;let hit=(x-1n)%BigInt(p)===0n||(x+1n)%BigInt(p)===0n;assert(hit===(p===q),"unique allowed prime");checks++}}
+ return {qs,conductorDigits:M.toString().length,landingDigits:y.toString().length,checks};
+}
+function truncation(){
+ const ds=[0,6,12,18],ps=[23,29,31],full=ps.reduce((a,b)=>a*b,1);
+ let tests=0,largestError=0;
+ for(let start of [0,1,14,99])for(let T of [7,73,213,1000,full]){
+  let extinct=0;for(let k=start;k<start+T;k++)if(ds.every(d=>ps.some(q=>[1,q-1].includes(mod(k-d,q)))))extinct++;
+  let sigma=ps.reduce((a,p)=>a+2/p,0);
+  for(let j=1;j<=ds.length;j++){assert(extinct/T<=sigma**j+(2*ps.length)**j/T+1e-12,"truncation");tests++}
+  for(let j=1;j<=ds.length;j++){
+   let c=0;for(let k=start;k<start+T;k++)if(ds.slice(0,j).every(d=>ps.every(q=>![1,q-1].includes(mod(k-d,q)))))c++;
+   let e=T*ps.reduce((a,p)=>a*(1-2*j/p),1);largestError=Math.max(largestError,Math.abs(c-e));assert(Math.abs(c-e)<=(1+2*j)**ps.length+1e-9,"CRT rounding");tests++
+  }
+ }
+ return {tests,largestError,full};
+}
+function quotientAudit(w,J){
+ const g=graph(w,J),P=30,blocks=new Map(),pred=new Map();
+ for(let [x,ys] of g.out){let b=Math.floor(x/P);if(!blocks.has(b))blocks.set(b,[]);blocks.get(b).push(x);for(let y of ys){let a=Math.floor(y/P);if(b===a)continue;if(!pred.has(a))pred.set(a,new Set());pred.get(a).add(b)}}
+ function omega(n){let r=0;for(let p=2;p*p<=n;p++)if(n%p===0){r++;while(n%p===0)n/=p}return r+(n>1?1:0)}
+ const degreeBound=b=>blocks.get(b).reduce((s,y)=>s+omega(y)+omega(y-2)+omega(y+2),0);
+ let max=0;
+ for(let b of blocks.keys()){const d=pred.get(b)?.size||0;assert(d<=degreeBound(b),"block indegree via factors");max=Math.max(max,d)}
+ let tests=0;
+ for(let b of blocks.keys()){if(tests>300)break;let seen=new Set([b]);for(let t=1;t<=3;t++){for(let v of [...seen])for(let z of pred.get(v)||[])seen.add(z);let bound=0;for(let j=0;j<=t;j++)bound+=max**j;assert(seen.size<=bound,"reverse radius");tests++}}
+ return {w,J,blocks:blocks.size,max,tests};
+}
+
+return {forcedCRT:[[31,61],[151,181,211]].map(forcedCRT),truncation:truncation(),quotient:quotientAudit(4001,562572),windows:[[101,342],[401,5466],[1009,32772],[2003,144954],[4001,562572]].map(a=>windows(...a)),forcedMerger:collision(),stars:[60,120,240,500].map(star),batch:batch()};
 }
 console.log(JSON.stringify(audit(),null,2));
