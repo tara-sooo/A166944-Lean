@@ -1,0 +1,94 @@
+{
+  "limit": "2000000000000000",
+  "events": 3248,
+  "literalEvents": 102,
+  "rows": [
+    {
+      "N": "10000",
+      "P": "6",
+      "events": 12,
+      "exceptions": 10,
+      "repeats": 0
+    },
+    {
+      "N": "1000000",
+      "P": "30",
+      "events": 73,
+      "exceptions": 40,
+      "repeats": 17
+    },
+    {
+      "N": "100000000",
+      "P": "210",
+      "events": 6,
+      "exceptions": 4,
+      "repeats": 0
+    },
+    {
+      "N": "10000000000",
+      "P": "630",
+      "events": 11,
+      "exceptions": 6,
+      "repeats": 1
+    },
+    {
+      "N": "1000000000000",
+      "P": "6930",
+      "events": 59,
+      "exceptions": 15,
+      "repeats": 5
+    },
+    {
+      "N": "100000000000000",
+      "P": "90090",
+      "events": 9,
+      "exceptions": 3,
+      "repeats": 0
+    },
+    {
+      "N": "1000000000000000",
+      "P": "90090",
+      "events": 41,
+      "exceptions": 9,
+      "repeats": 0
+    }
+  ],
+  "arbitrary": {
+    "histories": 2000,
+    "eventsPerHistory": 100,
+    "controls": [
+      {
+        "P": "30",
+        "Y": "37",
+        "Z": "5000",
+        "H": "50000",
+        "pairs": 3853,
+        "near": 1,
+        "short": 0,
+        "witness": {
+          "p": "67",
+          "q": "41",
+          "u": "44",
+          "v": "72",
+          "delta": "2950"
+        }
+      },
+      {
+        "P": "6",
+        "Y": "13",
+        "Z": "5000",
+        "H": "50000",
+        "pairs": 15877,
+        "near": 93,
+        "short": 61,
+        "witness": {
+          "p": "17",
+          "q": "19",
+          "u": "1634",
+          "v": "1462",
+          "delta": "27780"
+        }
+      }
+    ]
+  }
+}
