@@ -56,8 +56,6 @@ https://github.com/tara-sooo/A166944-Lean/blob/08b14642dca5af514152f357e3f3bab1c
 https://github.com/tara-sooo/A166944-Lean/blob/9c7b5525c3ef0690ed4dc310c673c77841c62b96/research/refiring-affine-thread-energy/README.md
 貪欲森林の重反復変位 liminf R_H/(NX)<1/2、局所高流入した異なる停止型数が例外容量を超える証明書、単一新規経路の反復変位不足、アフィン再発火の各十分条件。元の局所・固定位相保護は有効だが全軌道祖先・任意適応的重みの分布は未証明。異なるモデルへの混入を避けるため B の前提にはしていない。
 [S7] 選択自由の切断適応・再利用分岐:
-https://github.com/tara-sooo/A166944-Lean/blob/b3a10d39512bf845158a4a998252559a226d9ac5/research/cut-adaptive-prime-bypass-audit/README.md
-上記リンクの正しい固定コミットは b3a10d39512bf845158a4a998252559b226d9ac5（下記）。
 https://github.com/tara-sooo/A166944-Lean/blob/b3a10d39512bf845158a4a998252559b226d9ac5/research/cut-adaptive-prime-bypass-audit/README.md
 https://github.com/tara-sooo/A166944-Lean/blob/ce8dc5c51d8c539afa80da27bdb15be89bb4ed83/research/cut-six-form-gate-peeling/README.md
 https://github.com/tara-sooo/A166944-Lean/blob/863a8cf4dc3103f47ea0a8003d040317875272bf/research/reusable-branching-endpoint-overlap/README.md
