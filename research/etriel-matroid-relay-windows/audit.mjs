@@ -110,6 +110,35 @@ function audit(){
     }
     return {trials:300,maximizerSubsets:maxChecks,transversals,keptOld,maxDefPositive};
   }
-  return {pairExchange:arithmeticPairCounterexample(),windows:[windows(2003),windows(4001),windows(4001,401,409,[409,797],[809,1301])],compression:compression()};
+  function batchAudit(graph,check){
+  const g=graph(1009),P=30030,a=66;
+  function roots(x){
+    const memo=new Map();
+    function visit(y){if(memo.has(y))return memo.get(y);let d=g.labels(y).filter(([q])=>q<=13).map(t=>t[1]);let s=d.length?new Set(d.flatMap(t=>[...visit(t)])):new Set([y]);memo.set(y,s);return s}
+    return [...visit(x)].sort((u,v)=>u-v);
+  }
+  const actualD=[...roots(a)].map(y=>a-y).sort((u,v)=>u-v);
+  check(actualD.join(",")==="6,24","old roots");
+  for(let k=0;k<=4;k++)check(roots(a+k*P).map(y=>y-k*P).join(",")==="42,60","old phase translation");
+  const choose=(n,k)=>{let c=1;for(let j=0;j<k;j++)c=c*(n-j)/(j+1);return c};
+  let rows=[];
+  for(let [D,qs] of [[actualD,[23]],[actualD,[23,29]],[actualD,[23,29,31]],[[0,6,12,18],[23,29,31]]]){
+    let n=D.length,m=qs.length,Q=qs.reduce((t,q)=>t*q,1),hist=Array(n+1).fill(0);
+    const count=k=>D.filter(d=>qs.every(q=>{let v=(a+k*P-d)%q;return v!==1&&v!==q-1})).length;
+    check(qs.every(q=>q>Math.max(...D)-Math.min(...D)+2&&P%q!==0),"separation");
+    for(let k=0;k<Q;k++){let s=count(k);check(s>=n-m,"deterministic survival");hist[s]++}
+    let moments=[];
+    for(let j=0;j<=n;j++){
+      let got=hist.reduce((t,c,i)=>t+(i>=j?c*choose(i,j):0),0),want=choose(n,j)*qs.reduce((t,q)=>t*(q-2*j),1);
+      check(got===want,"factorial moment");moments.push(got);
+      for(let start of [0,7,100]){let H=123,actual=0;for(let k=start;k<start+H;k++){let s=count(k);if(s>=j)actual+=choose(s,j)}
+        let expected=H*want/Q;check(Math.abs(actual-expected)<=choose(n,j)*(1+2*j)**m+1e-9,"short interval error");
+      }
+    }
+    rows.push({D,qs,Q,hist,moments,extinction:hist[0]});
+  }
+  return {P,a,actualD,translatedPhases:5,rows};
+}
+  return {batch:batchAudit(graph,check),pairExchange:arithmeticPairCounterexample(),windows:[windows(2003),windows(4001),windows(4001,401,409,[409,797],[809,1301])],compression:compression()};
 }
 console.log(JSON.stringify(audit(),null,2));
