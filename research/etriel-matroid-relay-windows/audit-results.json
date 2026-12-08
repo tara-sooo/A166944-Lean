@@ -1,0 +1,196 @@
+{
+  "pairExchange": {
+    "w": 1009,
+    "X": 127260,
+    "J": 31812,
+    "origins": [
+      {
+        "x": 31914,
+        "labels": [
+          [
+            5,
+            31908
+          ],
+          [
+            7,
+            31908
+          ],
+          [
+            13,
+            31902
+          ]
+        ],
+        "children": [
+          {
+            "y": 31902,
+            "stops": [
+              31824,
+              31878
+            ]
+          },
+          {
+            "y": 31908,
+            "stops": [
+              31878
+            ]
+          }
+        ]
+      },
+      {
+        "x": 31854,
+        "labels": [
+          [
+            5,
+            31848
+          ],
+          [
+            23,
+            31830
+          ]
+        ],
+        "children": [
+          {
+            "y": 31830,
+            "stops": [
+              31824
+            ]
+          },
+          {
+            "y": 31848,
+            "stops": [
+              31848
+            ]
+          }
+        ]
+      },
+      {
+        "x": 31932,
+        "labels": [
+          [
+            11,
+            31920
+          ],
+          [
+            37,
+            31896
+          ]
+        ],
+        "children": [
+          {
+            "y": 31896,
+            "stops": [
+              31878
+            ]
+          },
+          {
+            "y": 31920,
+            "stops": [
+              31920
+            ]
+          }
+        ]
+      }
+    ],
+    "rankSingles": [
+      2,
+      2,
+      2
+    ],
+    "rankPairs": [
+      3,
+      3,
+      4
+    ]
+  },
+  "windows": [
+    {
+      "w": 2003,
+      "X": 501498,
+      "Q": 121,
+      "Z": 127,
+      "A": [
+        127,
+        251
+      ],
+      "B": [
+        257,
+        509
+      ],
+      "lowChecks": 33433,
+      "controls": [
+        {
+          "R": 6,
+          "candidates": 98,
+          "forwardGood": 0,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        },
+        {
+          "R": 12,
+          "candidates": 98,
+          "forwardGood": 0,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        },
+        {
+          "R": 30,
+          "candidates": 98,
+          "forwardGood": 0,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        }
+      ]
+    },
+    {
+      "w": 4001,
+      "X": 2001000,
+      "Q": 121,
+      "Z": 127,
+      "A": [
+        127,
+        251
+      ],
+      "B": [
+        257,
+        509
+      ],
+      "lowChecks": 133400,
+      "controls": [
+        {
+          "R": 6,
+          "candidates": 293,
+          "forwardGood": 4,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        },
+        {
+          "R": 12,
+          "candidates": 293,
+          "forwardGood": 1,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        },
+        {
+          "R": 30,
+          "candidates": 293,
+          "forwardGood": 0,
+          "privateGood": 0,
+          "checkedVertices": 0,
+          "example": null
+        }
+      ]
+    }
+  ],
+  "compression": {
+    "trials": 300,
+    "maximizerSubsets": 47748,
+    "transversals": 300,
+    "keptOld": 378,
+    "maxDefPositive": 155
+  }
+}
