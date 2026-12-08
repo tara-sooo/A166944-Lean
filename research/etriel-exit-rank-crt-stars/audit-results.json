@@ -1,4 +1,37 @@
 {
+  "forcedCRT": [
+    {
+      "qs": [
+        31,
+        61
+      ],
+      "conductorDigits": 1588,
+      "landingDigits": 1588,
+      "checks": 681
+    },
+    {
+      "qs": [
+        151,
+        181,
+        211
+      ],
+      "conductorDigits": 19234,
+      "landingDigits": 19234,
+      "checks": 10686
+    }
+  ],
+  "truncation": {
+    "tests": 160,
+    "largestError": 12.421579532814235,
+    "full": 20677
+  },
+  "quotient": {
+    "w": 4001,
+    "J": 562572,
+    "blocks": 401,
+    "max": 8,
+    "tests": 303
+  },
   "windows": [
     {
       "w": 101,
