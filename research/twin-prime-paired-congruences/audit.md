@@ -1,0 +1,66 @@
+# Audit of the starting reduction and finite checks
+
+13 December 2026 JST. Scope is the [round-3 challenge](../openai-tensor-arithmetic-core-round3/CORE_CHALLENGE.md) and its [expanded derivation](../openai-tensor-arithmetic-core-round3/README.md) at [c058e2e](https://github.com/tara-sooo/A166944-Lean/commit/c058e2e1842bf3b9e853d29a331c31314547a305). The arguments reviewed here are paper arguments. The repository's Lean verification gate has not been passed. Neither the original OEIS statement nor its formalization has been changed.
+
+## 1. Analytic estimates and supply
+
+The sieve input used here is the combinatorial upper and lower fundamental lemma, e.g. [T. Tao, 254A, Notes 4, Lemma 17, equation (25), and Corollary 19](https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/) (21 January 2015, checked 13 December 2026). In particular the beta-sieve construction there gives pointwise upper weights with coefficients bounded by 1. This pointwise property is needed for the product of weights in [§6.1](proof.md). A bound on a sum with no such weights would not suffice.
+
+* At most eight translates are active at any prime in the base manuscript. Removing a fixed initial set of primes, the forbidden proportion is at most $8/p$ and bounded away from 1. Primes at which the number of distinct forbidden classes drops divide some nonzero $D(D-2)(D+2)$ for a center difference $D$. Thus the local product is bounded above by the separate inverse squared logarithms times the stated products of $F(D)$. The active set can vary with the prime. The bound on the local density, rather than a common cutoff for all forms, controls the sieve dimension. The rounding sum up to level $D_0$ is $O(D_0(1+\log D_0)^7)$ by $8^{\omega(d)}\le\tau_8(d)$ on squarefree moduli. All the pinned primes are omitted from this sieve.
+* For the prime mean lemma the divisor expansion and the weighted Markov step are valid for each individual nonzero argument, including a shift of polynomial height. Here is an independent justification of the uniform progression bound needed after that step. For $d\le\sqrt M$ and a primitive class modulo $d$, sieve the progression in $[M,2M)$ at level $M^{1/4}$ to a sufficiently small fixed power of $M$, omitting primes dividing $d$. Its count of primes is $\ll M/(\phi(d)\log M)+O(M^{1/4})$, since the omitted Euler factors cost at most $d/\phi(d)$. The error is absorbed uniformly in this range. A nonprimitive class contains no prime in that interval for $M>1$. This gives the required mean without needing a uniform-in-modulus interpretation of the fixed-modulus version of Exercise 33. For a factor $\prod_{p\mid n}(1+C/p)^k$, the small-prime coefficients $g(p)=O_k(1/p)$ give $\sum g(d)/\phi(d)<\infty$ on squarefree $d$. Primes between $L^h$ and $L^2$ have bounded reciprocal mass for fixed $h>0$, and those above $L^2$ dividing a nonzero polynomial-height argument have reciprocal mass $o(1)$. Hölder applies after deleting zeros.
+* In the two-mark supply the length after pinning is $\gg X^{1/2-10\delta}$. Taking $\delta$ sufficiently small leaves a fixed large lower-sieve ratio at level $X^{1/10}$ for cutoff $X^{3\delta}$. The two classes at each unpinned prime $\ge5$ are distinct and the product is $\asymp L^{-2}$. Each fixed band has positive limiting harmonic prime mass, and the number of admissible pairs for a single origin is bounded in terms of $\delta$. This yields $\gg w/L^2$ origins on every cut. The mean crossing bound weights each legal label by at most $O(q)$ choices of cut. Dyadic Chebyshev summation of $\sum_{q\le w,\ q\ {\rm prime}}1/\log^2 q$ gives $O(w/L^3)$.
+
+## 2. Separation and high edges
+
+Write $s=\sqrt L H$, $Q=e^s$ and $R\asymp LH$. Throughout this section configurations are counted in a macroscopic interval, before any adaptive exit selection.
+
+* For failure of forward roughness protection sum $O(X F(d(q)+t)/(qL^2s^2))$ over the prime range and $O(R)$ offsets. For competing high ingress to a marked landing, after the average over the marked prime the other harmonic sum is $\ll1/s^2$ with weight $(\log r)^{-2}$. Both costs are $O(X/(L^2H))$. Equal labels at distinct nearby sources would force a nonzero multiple of 6 congruent to $0,\pm2\bmod q$ with absolute value below $q-2$, impossible.
+* For a collision of two exit blocks fix the offset $|u|<P$ and write $C=d(\ell')-d(\ell)+u$. The landing gap $>2R$ implies $|C|>R$, so $\ell\ne\ell'$ and at least one is $>R/3$. The mark primes are distinct from both last labels and from each other. The four centers are distinct. With $A=d(q)+t$, $A'=d(q')+t'$, the six differences up to signs are $A,A',C,A-C,A'+C,A'+C-A$. The sum over $q'$ then $q$ leaves only $F(C)$, averaged using the larger last label. The time choices cost $O(\min(R,\ell))$ on each side. Splitting at $R$ gives $\sum_\ell\min(R,\ell)/(\ell\log^2\ell)\ll R/\log^2R$. Hence the bound $O(XP(R/\log^2R)^2/L^4)=o(X/L^2)$ holds for the union of possible exits.
+* For a high ingress at an exit, an equal mark and ingress label would give the same impossible small source difference. Equality of the last source and the high source violates roughness protection. When the high source is the origin but its label differs from the mark, the second prime lies in a length $O(Q+R+P)$ interval about the mark, with reciprocal sum $O((Q+R+P)/q)$. The other cases use distinct pins at three distinct centers. The two mark-dependent factors average first, then $F(d(r)-d(\ell)+u)$ with the high label. This gives $O(XPR/(L^2s^2\log^2R))+o(X/L^2)$. All applications with a polynomial mark here have room for level $X^{1/10}$.
+* For two high labels at most $w e^{-s}$ the remaining interval after two pins has length $\gg e^{2s}$, so level $e^s$ and cutoff $e^{c_1s}$ are compatible. In a through pair with equal labels, $e(q)+u$ would have to be $0,\pm2\bmod q$. Its size and residue modulo 6 exclude that. The high collision case with equal labels was excluded above. Summing distinct-label pairs costs $O(XPH^2/s^4)$, sufficient here. The optional sharper split at $X^{1/4}$ also has room for the two variable logarithm weights in the small-product case. The top band costs $O(Xs/L^3)$ by dyadic Chebyshev bounds. Counting participating edges costs at most twice the pair count. Counting each configuration in $O(w)$ cuts, then using Markov and the lower bound on every cut, gives the simultaneous positive-proportion assertion. Descending prefix conflicts at other windows can be handled by taking one color of the forest with outdegree at most one. The stronger separation in this branch is for paths beginning at the landings.
+
+## 3. The actual implication and the scope of the stochastic bound
+
+A non-stop has a legal least move. In the strip, $p(x)>w$ implies $x-1,x+1$ are prime since $1<x-1<x+1<w^2$. A stop at a deleted edge has no such implication.
+
+In a shared deterministic policy, protection and high-edge deletion imply $s_b+h_b\le1$. Every visited block has an initial or incoming unit. Thus $M_t=n+A-V$ with distinct cross edges. The component bound $C\ge V-A$ holds also for parallel edges. One selected whole path per component is physically disjoint. The lifted states carrying the counter never enter this argument. The physical union has outdegree at most one and strict descent, so is a forest. Intersections of paths give the same components as this union.
+
+No high-through block means at most $t+1$ high steps. Internal travel costs less than $P$ in each visited block. At $t=\lceil L^2\rceil$ this gives displacement $o(w)$ by the cap and $Q=w^{o(1)}$. Thus no boundary stop is reachable. Every medium mover has $p(v)>\sqrt U$ since jumps with label $\le U$ preserve the block. The two-form upper sieve counts $O(w/\log^2 U)$ such vertices. Completing the horizon on disjoint paths consumes $t$ different ones per path. At most $|D|$ of the disjoint paths end before an exceptional edge. These are the precise reasons that the long-horizon inequality gives a true-terminal count of at least
+$$
+ n-M_t-|D|-O(w/(t\log^2 U)).
+$$
+
+For two different entry edges to one block used in one policy, the two decision prefixes cannot have met earlier. An earlier meeting would force identical continuations until one stops, and both must still enter the given block. Descent forbids a return. Prefixes may share the entry destination. The two sets of random choices are disjoint, so for fixed starts the sum of probabilities is bounded by the product of their entry marginals. Sum over distinct starts and enlarge to all ordered starts. Using one initial-medium term per occupied initial block, and unordered pairs for the remaining entries, gives exactly the upper bound by $C_M$. The subtraction of the sum of edge squares avoids pairing an edge with itself. The argument does not assert independent paths beyond contact. It does not equate block occupancy with meeting at a physical vertex.
+
+The auxiliary normalized Vandermonde equality follows by expanding the determinant on each sampled subset and subtracting the prime valuations of the factorials, the balanced counts. The lower bound with $\sum a_i^2$ follows from the diagonal correction and $\mathbb E[M(M-1)]=\mu^2-\sum a_i^2$. The CRT counterexample in §8 of the parent uses arbitrary starts, without the marked strip condition. The unit minor of a contact forest follows by successively deleting a leaf after one column per component has been removed. Hence the Smith-rank obstruction there does not carry a local-only rank loss. None of the external speculative arithmetic-tensor inputs is needed in these arguments.
+
+## 4. Reproduction
+
+Environment used for the checks was Node v24.24.0 and Python 3.12.16. From the repository root run
+
+```sh
+cd research/openai-tensor-arithmetic-core-round3
+node audit.mjs > /tmp/round3-pilot.json
+node forced-absorption.mjs > /tmp/round3-crt.json
+for n in 0 3 7 8
+do
+  node marked-audit.mjs "$n" > "/tmp/round3-$n.json"
+done
+cd ../twin-prime-paired-congruences
+python3 verify.py > /tmp/paired-results.json
+diff -u results.json /tmp/paired-results.json
+```
+
+The first six results were compared to the pinned pilot, CRT and four case JSON files. Five SHA-256 digests matched exactly. For case 0 the only differing JSON leaf was `vandermonde.logDet`, 96.24803911179738 on replay versus 96.24803911179741 stored. All integer data and the other reported fields agreed. These checks used the practical thresholds of the parent, including cap $w/2$ in the detailed tests.
+
+The independent [Python checks](verify.py) reconstruct all legal edges and the exceptional set on each of the four cut strips, verify the input protected rows' marks and least-factor exits, then compute the least-policy quantities from the reconstructed edges. The screen membership list is an input to this test. Exact comparisons with the parent cover $K$, exceptional-set size, stop counts, physical components and $M_t$ at $t=1,4,16,64$. [Results](results.json) also give the deterministic $C_M$ including path multiplicities. For example case 7 at 64 has 40 starts, $M=12$, $C_M=18$, 28 physical components, 16 exceptional stops and one horizon stop. Cases 7 and 8 only have one mark. These cases cannot establish the asymptotic hypotheses.
+
+The separate tests enumerate all $8!$ orders of eight paired symbols for both signs of the constructed differences, checking 322,560 individual pair equations. These are synthetic suffixes satisfying the two-source congruences. Their intervening low moves are not claimed realizable. An independent complete period of the true least-factor rule through 17 has 85,085 lattice sites, 22,275 gates and 218,357 unordered pairs of different starts meeting before or at a gate. The identity for the sum of squared gate loads gives 521,799 by either enumeration. These finite tests check bookkeeping, not the infinite estimates.
+
+## 5. Sources and boundary of verification
+
+The precursor [bounded exploration argument, §6](https://github.com/tara-sooo/A166944-Lean/blob/be34b7345ee3597fc55fb6829ae45d685ef88b53/research/etriel-exit-rank-crt-stars/README.md) motivates the transcript expansion. The new transfer uses the long-window distance bound, an exponentially small error for summing over gaps, and a simultaneous upper sieve for the original marks. The older reverse-degree result has a different rank and quantifier. This manuscript chooses a particular policy and a further screened cohort.
+
+For context on the status and limitations checked 13 December 2026, see [MathWorld, Twin Prime Conjecture](https://mathworld.wolfram.com/TwinPrimeConjecture.html), [Ford and Maynard, On the theory of prime-producing sieves, abstract](https://arxiv.org/abs/2407.14368) for their Type I/II framework, and the [withdrawal of arXiv:2511.12944, v3](https://arxiv.org/abs/2511.12944) for the incompatible claim found in the search. None is a premise of the trajectory estimates. No general impossibility statement for twin primes is drawn from them. This is not a priority survey or external review.
+
+The pinned Lean version in the project is v4.33.1. Lean, Lake and Elan were unavailable in this execution environment. No local compilation, axiom audit or formal verification of the base draft or new proofs is claimed. The formal A166944 tree, canonical solution and CI are unchanged.

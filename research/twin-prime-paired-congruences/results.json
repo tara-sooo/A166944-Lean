@@ -1,0 +1,251 @@
+{
+  "pairing": {
+    "checks": {
+      "negative_eta0": 80640,
+      "negative_eta1": 80640,
+      "positive_eta0": 80640,
+      "positive_eta1": 80640
+    },
+    "word_sign_cases": 80640
+  },
+  "period": {
+    "distinct_meeting_pairs": 218357,
+    "gates": 22275,
+    "max_load": 24,
+    "primes": [
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "sites": 85085,
+    "sum_squares": 521799
+  },
+  "round3": [
+    {
+      "K": 233,
+      "case": 0,
+      "checks": [
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 4,
+          "stops": {
+            "boundary": 0,
+            "exception": 0,
+            "horizon": 4,
+            "true": 0
+          },
+          "t": 1
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 4,
+          "stops": {
+            "boundary": 0,
+            "exception": 0,
+            "horizon": 3,
+            "true": 1
+          },
+          "t": 4
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 4,
+          "stops": {
+            "boundary": 0,
+            "exception": 3,
+            "horizon": 0,
+            "true": 1
+          },
+          "t": 16
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 4,
+          "stops": {
+            "boundary": 0,
+            "exception": 3,
+            "horizon": 0,
+            "true": 1
+          },
+          "t": 64
+        }
+      ],
+      "exceptions": 3695,
+      "protected": 4
+    },
+    {
+      "K": 537,
+      "case": 3,
+      "checks": [
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 6,
+          "stops": {
+            "boundary": 0,
+            "exception": 0,
+            "horizon": 6,
+            "true": 0
+          },
+          "t": 1
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 6,
+          "stops": {
+            "boundary": 0,
+            "exception": 0,
+            "horizon": 5,
+            "true": 1
+          },
+          "t": 4
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 6,
+          "stops": {
+            "boundary": 0,
+            "exception": 1,
+            "horizon": 3,
+            "true": 2
+          },
+          "t": 16
+        },
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 6,
+          "stops": {
+            "boundary": 0,
+            "exception": 1,
+            "horizon": 0,
+            "true": 5
+          },
+          "t": 64
+        }
+      ],
+      "exceptions": 3704,
+      "protected": 6
+    },
+    {
+      "K": 233,
+      "case": 7,
+      "checks": [
+        {
+          "CM": 0,
+          "M": 0,
+          "components": 40,
+          "stops": {
+            "boundary": 0,
+            "exception": 0,
+            "horizon": 39,
+            "true": 1
+          },
+          "t": 1
+        },
+        {
+          "CM": 3,
+          "M": 3,
+          "components": 37,
+          "stops": {
+            "boundary": 0,
+            "exception": 3,
+            "horizon": 31,
+            "true": 6
+          },
+          "t": 4
+        },
+        {
+          "CM": 13,
+          "M": 10,
+          "components": 30,
+          "stops": {
+            "boundary": 0,
+            "exception": 9,
+            "horizon": 13,
+            "true": 18
+          },
+          "t": 16
+        },
+        {
+          "CM": 18,
+          "M": 12,
+          "components": 28,
+          "stops": {
+            "boundary": 0,
+            "exception": 16,
+            "horizon": 1,
+            "true": 23
+          },
+          "t": 64
+        }
+      ],
+      "exceptions": 3695,
+      "protected": 40
+    },
+    {
+      "K": 537,
+      "case": 8,
+      "checks": [
+        {
+          "CM": 1,
+          "M": 1,
+          "components": 28,
+          "stops": {
+            "boundary": 0,
+            "exception": 3,
+            "horizon": 24,
+            "true": 1
+          },
+          "t": 1
+        },
+        {
+          "CM": 2,
+          "M": 2,
+          "components": 26,
+          "stops": {
+            "boundary": 0,
+            "exception": 8,
+            "horizon": 17,
+            "true": 3
+          },
+          "t": 4
+        },
+        {
+          "CM": 2,
+          "M": 2,
+          "components": 26,
+          "stops": {
+            "boundary": 0,
+            "exception": 18,
+            "horizon": 3,
+            "true": 7
+          },
+          "t": 16
+        },
+        {
+          "CM": 4,
+          "M": 4,
+          "components": 25,
+          "stops": {
+            "boundary": 0,
+            "exception": 20,
+            "horizon": 0,
+            "true": 8
+          },
+          "t": 64
+        }
+      ],
+      "exceptions": 9338,
+      "protected": 28
+    }
+  ]
+}
