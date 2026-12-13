@@ -1,0 +1,1017 @@
+{
+  "w": 300007,
+  "X": 11250525006,
+  "J": 3397658550,
+  "K": 537,
+  "cfg": {
+    "Q": 2500,
+    "R": 12,
+    "P": 6,
+    "q1": [
+      2503,
+      10007
+    ],
+    "q2": [
+      12007,
+      40009
+    ],
+    "pmin": 5
+  },
+  "candidate": 97,
+  "forward": 22,
+  "private": 6,
+  "allPossibleExitEdges": 27,
+  "distinctChosenExits": 6,
+  "chosenExitBlocks": 6,
+  "anyExitCollisionPairs": 0,
+  "windowsWithPossibleHighIngress": 0,
+  "protected": 6,
+  "initialTrueExits": 0,
+  "initialBoundaryExits": 0,
+  "originRank": {
+    "rank": 6,
+    "cut": 6,
+    "reachableVertices": 107237,
+    "reachableTrue": 1970,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "rankAll": {
+    "rank": 6,
+    "cut": 6,
+    "reachableVertices": 107226,
+    "reachableTrue": 1970,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "rankNontrivial": {
+    "rank": 6,
+    "cut": 6,
+    "reachableVertices": 107226,
+    "reachableTrue": 1970,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "bandRanks": {
+    "all": 6,
+    "removeTop": 6,
+    "removeHigh": 6,
+    "removeMediumCross": 0,
+    "protected": 6,
+    "protectedTrueNonterminal": 6
+  },
+  "highExceptions": {
+    "highEdges": 13302,
+    "top": 937,
+    "pairs": 486,
+    "through": 1264,
+    "removed": 3704
+  },
+  "policies": [
+    {
+      "mode": "least",
+      "limit": null,
+      "starts": 6,
+      "counts": {
+        "true": 6,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 75,
+      "maxMedium": 70,
+      "maxDisplacement": 73368,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 208
+    },
+    {
+      "mode": "greatest",
+      "limit": null,
+      "starts": 6,
+      "counts": {
+        "true": 6,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 165,
+      "maxMedium": 154,
+      "maxDisplacement": 400812,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 432
+    },
+    {
+      "mode": "prefer",
+      "limit": null,
+      "starts": 6,
+      "counts": {
+        "true": 6,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 106,
+      "maxMedium": 97,
+      "maxDisplacement": 133350,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 294
+    },
+    {
+      "mode": "least",
+      "limit": 1,
+      "starts": 6,
+      "counts": {
+        "true": 0,
+        "boundary": 0,
+        "horizon": 6,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 1,
+      "maxMedium": 1,
+      "maxDisplacement": 540,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 6
+    },
+    {
+      "mode": "least",
+      "limit": 4,
+      "starts": 6,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 5,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 4,
+      "maxMedium": 4,
+      "maxDisplacement": 17808,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 24
+    },
+    {
+      "mode": "least",
+      "limit": 16,
+      "starts": 6,
+      "counts": {
+        "true": 2,
+        "boundary": 0,
+        "horizon": 3,
+        "exception": 1
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 16,
+      "maxMedium": 16,
+      "maxDisplacement": 17808,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 76
+    },
+    {
+      "mode": "least",
+      "limit": 64,
+      "starts": 6,
+      "counts": {
+        "true": 5,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 1
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 42,
+      "maxMedium": 42,
+      "maxDisplacement": 17808,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 146
+    },
+    {
+      "mode": "prefer",
+      "limit": 1,
+      "starts": 6,
+      "counts": {
+        "true": 0,
+        "boundary": 0,
+        "horizon": 6,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 2,
+      "maxMedium": 1,
+      "maxDisplacement": 24054,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 7
+    },
+    {
+      "mode": "prefer",
+      "limit": 4,
+      "starts": 6,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 5,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 5,
+      "maxMedium": 4,
+      "maxDisplacement": 24084,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 25
+    },
+    {
+      "mode": "prefer",
+      "limit": 16,
+      "starts": 6,
+      "counts": {
+        "true": 2,
+        "boundary": 0,
+        "horizon": 4,
+        "exception": 0
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 17,
+      "maxMedium": 16,
+      "maxDisplacement": 24258,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 83
+    },
+    {
+      "mode": "prefer",
+      "limit": 64,
+      "starts": 6,
+      "counts": {
+        "true": 2,
+        "boundary": 0,
+        "horizon": 1,
+        "exception": 3
+      },
+      "uniqueEnds": 6,
+      "components": 6,
+      "physicalComponents": 6,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 72,
+      "maxMedium": 64,
+      "maxDisplacement": 121932,
+      "energy": 6,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 170
+    }
+  ],
+  "flowCosts": [
+    {
+      "mode": "uniform",
+      "t": 1,
+      "starts": 6,
+      "cost": 0.027777777777777776,
+      "ratio": 0.004629629629629629,
+      "terminalEnergy": 3.5833333333333335,
+      "counts": {
+        "true": 0,
+        "boundary": 0,
+        "horizon": 5.999999999999999,
+        "exception": 0
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 1,
+      "starts": 6,
+      "cost": 0.0625,
+      "ratio": 0.010416666666666666,
+      "terminalEnergy": 3.75,
+      "counts": {
+        "true": 0,
+        "boundary": 0,
+        "horizon": 6,
+        "exception": 0
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 4,
+      "starts": 6,
+      "cost": 0.27040064514746226,
+      "ratio": 0.04506677419124371,
+      "terminalEnergy": 1.0164314343278462,
+      "counts": {
+        "true": 0.75,
+        "boundary": 0,
+        "horizon": 4.7083333333333295,
+        "exception": 0.5416666666666666
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 4,
+      "starts": 6,
+      "cost": 0.30715904706790126,
+      "ratio": 0.05119317451131688,
+      "terminalEnergy": 1.0237509645061726,
+      "counts": {
+        "true": 0.75,
+        "boundary": 0,
+        "horizon": 4.666666666666664,
+        "exception": 0.5833333333333333
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 16,
+      "starts": 6,
+      "cost": 1.0053924416651494,
+      "ratio": 0.16756540694419156,
+      "terminalEnergy": 0.6323852076454813,
+      "counts": {
+        "true": 1.5612115440485963,
+        "boundary": 0,
+        "horizon": 3.015194716733153,
+        "exception": 1.4235937392182372
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 16,
+      "starts": 6,
+      "cost": 1.0738601227211897,
+      "ratio": 0.1789766871201983,
+      "terminalEnergy": 0.6966378122792969,
+      "counts": {
+        "true": 1.6462785234106392,
+        "boundary": 0,
+        "horizon": 2.589518113872013,
+        "exception": 1.76420336271735
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 64,
+      "starts": 6,
+      "cost": 1.3850253993292503,
+      "ratio": 0.23083756655487506,
+      "terminalEnergy": 0.6995455968611661,
+      "counts": {
+        "true": 3.064052678733428,
+        "boundary": 0.00023320371217993885,
+        "horizon": 0.44764773922610346,
+        "exception": 2.4880663783282935
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 64,
+      "starts": 6,
+      "cost": 1.3670347653719483,
+      "ratio": 0.2278391275619914,
+      "terminalEnergy": 0.7577924365259411,
+      "counts": {
+        "true": 2.8073422011308065,
+        "boundary": 0.0003263248782680547,
+        "horizon": 0.28541709761521106,
+        "exception": 2.906914376375796
+      }
+    }
+  ],
+  "vandermonde": {
+    "n": 6,
+    "logDet": 155.47589292095455,
+    "width": 179688
+  },
+  "privateRows": [
+    {
+      "origin": 3398295912,
+      "mark": 3853,
+      "second": 16979,
+      "landing": 3398292060,
+      "secondLanding": 3398278932,
+      "exit": 3398292042,
+      "prefix": [
+        3398292060,
+        3398292042
+      ],
+      "possible": [
+        3398292012,
+        3398291430,
+        3398292042,
+        3398291994
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398344110,
+      "mark": 7541,
+      "second": 19819,
+      "landing": 3398336568,
+      "secondLanding": 3398324292,
+      "exit": 3398336550,
+      "prefix": [
+        3398336568,
+        3398336550
+      ],
+      "possible": [
+        3398336550,
+        3398336544,
+        3398336526
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398356230,
+      "mark": 8377,
+      "second": 13933,
+      "landing": 3398347854,
+      "secondLanding": 3398342298,
+      "exit": 3398347836,
+      "prefix": [
+        3398347854,
+        3398347848,
+        3398347836
+      ],
+      "possible": [
+        3398347836,
+        3398347830,
+        3398347806
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398374080,
+      "mark": 6703,
+      "second": 13681,
+      "landing": 3398367378,
+      "secondLanding": 3398360400,
+      "exit": 3398367360,
+      "prefix": [
+        3398367378,
+        3398367366,
+        3398367360
+      ],
+      "possible": [
+        3398367360,
+        3398367354,
+        3398367342
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398464230,
+      "mark": 7433,
+      "second": 22303,
+      "landing": 3398456796,
+      "secondLanding": 3398441928,
+      "exit": 3398456778,
+      "prefix": [
+        3398456796,
+        3398456790,
+        3398456784,
+        3398456778
+      ],
+      "possible": [
+        3398456778,
+        3398456772
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398478762,
+      "mark": 7013,
+      "second": 12893,
+      "landing": 3398471748,
+      "secondLanding": 3398465868,
+      "exit": 3398471730,
+      "prefix": [
+        3398471748,
+        3398471736,
+        3398471730
+      ],
+      "possible": [
+        3398471730,
+        3398471718
+      ],
+      "highBad": false
+    }
+  ],
+  "protectedOrigins": [
+    3398295912,
+    3398344110,
+    3398356230,
+    3398374080,
+    3398464230,
+    3398478762
+  ]
+}
