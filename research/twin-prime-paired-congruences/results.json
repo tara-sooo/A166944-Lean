@@ -30,7 +30,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "4",
           "components": 4,
+          "degree_bound": "4",
+          "independent": 4,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 0,
@@ -42,7 +46,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "4",
           "components": 4,
+          "degree_bound": "4",
+          "independent": 4,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 0,
@@ -54,7 +62,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "4",
           "components": 4,
+          "degree_bound": "4",
+          "independent": 4,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 3,
@@ -66,7 +78,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "4",
           "components": 4,
+          "degree_bound": "4",
+          "independent": 4,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 3,
@@ -86,7 +102,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "6",
           "components": 6,
+          "degree_bound": "6",
+          "independent": 6,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 0,
@@ -98,7 +118,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "6",
           "components": 6,
+          "degree_bound": "6",
+          "independent": 6,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 0,
@@ -110,7 +134,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "6",
           "components": 6,
+          "degree_bound": "6",
+          "independent": 6,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 1,
@@ -122,7 +150,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "6",
           "components": 6,
+          "degree_bound": "6",
+          "independent": 6,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 1,
@@ -142,7 +174,11 @@
         {
           "CM": 0,
           "M": 0,
+          "aggregate": "40",
           "components": 40,
+          "degree_bound": "40",
+          "independent": 40,
+          "intersecting_pairs": 0,
           "stops": {
             "boundary": 0,
             "exception": 0,
@@ -154,7 +190,11 @@
         {
           "CM": 3,
           "M": 3,
+          "aggregate": "800/23",
           "components": 37,
+          "degree_bound": "37",
+          "independent": 37,
+          "intersecting_pairs": 3,
           "stops": {
             "boundary": 0,
             "exception": 3,
@@ -166,7 +206,11 @@
         {
           "CM": 13,
           "M": 10,
+          "aggregate": "800/33",
           "components": 30,
+          "degree_bound": "181/6",
+          "independent": 31,
+          "intersecting_pairs": 13,
           "stops": {
             "boundary": 0,
             "exception": 9,
@@ -178,7 +222,11 @@
         {
           "CM": 18,
           "M": 12,
+          "aggregate": "400/19",
           "components": 28,
+          "degree_bound": "847/30",
+          "independent": 29,
+          "intersecting_pairs": 18,
           "stops": {
             "boundary": 0,
             "exception": 16,
@@ -198,7 +246,11 @@
         {
           "CM": 1,
           "M": 1,
+          "aggregate": "392/15",
           "components": 28,
+          "degree_bound": "27",
+          "independent": 27,
+          "intersecting_pairs": 1,
           "stops": {
             "boundary": 0,
             "exception": 3,
@@ -210,7 +262,11 @@
         {
           "CM": 2,
           "M": 2,
+          "aggregate": "49/2",
           "components": 26,
+          "degree_bound": "26",
+          "independent": 26,
+          "intersecting_pairs": 2,
           "stops": {
             "boundary": 0,
             "exception": 8,
@@ -222,7 +278,11 @@
         {
           "CM": 2,
           "M": 2,
+          "aggregate": "49/2",
           "components": 26,
+          "degree_bound": "26",
+          "independent": 26,
+          "intersecting_pairs": 2,
           "stops": {
             "boundary": 0,
             "exception": 18,
@@ -234,7 +294,11 @@
         {
           "CM": 4,
           "M": 4,
+          "aggregate": "196/9",
           "components": 25,
+          "degree_bound": "25",
+          "independent": 25,
+          "intersecting_pairs": 3,
           "stops": {
             "boundary": 0,
             "exception": 20,

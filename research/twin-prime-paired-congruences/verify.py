@@ -4,6 +4,7 @@ Use Python 3.10 or newer, no third-party packages. Keep assertions enabled.
 """
 from collections import Counter, defaultdict
 from itertools import permutations, combinations
+from fractions import Fraction
 from pathlib import Path
 from math import isqrt
 import json
@@ -190,7 +191,10 @@ def round3(case):
         ends = Counter(dict.fromkeys(["boundary","true","horizon","exception"], 0))
         flow = defaultdict(Counter)
         vertices, taken = set(), set()
+        records = []
         for start in starts:
+            entries = {start//p0: None}
+            records.append(entries)
             x = start
             k = 0
             while True:
@@ -211,6 +215,8 @@ def round3(case):
                 y = x-step(p)
                 taken.add((x,p))
                 if x//p0 != y//p0:
+                    assert y//p0 not in entries
+                    entries[y//p0] = (x,p)
                     flow[y//p0][x,p] += 1
                     k += int(p < q0)
                 x = y
@@ -226,7 +232,40 @@ def round3(case):
         assert ends == ref["counts"] and excess == ref["M"]
         assert components == ref["physicalComponents"]
         assert len(s)-excess <= components and excess <= cm
-        checks.append(dict(t=t, M=excess, CM=cm, components=components, stops=dict(ends)))
+        # Pair costs from independent deterministic trajectories.
+        # Deduplication is by physical label/source, never by time index.
+        neighbors = [set() for _ in records]
+        for i, j0 in combinations(range(len(starts)), 2):
+            left, right = records[i], records[j0]
+            common = left.keys() & right.keys()
+            def counts_pair(block):
+                e, f = left[block], right[block]
+                return (e != f and (e is None or f is None or e[0] != f[0])
+                        and any(edge and edge[1] < q0 for edge in (e,f)))
+            if common:
+                assert counts_pair(max(common))
+                neighbors[i].add(j0)
+                neighbors[j0].add(i)
+            assert bool(common) == any(map(counts_pair, common))
+        pair_count = sum(map(len, neighbors))//2
+        row_bound = sum(Fraction(1,1+len(row)) for row in neighbors)
+        aggregate = Fraction(len(starts)**2, len(starts)+2*cm)
+        assert pair_count <= cm and row_bound >= aggregate
+        # A small exact maximum-independent-set computation, stripping
+        # isolated vertices at each branch. Used only on these sparse graphs.
+        def independence(active):
+            isolated = {v for v in active if not (active & neighbors[v])}
+            rem = active - isolated
+            if not rem:
+                return len(isolated)
+            v = max(rem, key=lambda k: len(rem & neighbors[k]))
+            rest = rem-{v}
+            return len(isolated)+max(independence(rest), 1+independence(rest-neighbors[v]))
+        alpha = independence(set(range(len(records))))
+        assert alpha >= row_bound
+        checks.append(dict(t=t, M=excess, CM=cm, components=components, stops=dict(ends),
+                           intersecting_pairs=pair_count, aggregate=str(aggregate),
+                           degree_bound=str(row_bound), independent=alpha))
     return dict(case=case, protected=len(starts), K=obj["K"], exceptions=len(bad), checks=checks)
 
 
