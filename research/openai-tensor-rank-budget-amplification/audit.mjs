@@ -1,0 +1,47 @@
+const audit = function audit(){
+ const check=(a,m)=>{if(!a)throw Error(m)};
+ const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a), mod=(x,p)=>((x%p)+p)%p;
+ const abs=x=>x<0n?-x:x;
+ function vp(x,p){x=abs(x);p=BigInt(p);if(!x)return Infinity;let s=0;while(x%p===0n){s++;x/=p}return s}
+ function det(M){let A=M.map(r=>r.map(BigInt)),n=A.length;if(n===0)return 1n;let sign=1n,old=1n;for(let k=0;k<n-1;k++){let i=k;while(i<n&&A[i][k]===0n)i++;if(i===n)return 0n;if(i!==k){[A[i],A[k]]=[A[k],A[i]];sign=-sign}let a=A[k][k];for(i=k+1;i<n;i++)for(let j=k+1;j<n;j++){let t=A[i][j]*a-A[i][k]*A[k][j];check(t%old===0n,"Bareiss");A[i][j]=t/old}for(i=k+1;i<n;i++)A[i][k]=0n;old=a}return sign*A[n-1][n-1]}
+ function rank(M,p){if(!M.length)return 0;let A=M.map(r=>r.map(x=>Number((BigInt(x)%BigInt(p)+BigInt(p))%BigInt(p)))),s=0;for(let j=0;j<A[0].length&&s<A.length;j++){let i=A.findIndex((r,i)=>i>=s&&r[j]);if(i<0)continue;[A[s],A[i]]=[A[i],A[s]];let v=1;while(mod(v*A[s][j],p)!==1)v++;for(let k=j;k<A[0].length;k++)A[s][k]=mod(A[s][k]*v,p);for(i=s+1;i<A.length;i++){let t=A[i][j];if(t)for(let k=j;k<A[0].length;k++)A[i][k]=mod(A[i][k]-t*A[s][k],p)}s++}return s}
+ function forest(M,c){if(!c)return {d:0,g:0};let par=Array.from({length:c},(_,i)=>i),adj=par.map(()=>[]),extra=[],d=0;function root(i){while(par[i]!==i)i=par[i];return i}for(let r of M){let l=r.reduce((a,b)=>a+b,0);if(!l)continue;let u=l===c?0:r.findIndex((v,j)=>v&&!r[(j+c-1)%c]);check(u>=0&&r.every((v,j)=>v===Number(mod(j-u,c)<l)),"not circular");let v=(u+l)%c;if(root(u)!==root(v)){par[root(u)]=root(v);adj[u].push([v,l]);adj[v].push([u,-l]);d++}else extra.push([u,v,l])}let g=0;for(let [u,v,l] of extra){let stack=[[u,-1,0]],z;while(stack.length){let [a,b,s]=stack.pop();if(a===v){z=s;break}for(let [t,w] of adj[a])if(t!==b)stack.push([t,a,s+w])}check(z!==undefined&&(l-z)%c===0,"winding");g=gcd(g,(l-z)/c)}return {d,g}}
+ let seed=937181;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/4294967296*n)}
+ function crt(a,b,h,rows,cols){let inv=1;while(a*inv%b!==1)inv++;let A=Array.from({length:a},()=>Array(b).fill(0));for(let k=0;k<h;k++)A[k%a][mod(inv*k,b)]=1;return rows.map(i=>cols.map(j=>A[i][j]))}
+ function verify(M,c){let {d,g}=forest(M,c),r=d+Number(g!==0);if(g){check(g<=Math.max(1,d),"bound");let lmax=Math.max(...M.map(row=>row.reduce((a,b)=>a+b,0)));check(g*c<=(d+1)*lmax,"length");for(let j=0;j<c;j++)check(g<=M.reduce((a,row)=>a+row[j],0),"column");}for(let p of [2,3,5,7,11,101])check(rank(M,p)===d+Number(g%p!==0),"rank");return {r,g,d}}
+ let crtTests=0,rankTests=0,torsion=0,sharp=0,minorTests=0,sharpExamples=[];
+ for(let a=2;a<=16;a++)for(let b=a+1;b<=23;b++)if(gcd(a,b)===1)for(let h=0;h<=a*b;h++){
+  let R=Array.from({length:a},(_,i)=>i),C=Array.from({length:b},(_,i)=>i);for(let j=0;j<2;j++){let rr=R.filter(()=>!j||rnd(4)>0),cc=C.filter(()=>!j||rnd(4)>0),M=crt(a,b,h,rr,cc),{g,d}=verify(M,cc.length);crtTests++;rankTests+=6;if(g>1){torsion++;if(g===d)sharp++}if(rr.length===cc.length&&rr.length<=8){let dd=abs(det(M));check(dd<=BigInt(Math.max(1,rr.length-1)),"minor bound");minorTests++}}
+ }
+ for(let r=2;r<=20;r++){let a=r,b=r+1,M=crt(a,b,r*r,Array.from({length:a},(_,i)=>i),Array.from({length:b},(_,i)=>i));let C=[];for(let j=0;j<b;j++)if(M.some(row=>!row[j]))C.push(j);let N=M.map(row=>C.map(j=>row[j])),v=verify(N,r);check(C.length===r&&v.g===r-1&&abs(det(N))===BigInt(r-1),"sharp family");sharpExamples.push({r,g:v.g,det:String(det(N))})}
+ let multi=0;for(let aa of [[2,3,5],[2,3,7],[3,4,5],[2,3,5,7]]){let N=aa.reduce((a,b)=>a*b,1);for(let h=0;h<=N;h+=Math.max(1,Math.floor(N/17)))for(let mask=1;mask<(1<<aa.length)-1;mask++){let A=aa.filter((_,i)=>mask>>i&1).reduce((a,b)=>a*b,1),B=N/A;let keep=aa.map(q=>Array.from({length:q},(_,i)=>i).filter(()=>rnd(5)>0));let R=Array.from({length:A},(_,i)=>i).filter(i=>aa.every((q,j)=>!(mask>>j&1)||keep[j].includes(i%q))),C=Array.from({length:B},(_,i)=>i).filter(i=>aa.every((q,j)=>mask>>j&1||keep[j].includes(i%q)));let inv=1;while(A*inv%B!==1)inv++;let W=Array.from({length:A},()=>Array(B).fill(0));for(let k=0;k<h;k++)W[k%A][mod(inv*k,B)]=1;let cc=C.map(j=>mod(inv*j,B)).sort((a,b)=>a-b);verify(R.map(i=>cc.map(j=>W[i][j])),cc.length);multi++}}
+ function binom(n,k){if(k<0||k>n)return 0n;let r=1n;for(let i=1;i<=k;i++)r=r*BigInt(n-i+1)/BigInt(i);return r}
+ function pow(a,b){return BigInt(a)**BigInt(b)}
+ function taylor(nodes,nu,tests){let a=Math.max(...tests.map(t=>t.a)),N=nodes.length*nu,cs=[1n],M=tests.reduce((z,t)=>z*pow(t.p,t.a),1n);
+  for(let j=1;j<a;j++){let x=0n,P=1n;for(let t of tests){let m=pow(t.p,t.a),goal=pow(t.delta,j)%m;while(x%m!==goal)x+=P;P*=m}cs.push(x)}
+  function E(){return nodes.flatMap(x=>Array.from({length:nu},(_,h)=>Array.from({length:N},(_,k)=>k<h?0n:binom(k,h)*pow(x,k-h))))}
+  let V=E(),C=Array.from({length:N},(_,i)=>Array.from({length:N},(_,k)=>k<i||k-i>=a?0n:binom(k,i)*cs[k-i]));check(det(C)===1n,"unitriangular");
+  let VD=1n;for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++)VD*=pow(nodes[j]-nodes[i],nu*nu);check(det(V)===VD,"confluent determinant");
+  let EC=V.map(row=>C[0].map((_,j)=>row.reduce((s,v,k)=>s+v*C[k][j],0n))),count=0;
+  for(let i=0;i<nodes.length;i++)for(let h=0;h<nu;h++)for(let k=0;k<N;k++){for(let t of tests){let p=pow(t.p,t.a),v=k<h?0n:binom(k,h)*pow(nodes[i]+t.delta,k-h);check((EC[i*nu+h][k]-v)%p===0n,"jet congruence")}if(h+a-1<nu){let v=0n;for(let j=0;j<a;j++)v+=cs[j]*binom(h+j,j)*V[i*nu+h+j][k];check(v===EC[i*nu+h][k],"jet leakage");count++}}
+  return {nodes,nu,tests,modulus:String(M),coefficients:cs.map(String),entriesChecked:count,leakageBound:nodes.length*Math.min(nu,a-1),detJetDigits:String(abs(VD)).length}
+ }
+ let jets=[taylor([0,1,3],5,[{p:5,a:3,delta:10},{p:7,a:2,delta:21},{p:11,a:2,delta:11}]),taylor([0,2,5],6,[{p:3,a:3,delta:6},{p:7,a:2,delta:14},{p:11,a:1,delta:22}]),taylor([1,4],7,[{p:2,a:4,delta:6},{p:5,a:3,delta:10}])];
+ function graph(w){let X=6*Math.floor(w*w/48),J=6*Math.floor(X/24),U=6*Math.floor((J+3*w)/6),n=(U-J)/6,spf=Array.from({length:X+2},(_,i)=>i);for(let i=2;i*i<=X+1;i++)if(spf[i]===i)for(let j=i*i;j<=X+1;j+=i)if(spf[j]===j)spf[j]=i;function factors(x){let a=[];while(x>1){let p=spf[x];a.push(p);while(x%p===0)x/=p}return a}let edges=[],stops=[],boundary=0,starts=[],id=0;for(let i=0;i<n;i++){let x=J+6*(i+1),f=[...new Set([...factors(x-1),...factors(x+1)])],p=Math.min(...f),a=f.filter(q=>q>=5&&q<=w&&q<=p*p).map(q=>({q,to:i-(q-(q%6===1?1:-1))/6}));if(x>=J+2*w)starts.push(i);if(!a.length||a.some(e=>e.to<0)){stops.push(i);if(a.length)boundary++;edges.push([])}else edges.push(a.map(e=>({...e,id:id++})))}
+  function flow(S,T,p){let N=2*n+2,src=2*n,sink=src+1,A=Array.from({length:N},()=>[]);function add(u,v,cost){let e={v,cap:1,cost,rev:A[v].length},r={v:u,cap:0,cost:-cost,rev:A[u].length};A[u].push(e);A[v].push(r);return e}for(let i=0;i<n;i++){add(2*i,2*i+1,0);for(let e of edges[i])add(2*i+1,2*e.to,Number(e.q===p))}let ss=S.map(i=>add(src,2*i,0)),tt=T.map(i=>add(2*i+1,sink,0)),f=0,c=0;
+   while(true){let d=Array(N).fill(Infinity),prev=Array(N),inq=Array(N).fill(false),q=[src];d[src]=0;inq[src]=true;for(let k=0;k<q.length;k++){let u=q[k];inq[u]=false;for(let i=0;i<A[u].length;i++){let e=A[u][i];if(e.cap&&d[e.v]>d[u]+e.cost){d[e.v]=d[u]+e.cost;prev[e.v]=[u,i];if(!inq[e.v]){q.push(e.v);inq[e.v]=true}}}}if(!Number.isFinite(d[sink]))break;for(let v=sink;v!==src;){let [u,i]=prev[v],e=A[u][i];e.cap--;A[v][e.rev].cap++;v=u}f++;c+=d[sink]}
+   return {f,c,S:S.filter((_,i)=>!ss[i].cap),T:T.filter((_,i)=>!tt[i].cap)}
+  }
+  let {f:r,S,T}=flow(starts,stops,0),primes=Array.from({length:w-1},(_,i)=>i+2).filter(p=>spf[p]===p),min=primes.map(p=>{let v=flow(S,T,p);check(v.f===r,"fixed minor flow");return v.c}),tmap=new Map(T.map((v,j)=>[v,j]));
+  function evalDet(z){let W=[];for(let i=0;i<n;i++){let a=Array(r).fill(0n);if(tmap.has(i))a[tmap.get(i)]=1n;else for(let e of edges[i])for(let j=0;j<r;j++)a[j]+=BigInt(e.q*z[e.id])*W[e.to][j];W.push(a)}return det(S.map(i=>W[i]))}
+  let gridResults=[];
+  for(let H of [2,4,16,64]){let nonzero=0,exact=0,best=null,least=null;for(let trial=0;trial<64;trial++){let z=Array.from({length:id},()=>rnd(H)),v=evalDet(z);if(v===0n)continue;nonzero++;let excess=0,loss=0,ex=[];for(let j=0;j<primes.length;j++){let d=vp(v,primes[j])-min[j];check(d>=0,"content bound");if(d){loss++;ex.push([primes[j],d]);excess+=d*Math.log(primes[j])}}if(!loss)exact++;if(best===null||excess<best){best=excess;least={detDigits:String(abs(v)).length,excessPrimes:ex,trial}}}
+   gridResults.push({H,nonzero,exact,bestWeightedExcess:best,least})
+  }
+  return {w,X,J,n,edges:id,starts:starts.length,boundary,stops:stops.length,r,primes:primes.length,intrinsic:primes.map((p,j)=>[p,min[j]]).filter(a=>a[1]),gridResults};
+ }
+ let graphs=[101,211,401,701,1009].map(graph);
+ let bern=0,frob=0;for(let p of [2,3,5])for(let t=1;t<=3;t++)for(let a=1;a<=t+1;a++){let m=p**t,step=p**Math.max(0,t-a+1),modulus=pow(p,a);for(let u=0;u<=m;u++){if(u%step!==0)check(binom(m,u)%modulus===0n,"Frobenius coefficients");frob++}for(let x=0;x<5;x++)for(let y=0;y<5;y++){let v=0n;for(let u=0;u<=m;u+=step)v=(v+binom(m,u)*pow(x,u)*pow(y,m-u))%modulus;check((pow(x+y,m)-v)%modulus===0n,"Frobenius evaluation");bern++}}
+ return {crtTests,rankTests,torsion,sharp,minorTests,sharpExamples,multiwayFlattenings:multi,jets,frobeniusCoefficientTests:frob,frobeniusEvaluations:bern,actualParallelEdge:{x:36,y:30,labels:[5,7],testPrimes:[2,5,7],booleanValues:[0,5,7,12],commonWeights:[2,1],value:17},graphs};
+};
+console.log(JSON.stringify(audit(), null, 2));
