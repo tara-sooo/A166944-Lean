@@ -1,0 +1,261 @@
+{
+  "checks": 33112,
+  "nontrivialSmithCases": 608,
+  "modularDropCases": 578,
+  "example": {
+    "a": 3,
+    "b": 4,
+    "H": 8,
+    "mode": 0,
+    "d": 2,
+    "g": 2,
+    "rows": [
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "budgetCases": 880,
+  "graphs": [
+    {
+      "w": 101,
+      "X": 1272,
+      "J": 318,
+      "starts": 17,
+      "boundary": 3,
+      "stops": 11,
+      "primeTests": [
+        {
+          "p": 2,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        },
+        {
+          "p": 3,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        },
+        {
+          "p": 5,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        },
+        {
+          "p": 7,
+          "flow": 4,
+          "witness": 4,
+          "allOne": 4
+        },
+        {
+          "p": 11,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        },
+        {
+          "p": 13,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        },
+        {
+          "p": 101,
+          "flow": 5,
+          "witness": 5,
+          "allOne": 5
+        }
+      ]
+    },
+    {
+      "w": 211,
+      "X": 5562,
+      "J": 1386,
+      "starts": 35,
+      "boundary": 5,
+      "stops": 20,
+      "primeTests": [
+        {
+          "p": 2,
+          "flow": 9,
+          "witness": 9,
+          "allOne": 7
+        },
+        {
+          "p": 3,
+          "flow": 9,
+          "witness": 9,
+          "allOne": 8
+        },
+        {
+          "p": 5,
+          "flow": 8,
+          "witness": 8,
+          "allOne": 7
+        },
+        {
+          "p": 7,
+          "flow": 8,
+          "witness": 8,
+          "allOne": 8
+        },
+        {
+          "p": 11,
+          "flow": 8,
+          "witness": 8,
+          "allOne": 8
+        },
+        {
+          "p": 13,
+          "flow": 9,
+          "witness": 9,
+          "allOne": 9
+        },
+        {
+          "p": 101,
+          "flow": 9,
+          "witness": 9,
+          "allOne": 9
+        }
+      ]
+    },
+    {
+      "w": 401,
+      "X": 20100,
+      "J": 5022,
+      "starts": 67,
+      "boundary": 11,
+      "stops": 29,
+      "primeTests": [
+        {
+          "p": 2,
+          "flow": 12,
+          "witness": 12,
+          "allOne": 10
+        },
+        {
+          "p": 3,
+          "flow": 12,
+          "witness": 12,
+          "allOne": 11
+        },
+        {
+          "p": 5,
+          "flow": 11,
+          "witness": 11,
+          "allOne": 11
+        },
+        {
+          "p": 7,
+          "flow": 12,
+          "witness": 12,
+          "allOne": 12
+        },
+        {
+          "p": 11,
+          "flow": 12,
+          "witness": 12,
+          "allOne": 12
+        },
+        {
+          "p": 13,
+          "flow": 11,
+          "witness": 11,
+          "allOne": 11
+        },
+        {
+          "p": 101,
+          "flow": 12,
+          "witness": 12,
+          "allOne": 12
+        }
+      ]
+    },
+    {
+      "w": 701,
+      "X": 61422,
+      "J": 15354,
+      "starts": 117,
+      "boundary": 10,
+      "stops": 37,
+      "primeTests": [
+        {
+          "p": 2,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 14
+        },
+        {
+          "p": 3,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 14
+        },
+        {
+          "p": 5,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 17
+        },
+        {
+          "p": 7,
+          "flow": 15,
+          "witness": 15,
+          "allOne": 15
+        },
+        {
+          "p": 11,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 17
+        },
+        {
+          "p": 13,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 17
+        },
+        {
+          "p": 101,
+          "flow": 17,
+          "witness": 17,
+          "allOne": 17
+        }
+      ]
+    }
+  ],
+  "crtCover": {
+    "x": 7808802,
+    "period": 8182698,
+    "primes": [
+      29,
+      31,
+      37,
+      41
+    ],
+    "centers": [
+      7808802,
+      7808808,
+      7808814,
+      7808820
+    ],
+    "survivors": 0
+  }
+}
