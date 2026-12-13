@@ -1,0 +1,968 @@
+{
+  "crtTests": 34626,
+  "rankTests": 207756,
+  "torsion": 2810,
+  "sharp": 143,
+  "minorTests": 202,
+  "sharpExamples": [
+    {
+      "r": 2,
+      "g": 1,
+      "det": "1"
+    },
+    {
+      "r": 3,
+      "g": 2,
+      "det": "-2"
+    },
+    {
+      "r": 4,
+      "g": 3,
+      "det": "-3"
+    },
+    {
+      "r": 5,
+      "g": 4,
+      "det": "4"
+    },
+    {
+      "r": 6,
+      "g": 5,
+      "det": "5"
+    },
+    {
+      "r": 7,
+      "g": 6,
+      "det": "-6"
+    },
+    {
+      "r": 8,
+      "g": 7,
+      "det": "-7"
+    },
+    {
+      "r": 9,
+      "g": 8,
+      "det": "8"
+    },
+    {
+      "r": 10,
+      "g": 9,
+      "det": "9"
+    },
+    {
+      "r": 11,
+      "g": 10,
+      "det": "-10"
+    },
+    {
+      "r": 12,
+      "g": 11,
+      "det": "-11"
+    },
+    {
+      "r": 13,
+      "g": 12,
+      "det": "12"
+    },
+    {
+      "r": 14,
+      "g": 13,
+      "det": "13"
+    },
+    {
+      "r": 15,
+      "g": 14,
+      "det": "-14"
+    },
+    {
+      "r": 16,
+      "g": 15,
+      "det": "-15"
+    },
+    {
+      "r": 17,
+      "g": 16,
+      "det": "16"
+    },
+    {
+      "r": 18,
+      "g": 17,
+      "det": "17"
+    },
+    {
+      "r": 19,
+      "g": 18,
+      "det": "-18"
+    },
+    {
+      "r": 20,
+      "g": 19,
+      "det": "-19"
+    }
+  ],
+  "multiwayFlattenings": 696,
+  "jets": [
+    {
+      "nodes": [
+        0,
+        1,
+        3
+      ],
+      "nu": 5,
+      "tests": [
+        {
+          "p": 5,
+          "a": 3,
+          "delta": 10
+        },
+        {
+          "p": 7,
+          "a": 2,
+          "delta": 21
+        },
+        {
+          "p": 11,
+          "a": 2,
+          "delta": 11
+        }
+      ],
+      "modulus": "741125",
+      "coefficients": [
+        "1",
+        "192885",
+        "148225"
+      ],
+      "entriesChecked": 135,
+      "leakageBound": 6,
+      "detJetDigits": 20
+    },
+    {
+      "nodes": [
+        0,
+        2,
+        5
+      ],
+      "nu": 6,
+      "tests": [
+        {
+          "p": 3,
+          "a": 3,
+          "delta": 6
+        },
+        {
+          "p": 7,
+          "a": 2,
+          "delta": 14
+        },
+        {
+          "p": 11,
+          "a": 1,
+          "delta": 22
+        }
+      ],
+      "modulus": "14553",
+      "coefficients": [
+        "1",
+        "3003",
+        "9702"
+      ],
+      "entriesChecked": 216,
+      "leakageBound": 6,
+      "detJetDigits": 54
+    },
+    {
+      "nodes": [
+        1,
+        4
+      ],
+      "nu": 7,
+      "tests": [
+        {
+          "p": 2,
+          "a": 4,
+          "delta": 6
+        },
+        {
+          "p": 5,
+          "a": 3,
+          "delta": 10
+        }
+      ],
+      "modulus": "2000",
+      "coefficients": [
+        "1",
+        "1510",
+        "100",
+        "1000"
+      ],
+      "entriesChecked": 112,
+      "leakageBound": 6,
+      "detJetDigits": 24
+    }
+  ],
+  "frobeniusCoefficientTests": 801,
+  "frobeniusEvaluations": 675,
+  "actualParallelEdge": {
+    "x": 36,
+    "y": 30,
+    "labels": [
+      5,
+      7
+    ],
+    "testPrimes": [
+      2,
+      5,
+      7
+    ],
+    "booleanValues": [
+      0,
+      5,
+      7,
+      12
+    ],
+    "commonWeights": [
+      2,
+      1
+    ],
+    "value": 17
+  },
+  "graphs": [
+    {
+      "w": 101,
+      "X": 1272,
+      "J": 318,
+      "n": 50,
+      "edges": 71,
+      "starts": 17,
+      "boundary": 3,
+      "stops": 11,
+      "r": 5,
+      "primes": 26,
+      "intrinsic": [
+        [
+          7,
+          1
+        ]
+      ],
+      "gridResults": [
+        {
+          "H": 2,
+          "nonzero": 14,
+          "exact": 0,
+          "bestWeightedExcess": 3.4339872044851463,
+          "least": {
+            "detDigits": 6,
+            "excessPrimes": [
+              [
+                31,
+                1
+              ]
+            ],
+            "trial": 46
+          }
+        },
+        {
+          "H": 4,
+          "nonzero": 42,
+          "exact": 0,
+          "bestWeightedExcess": 3.4657359027997265,
+          "least": {
+            "detDigits": 8,
+            "excessPrimes": [
+              [
+                2,
+                5
+              ]
+            ],
+            "trial": 22
+          }
+        },
+        {
+          "H": 16,
+          "nonzero": 63,
+          "exact": 0,
+          "bestWeightedExcess": 3.091042453358316,
+          "least": {
+            "detDigits": 12,
+            "excessPrimes": [
+              [
+                2,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "trial": 15
+          }
+        },
+        {
+          "H": 64,
+          "nonzero": 62,
+          "exact": 0,
+          "bestWeightedExcess": 4.007333185232471,
+          "least": {
+            "detDigits": 13,
+            "excessPrimes": [
+              [
+                5,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "trial": 58
+          }
+        }
+      ]
+    },
+    {
+      "w": 211,
+      "X": 5562,
+      "J": 1386,
+      "n": 105,
+      "edges": 171,
+      "starts": 35,
+      "boundary": 5,
+      "stops": 20,
+      "r": 9,
+      "primes": 47,
+      "intrinsic": [
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          137,
+          1
+        ]
+      ],
+      "gridResults": [
+        {
+          "H": 2,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 4,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 16,
+          "nonzero": 31,
+          "exact": 0,
+          "bestWeightedExcess": 21.99481821372254,
+          "least": {
+            "detDigits": 50,
+            "excessPrimes": [
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            "trial": 26
+          }
+        },
+        {
+          "H": 64,
+          "nonzero": 55,
+          "exact": 0,
+          "bestWeightedExcess": 39.40930361476237,
+          "least": {
+            "detDigits": 66,
+            "excessPrimes": [
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                23,
+                1
+              ],
+              [
+                37,
+                1
+              ],
+              [
+                59,
+                2
+              ]
+            ],
+            "trial": 43
+          }
+        }
+      ]
+    },
+    {
+      "w": 401,
+      "X": 20100,
+      "J": 5022,
+      "n": 200,
+      "edges": 342,
+      "starts": 67,
+      "boundary": 11,
+      "stops": 29,
+      "r": 12,
+      "primes": 79,
+      "intrinsic": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          137,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          191,
+          1
+        ],
+        [
+          251,
+          1
+        ],
+        [
+          311,
+          1
+        ]
+      ],
+      "gridResults": [
+        {
+          "H": 2,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 4,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 16,
+          "nonzero": 27,
+          "exact": 0,
+          "bestWeightedExcess": 55.118676418639325,
+          "least": {
+            "detDigits": 82,
+            "excessPrimes": [
+              [
+                2,
+                17
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                29,
+                1
+              ],
+              [
+                37,
+                1
+              ],
+              [
+                83,
+                1
+              ],
+              [
+                269,
+                1
+              ]
+            ],
+            "trial": 60
+          }
+        },
+        {
+          "H": 64,
+          "nonzero": 53,
+          "exact": 0,
+          "bestWeightedExcess": 62.761591788857274,
+          "least": {
+            "detDigits": 111,
+            "excessPrimes": [
+              [
+                2,
+                22
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                19,
+                1
+              ],
+              [
+                23,
+                1
+              ],
+              [
+                29,
+                1
+              ],
+              [
+                31,
+                1
+              ],
+              [
+                37,
+                2
+              ]
+            ],
+            "trial": 7
+          }
+        }
+      ]
+    },
+    {
+      "w": 701,
+      "X": 61422,
+      "J": 15354,
+      "n": 350,
+      "edges": 636,
+      "starts": 117,
+      "boundary": 10,
+      "stops": 37,
+      "r": 17,
+      "primes": 126,
+      "intrinsic": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          97,
+          1
+        ],
+        [
+          163,
+          1
+        ],
+        [
+          359,
+          1
+        ],
+        [
+          389,
+          2
+        ],
+        [
+          409,
+          1
+        ],
+        [
+          587,
+          1
+        ]
+      ],
+      "gridResults": [
+        {
+          "H": 2,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 4,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 16,
+          "nonzero": 22,
+          "exact": 0,
+          "bestWeightedExcess": 61.49324176873314,
+          "least": {
+            "detDigits": 145,
+            "excessPrimes": [
+              [
+                2,
+                23
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                17,
+                1
+              ],
+              [
+                239,
+                1
+              ],
+              [
+                271,
+                1
+              ]
+            ],
+            "trial": 10
+          }
+        },
+        {
+          "H": 64,
+          "nonzero": 58,
+          "exact": 0,
+          "bestWeightedExcess": 81.19261089036961,
+          "least": {
+            "detDigits": 214,
+            "excessPrimes": [
+              [
+                2,
+                23
+              ],
+              [
+                3,
+                21
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                17,
+                1
+              ],
+              [
+                19,
+                1
+              ],
+              [
+                397,
+                1
+              ]
+            ],
+            "trial": 58
+          }
+        }
+      ]
+    },
+    {
+      "w": 1009,
+      "X": 127260,
+      "J": 31812,
+      "n": 504,
+      "edges": 915,
+      "starts": 168,
+      "boundary": 12,
+      "stops": 58,
+      "r": 23,
+      "primes": 169,
+      "intrinsic": [
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          337,
+          1
+        ],
+        [
+          479,
+          1
+        ],
+        [
+          643,
+          1
+        ],
+        [
+          733,
+          1
+        ],
+        [
+          797,
+          1
+        ]
+      ],
+      "gridResults": [
+        {
+          "H": 2,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 4,
+          "nonzero": 0,
+          "exact": 0,
+          "bestWeightedExcess": null,
+          "least": null
+        },
+        {
+          "H": 16,
+          "nonzero": 31,
+          "exact": 0,
+          "bestWeightedExcess": 60.04428697635925,
+          "least": {
+            "detDigits": 148,
+            "excessPrimes": [
+              [
+                2,
+                21
+              ],
+              [
+                3,
+                13
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            "trial": 33
+          }
+        },
+        {
+          "H": 64,
+          "nonzero": 57,
+          "exact": 0,
+          "bestWeightedExcess": 71.42415578549121,
+          "least": {
+            "detDigits": 208,
+            "excessPrimes": [
+              [
+                2,
+                32
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                19,
+                2
+              ],
+              [
+                23,
+                3
+              ],
+              [
+                53,
+                1
+              ],
+              [
+                643,
+                1
+              ]
+            ],
+            "trial": 50
+          }
+        }
+      ]
+    }
+  ]
+}
