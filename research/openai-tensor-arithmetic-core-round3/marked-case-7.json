@@ -1,0 +1,2149 @@
+{
+  "w": 100003,
+  "X": 1250074998,
+  "J": 318769122,
+  "K": 233,
+  "cfg": {
+    "Q": 401,
+    "R": 6,
+    "P": 6,
+    "q1": [
+      409,
+      10007
+    ],
+    "q2": [
+      1,
+      1
+    ],
+    "pmin": 5,
+    "oneMark": true,
+    "sampleCap": 64
+  },
+  "candidate": 289,
+  "forward": 170,
+  "private": 64,
+  "allPossibleExitEdges": 193,
+  "distinctChosenExits": 64,
+  "chosenExitBlocks": 64,
+  "anyExitCollisionPairs": 2,
+  "windowsWithPossibleHighIngress": 22,
+  "protected": 40,
+  "initialTrueExits": 2,
+  "initialBoundaryExits": 0,
+  "originRank": {
+    "rank": 63,
+    "cut": 63,
+    "reachableVertices": 29709,
+    "reachableTrue": 677,
+    "reachableBoundary": 209,
+    "deficiency": 1
+  },
+  "rankAll": {
+    "rank": 64,
+    "cut": 64,
+    "reachableVertices": 29582,
+    "reachableTrue": 675,
+    "reachableBoundary": 209,
+    "deficiency": 0
+  },
+  "rankNontrivial": {
+    "rank": 62,
+    "cut": 62,
+    "reachableVertices": 29582,
+    "reachableTrue": 675,
+    "reachableBoundary": 209,
+    "deficiency": 0
+  },
+  "bandRanks": {
+    "all": 64,
+    "removeTop": 64,
+    "removeHigh": 44,
+    "removeMediumCross": 4,
+    "protected": 40,
+    "protectedTrueNonterminal": 39
+  },
+  "highExceptions": {
+    "highEdges": 8920,
+    "top": 429,
+    "pairs": 674,
+    "through": 1659,
+    "removed": 3695
+  },
+  "policies": [
+    {
+      "mode": "least",
+      "limit": null,
+      "starts": 40,
+      "counts": {
+        "true": 40,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 19,
+      "components": 19,
+      "physicalComponents": 19,
+      "D": 21,
+      "M": 21,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 246,
+      "maxMedium": 232,
+      "maxDisplacement": 57750,
+      "energy": 152,
+      "withinPairs": 56,
+      "withinGroupNormalizedVandermondeLog": 410.86447993891295,
+      "withinPairCongruences": [
+        [
+          5,
+          22
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "example": {
+        "starts": [
+          318970200,
+          318971214
+        ],
+        "end": 318926298,
+        "difference": 1014
+      },
+      "blockEdges": 813
+    },
+    {
+      "mode": "greatest",
+      "limit": null,
+      "starts": 40,
+      "counts": {
+        "true": 40,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 26,
+      "components": 26,
+      "physicalComponents": 26,
+      "D": 14,
+      "M": 14,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 132,
+      "maxMedium": 116,
+      "maxDisplacement": 198174,
+      "energy": 98,
+      "withinPairs": 29,
+      "withinGroupNormalizedVandermondeLog": 217.50320349161927,
+      "withinPairCongruences": [
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "example": {
+        "starts": [
+          318971772,
+          318973878
+        ],
+        "end": 318888930,
+        "difference": 2106
+      },
+      "blockEdges": 940
+    },
+    {
+      "mode": "prefer",
+      "limit": null,
+      "starts": 40,
+      "counts": {
+        "true": 40,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 17,
+      "components": 17,
+      "physicalComponents": 17,
+      "D": 23,
+      "M": 22,
+      "H": 1,
+      "highStart": 0,
+      "maxSteps": 105,
+      "maxMedium": 89,
+      "maxDisplacement": 36540,
+      "energy": 218,
+      "withinPairs": 89,
+      "withinGroupNormalizedVandermondeLog": 674.9866492852034,
+      "withinPairCongruences": [
+        [
+          5,
+          42
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          31,
+          3
+        ]
+      ],
+      "example": {
+        "starts": [
+          318961728,
+          318979596
+        ],
+        "end": 318961662,
+        "difference": 17868
+      },
+      "blockEdges": 509
+    },
+    {
+      "mode": "least",
+      "limit": 1,
+      "starts": 40,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 39,
+        "exception": 0
+      },
+      "uniqueEnds": 40,
+      "components": 40,
+      "physicalComponents": 40,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 2,
+      "maxMedium": 1,
+      "maxDisplacement": 4500,
+      "energy": 40,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 44
+    },
+    {
+      "mode": "least",
+      "limit": 4,
+      "starts": 40,
+      "counts": {
+        "true": 6,
+        "boundary": 0,
+        "horizon": 31,
+        "exception": 3
+      },
+      "uniqueEnds": 40,
+      "components": 37,
+      "physicalComponents": 37,
+      "D": 3,
+      "M": 3,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 6,
+      "maxMedium": 4,
+      "maxDisplacement": 4500,
+      "energy": 40,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 151
+    },
+    {
+      "mode": "least",
+      "limit": 16,
+      "starts": 40,
+      "counts": {
+        "true": 18,
+        "boundary": 0,
+        "horizon": 13,
+        "exception": 9
+      },
+      "uniqueEnds": 35,
+      "components": 30,
+      "physicalComponents": 30,
+      "D": 10,
+      "M": 10,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 18,
+      "maxMedium": 16,
+      "maxDisplacement": 16272,
+      "energy": 50,
+      "withinPairs": 5,
+      "withinGroupNormalizedVandermondeLog": 31.910269627297396,
+      "withinPairCongruences": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          318967818,
+          318971772
+        ],
+        "end": 318967542,
+        "difference": 3954
+      },
+      "blockEdges": 333
+    },
+    {
+      "mode": "least",
+      "limit": 64,
+      "starts": 40,
+      "counts": {
+        "true": 23,
+        "boundary": 0,
+        "horizon": 1,
+        "exception": 16
+      },
+      "uniqueEnds": 29,
+      "components": 28,
+      "physicalComponents": 28,
+      "D": 12,
+      "M": 12,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 70,
+      "maxMedium": 64,
+      "maxDisplacement": 18366,
+      "energy": 72,
+      "withinPairs": 16,
+      "withinGroupNormalizedVandermondeLog": 102.45678831662812,
+      "withinPairCongruences": [
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "example": {
+        "starts": [
+          318967818,
+          318971772
+        ],
+        "end": 318967542,
+        "difference": 3954
+      },
+      "blockEdges": 465
+    },
+    {
+      "mode": "prefer",
+      "limit": 1,
+      "starts": 40,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 39,
+        "exception": 0
+      },
+      "uniqueEnds": 40,
+      "components": 40,
+      "physicalComponents": 40,
+      "D": 0,
+      "M": 0,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 2,
+      "maxMedium": 1,
+      "maxDisplacement": 4500,
+      "energy": 40,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 46
+    },
+    {
+      "mode": "prefer",
+      "limit": 4,
+      "starts": 40,
+      "counts": {
+        "true": 6,
+        "boundary": 0,
+        "horizon": 29,
+        "exception": 5
+      },
+      "uniqueEnds": 40,
+      "components": 36,
+      "physicalComponents": 36,
+      "D": 4,
+      "M": 4,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 6,
+      "maxMedium": 4,
+      "maxDisplacement": 4500,
+      "energy": 40,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 155
+    },
+    {
+      "mode": "prefer",
+      "limit": 16,
+      "starts": 40,
+      "counts": {
+        "true": 13,
+        "boundary": 0,
+        "horizon": 6,
+        "exception": 21
+      },
+      "uniqueEnds": 36,
+      "components": 32,
+      "physicalComponents": 32,
+      "D": 8,
+      "M": 8,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 19,
+      "maxMedium": 16,
+      "maxDisplacement": 4500,
+      "energy": 48,
+      "withinPairs": 4,
+      "withinGroupNormalizedVandermondeLog": 26.89320344287085,
+      "withinPairCongruences": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "example": {
+        "starts": [
+          318967818,
+          318971772
+        ],
+        "end": 318967812,
+        "difference": 3954
+      },
+      "blockEdges": 295
+    },
+    {
+      "mode": "prefer",
+      "limit": 64,
+      "starts": 40,
+      "counts": {
+        "true": 14,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 26
+      },
+      "uniqueEnds": 30,
+      "components": 30,
+      "physicalComponents": 30,
+      "D": 10,
+      "M": 10,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 50,
+      "maxMedium": 45,
+      "maxDisplacement": 4500,
+      "energy": 72,
+      "withinPairs": 16,
+      "withinGroupNormalizedVandermondeLog": 103.09380887591612,
+      "withinPairCongruences": [
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "example": {
+        "starts": [
+          318970368,
+          318971214
+        ],
+        "end": 318969480,
+        "difference": 846
+      },
+      "blockEdges": 319
+    }
+  ],
+  "flowCosts": [
+    {
+      "mode": "uniform",
+      "t": 1,
+      "starts": 40,
+      "cost": 1.2517361111111112,
+      "ratio": 0.03129340277777778,
+      "terminalEnergy": 25.765624999999996,
+      "counts": {
+        "true": 1.5,
+        "boundary": 0,
+        "horizon": 37.50000000000001,
+        "exception": 1
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 1,
+      "starts": 40,
+      "cost": 1.2517361111111112,
+      "ratio": 0.03129340277777778,
+      "terminalEnergy": 26.487847222222218,
+      "counts": {
+        "true": 1.5,
+        "boundary": 0,
+        "horizon": 37.50000000000001,
+        "exception": 1
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 4,
+      "starts": 40,
+      "cost": 8.387714829609857,
+      "ratio": 0.20969287074024642,
+      "terminalEnergy": 9.979064378405551,
+      "counts": {
+        "true": 4.207407407407407,
+        "boundary": 0,
+        "horizon": 30.75416666666666,
+        "exception": 5.038425925925926
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 4,
+      "starts": 40,
+      "cost": 8.659738518357765,
+      "ratio": 0.21649346295894412,
+      "terminalEnergy": 11.664653929826825,
+      "counts": {
+        "true": 4.052083333333334,
+        "boundary": 0,
+        "horizon": 29.289120370370377,
+        "exception": 6.658796296296296
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 16,
+      "starts": 40,
+      "cost": 29.220880372097227,
+      "ratio": 0.7305220093024307,
+      "terminalEnergy": 10.481153377931602,
+      "counts": {
+        "true": 11.553166972365421,
+        "boundary": 0,
+        "horizon": 12.735860841702928,
+        "exception": 15.710972185931604
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 16,
+      "starts": 40,
+      "cost": 26.907151911446658,
+      "ratio": 0.6726787977861665,
+      "terminalEnergy": 13.72689042545014,
+      "counts": {
+        "true": 10.612316731030083,
+        "boundary": 0,
+        "horizon": 9.682019383147912,
+        "exception": 19.705663885821902
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 64,
+      "starts": 40,
+      "cost": 43.22013113185311,
+      "ratio": 1.0805032782963278,
+      "terminalEnergy": 13.849802787319371,
+      "counts": {
+        "true": 16.08369405484303,
+        "boundary": 0.00005943989654765014,
+        "horizon": 0.3215616005878521,
+        "exception": 23.59468490467152
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 64,
+      "starts": 40,
+      "cost": 34.8081555603919,
+      "ratio": 0.8702038890097976,
+      "terminalEnergy": 16.508230213646677,
+      "counts": {
+        "true": 13.397562195279622,
+        "boundary": 0.00003295962258463023,
+        "horizon": 0.09305332995490692,
+        "exception": 26.50935151514304
+      }
+    }
+  ],
+  "vandermonde": {
+    "n": 64,
+    "logDet": 12189.690776226173,
+    "width": 33432
+  },
+  "privateRows": [
+    {
+      "origin": 318970050,
+      "mark": 449,
+      "second": null,
+      "landing": 318969600,
+      "secondLanding": null,
+      "exit": 318969588,
+      "prefix": [
+        318969600,
+        318969588
+      ],
+      "possible": [
+        318969588
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318970368,
+      "mark": 1087,
+      "second": null,
+      "landing": 318969282,
+      "secondLanding": null,
+      "exit": 318969264,
+      "prefix": [
+        318969282,
+        318969264
+      ],
+      "possible": [
+        318969270,
+        318969264,
+        318969222,
+        318969168
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318970668,
+      "mark": 8929,
+      "second": null,
+      "landing": 318961740,
+      "secondLanding": null,
+      "exit": 318961728,
+      "prefix": [
+        318961740,
+        318961734,
+        318961728
+      ],
+      "possible": [
+        318961728,
+        318961716
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318970902,
+      "mark": 523,
+      "second": null,
+      "landing": 318970380,
+      "secondLanding": null,
+      "exit": 318970368,
+      "prefix": [
+        318970380,
+        318970374,
+        318970368
+      ],
+      "possible": [
+        318970368
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318971208,
+      "mark": 997,
+      "second": null,
+      "landing": 318970212,
+      "secondLanding": null,
+      "exit": 318970200,
+      "prefix": [
+        318970212,
+        318970206,
+        318970200
+      ],
+      "possible": [
+        318970200
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318971700,
+      "mark": 2383,
+      "second": null,
+      "landing": 318969318,
+      "secondLanding": null,
+      "exit": 318969300,
+      "prefix": [
+        318969318,
+        318969300
+      ],
+      "possible": [
+        318969300,
+        318969288,
+        318969270,
+        318969264
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318972318,
+      "mark": 1327,
+      "second": null,
+      "landing": 318970992,
+      "secondLanding": null,
+      "exit": 318970980,
+      "prefix": [
+        318970992,
+        318970980
+      ],
+      "possible": [
+        318970980,
+        318970974
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318972498,
+      "mark": 641,
+      "second": null,
+      "landing": 318971856,
+      "secondLanding": null,
+      "exit": 318971844,
+      "prefix": [
+        318971856,
+        318971850,
+        318971844
+      ],
+      "possible": [
+        318971844,
+        318971838
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318973020,
+      "mark": 5189,
+      "second": null,
+      "landing": 318967830,
+      "secondLanding": null,
+      "exit": 318967818,
+      "prefix": [
+        318967830,
+        318967824,
+        318967818
+      ],
+      "possible": [
+        318967818,
+        318967812
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318973098,
+      "mark": 1303,
+      "second": null,
+      "landing": 318971796,
+      "secondLanding": null,
+      "exit": 318971772,
+      "prefix": [
+        318971796,
+        318971790,
+        318971772
+      ],
+      "possible": [
+        318971772,
+        318971724,
+        318971460
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318973242,
+      "mark": 1811,
+      "second": null,
+      "landing": 318971430,
+      "secondLanding": null,
+      "exit": 318971418,
+      "prefix": [
+        318971430,
+        318971424,
+        318971418
+      ],
+      "possible": [
+        318971418,
+        318971406,
+        318971400,
+        318971388
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318973902,
+      "mark": 9967,
+      "second": null,
+      "landing": 318963936,
+      "secondLanding": null,
+      "exit": 318963918,
+      "prefix": [
+        318963936,
+        318963930,
+        318963918
+      ],
+      "possible": [
+        318963918,
+        318963906,
+        318963900
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318973932,
+      "mark": 2707,
+      "second": null,
+      "landing": 318971226,
+      "secondLanding": null,
+      "exit": 318971214,
+      "prefix": [
+        318971226,
+        318971220,
+        318971214
+      ],
+      "possible": [
+        318971214,
+        318971202
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318974100,
+      "mark": 821,
+      "second": null,
+      "landing": 318973278,
+      "secondLanding": null,
+      "exit": 318973254,
+      "prefix": [
+        318973278,
+        318973272,
+        318973254
+      ],
+      "possible": [
+        318973254,
+        318972918
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318974472,
+      "mark": 971,
+      "second": null,
+      "landing": 318973500,
+      "secondLanding": null,
+      "exit": 318973488,
+      "prefix": [
+        318973500,
+        318973494,
+        318973488
+      ],
+      "possible": [
+        318973488,
+        318973482,
+        318973476
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318974478,
+      "mark": 937,
+      "second": null,
+      "landing": 318973542,
+      "secondLanding": null,
+      "exit": 318973530,
+      "prefix": [
+        318973542,
+        318973536,
+        318973530
+      ],
+      "possible": [
+        318973530
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318974808,
+      "mark": 911,
+      "second": null,
+      "landing": 318973896,
+      "secondLanding": null,
+      "exit": 318973878,
+      "prefix": [
+        318973896,
+        318973890,
+        318973878
+      ],
+      "possible": [
+        318973878,
+        318973848,
+        318973884
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318974940,
+      "mark": 643,
+      "second": null,
+      "landing": 318974298,
+      "secondLanding": null,
+      "exit": 318974280,
+      "prefix": [
+        318974298,
+        318974292,
+        318974280
+      ],
+      "possible": [
+        318974280,
+        318974262
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318975990,
+      "mark": 1193,
+      "second": null,
+      "landing": 318974796,
+      "secondLanding": null,
+      "exit": 318974784,
+      "prefix": [
+        318974796,
+        318974790,
+        318974784
+      ],
+      "possible": [
+        318974784,
+        318974772
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318976368,
+      "mark": 2113,
+      "second": null,
+      "landing": 318974256,
+      "secondLanding": null,
+      "exit": 318974238,
+      "prefix": [
+        318974256,
+        318974250,
+        318974238
+      ],
+      "possible": [
+        318974238
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318977178,
+      "mark": 523,
+      "second": null,
+      "landing": 318976656,
+      "secondLanding": null,
+      "exit": 318976644,
+      "prefix": [
+        318976656,
+        318976650,
+        318976644
+      ],
+      "possible": [
+        318976644,
+        318976638
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318977358,
+      "mark": 941,
+      "second": null,
+      "landing": 318976416,
+      "secondLanding": null,
+      "exit": 318976398,
+      "prefix": [
+        318976416,
+        318976410,
+        318976398
+      ],
+      "possible": [
+        318976398
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318977412,
+      "mark": 733,
+      "second": null,
+      "landing": 318976680,
+      "secondLanding": null,
+      "exit": 318976668,
+      "prefix": [
+        318976680,
+        318976674,
+        318976668
+      ],
+      "possible": [
+        318976668,
+        318976650,
+        318976638
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318978198,
+      "mark": 1009,
+      "second": null,
+      "landing": 318977190,
+      "secondLanding": null,
+      "exit": 318977178,
+      "prefix": [
+        318977190,
+        318977178
+      ],
+      "possible": [
+        318977178,
+        318977076
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318978432,
+      "mark": 1999,
+      "second": null,
+      "landing": 318976434,
+      "secondLanding": null,
+      "exit": 318976422,
+      "prefix": [
+        318976434,
+        318976428,
+        318976422
+      ],
+      "possible": [
+        318976422,
+        318976416,
+        318976410
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318978852,
+      "mark": 593,
+      "second": null,
+      "landing": 318978258,
+      "secondLanding": null,
+      "exit": 318978246,
+      "prefix": [
+        318978258,
+        318978246
+      ],
+      "possible": [
+        318978240,
+        318978234,
+        318978222,
+        318978246,
+        318978216
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318979230,
+      "mark": 1171,
+      "second": null,
+      "landing": 318978060,
+      "secondLanding": null,
+      "exit": 318978042,
+      "prefix": [
+        318978060,
+        318978042
+      ],
+      "possible": [
+        318978048,
+        318978042,
+        318978036,
+        318978030,
+        318977922
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318979980,
+      "mark": 1069,
+      "second": null,
+      "landing": 318978912,
+      "secondLanding": null,
+      "exit": 318978900,
+      "prefix": [
+        318978912,
+        318978900
+      ],
+      "possible": [
+        318978900,
+        318978894,
+        318978888
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318980088,
+      "mark": 811,
+      "second": null,
+      "landing": 318979278,
+      "secondLanding": null,
+      "exit": 318979260,
+      "prefix": [
+        318979278,
+        318979260
+      ],
+      "possible": [
+        318979260,
+        318979224
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318980202,
+      "mark": 859,
+      "second": null,
+      "landing": 318979344,
+      "secondLanding": null,
+      "exit": 318979332,
+      "prefix": [
+        318979344,
+        318979338,
+        318979332
+      ],
+      "possible": [
+        318979332
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318980280,
+      "mark": 887,
+      "second": null,
+      "landing": 318979392,
+      "secondLanding": null,
+      "exit": 318979374,
+      "prefix": [
+        318979392,
+        318979374
+      ],
+      "possible": [
+        318979380,
+        318979362,
+        318979374,
+        318979122
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318980862,
+      "mark": 1249,
+      "second": null,
+      "landing": 318979614,
+      "secondLanding": null,
+      "exit": 318979596,
+      "prefix": [
+        318979614,
+        318979608,
+        318979596
+      ],
+      "possible": [
+        318979596
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318981912,
+      "mark": 4909,
+      "second": null,
+      "landing": 318977004,
+      "secondLanding": null,
+      "exit": 318976986,
+      "prefix": [
+        318977004,
+        318976998,
+        318976986
+      ],
+      "possible": [
+        318976986,
+        318976980
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318982998,
+      "mark": 827,
+      "second": null,
+      "landing": 318982170,
+      "secondLanding": null,
+      "exit": 318982158,
+      "prefix": [
+        318982170,
+        318982158
+      ],
+      "possible": [
+        318982158,
+        318982146,
+        318982152,
+        318982092
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318983280,
+      "mark": 8059,
+      "second": null,
+      "landing": 318975222,
+      "secondLanding": null,
+      "exit": 318975210,
+      "prefix": [
+        318975222,
+        318975216,
+        318975210
+      ],
+      "possible": [
+        318975210,
+        318975204
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318983448,
+      "mark": 617,
+      "second": null,
+      "landing": 318982830,
+      "secondLanding": null,
+      "exit": 318982818,
+      "prefix": [
+        318982830,
+        318982818
+      ],
+      "possible": [
+        318982818,
+        318982788
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318983880,
+      "mark": 461,
+      "second": null,
+      "landing": 318983418,
+      "secondLanding": null,
+      "exit": 318983400,
+      "prefix": [
+        318983418,
+        318983400
+      ],
+      "possible": [
+        318983406,
+        318983400,
+        318983376
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318984642,
+      "mark": 577,
+      "second": null,
+      "landing": 318984066,
+      "secondLanding": null,
+      "exit": 318984048,
+      "prefix": [
+        318984066,
+        318984060,
+        318984048
+      ],
+      "possible": [
+        318984048,
+        318984018
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318984648,
+      "mark": 1553,
+      "second": null,
+      "landing": 318983094,
+      "secondLanding": null,
+      "exit": 318983070,
+      "prefix": [
+        318983094,
+        318983088,
+        318983070
+      ],
+      "possible": [
+        318983070,
+        318983058,
+        318983028,
+        318983082
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318985860,
+      "mark": 1609,
+      "second": null,
+      "landing": 318984252,
+      "secondLanding": null,
+      "exit": 318984240,
+      "prefix": [
+        318984252,
+        318984246,
+        318984240
+      ],
+      "possible": [
+        318984240,
+        318984222,
+        318984204
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318986532,
+      "mark": 1129,
+      "second": null,
+      "landing": 318985404,
+      "secondLanding": null,
+      "exit": 318985380,
+      "prefix": [
+        318985404,
+        318985398,
+        318985380
+      ],
+      "possible": [
+        318985380,
+        318985362,
+        318985326,
+        318985392
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318986820,
+      "mark": 7079,
+      "second": null,
+      "landing": 318979740,
+      "secondLanding": null,
+      "exit": 318979728,
+      "prefix": [
+        318979740,
+        318979728
+      ],
+      "possible": [
+        318979728,
+        318979716,
+        318979710,
+        318979692
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318986892,
+      "mark": 4751,
+      "second": null,
+      "landing": 318982140,
+      "secondLanding": null,
+      "exit": 318982128,
+      "prefix": [
+        318982140,
+        318982134,
+        318982128
+      ],
+      "possible": [
+        318982128,
+        318982116
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318987048,
+      "mark": 6053,
+      "second": null,
+      "landing": 318980994,
+      "secondLanding": null,
+      "exit": 318980976,
+      "prefix": [
+        318980994,
+        318980988,
+        318980976
+      ],
+      "possible": [
+        318980976,
+        318980970
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318987480,
+      "mark": 491,
+      "second": null,
+      "landing": 318986988,
+      "secondLanding": null,
+      "exit": 318986976,
+      "prefix": [
+        318986988,
+        318986976
+      ],
+      "possible": [
+        318986976,
+        318986886
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318988470,
+      "mark": 647,
+      "second": null,
+      "landing": 318987822,
+      "secondLanding": null,
+      "exit": 318987810,
+      "prefix": [
+        318987822,
+        318987816,
+        318987810
+      ],
+      "possible": [
+        318987810
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318988530,
+      "mark": 4793,
+      "second": null,
+      "landing": 318983736,
+      "secondLanding": null,
+      "exit": 318983718,
+      "prefix": [
+        318983736,
+        318983730,
+        318983718
+      ],
+      "possible": [
+        318983718,
+        318983700,
+        318983688
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318989220,
+      "mark": 3413,
+      "second": null,
+      "landing": 318985806,
+      "secondLanding": null,
+      "exit": 318985788,
+      "prefix": [
+        318985806,
+        318985800,
+        318985788
+      ],
+      "possible": [
+        318985788,
+        318985740
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318989550,
+      "mark": 6317,
+      "second": null,
+      "landing": 318983232,
+      "secondLanding": null,
+      "exit": 318983220,
+      "prefix": [
+        318983232,
+        318983226,
+        318983220
+      ],
+      "possible": [
+        318983220,
+        318983214
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318989730,
+      "mark": 523,
+      "second": null,
+      "landing": 318989208,
+      "secondLanding": null,
+      "exit": 318989190,
+      "prefix": [
+        318989208,
+        318989202,
+        318989190
+      ],
+      "possible": [
+        318989190,
+        318989196
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318989970,
+      "mark": 857,
+      "second": null,
+      "landing": 318989112,
+      "secondLanding": null,
+      "exit": 318989100,
+      "prefix": [
+        318989112,
+        318989106,
+        318989100
+      ],
+      "possible": [
+        318989100,
+        318989088
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318990018,
+      "mark": 991,
+      "second": null,
+      "landing": 318989028,
+      "secondLanding": null,
+      "exit": 318989010,
+      "prefix": [
+        318989028,
+        318989022,
+        318989010
+      ],
+      "possible": [
+        318989010
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318990672,
+      "mark": 8839,
+      "second": null,
+      "landing": 318981834,
+      "secondLanding": null,
+      "exit": 318981810,
+      "prefix": [
+        318981834,
+        318981828,
+        318981810
+      ],
+      "possible": [
+        318981810
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318991062,
+      "mark": 5381,
+      "second": null,
+      "landing": 318985680,
+      "secondLanding": null,
+      "exit": 318985668,
+      "prefix": [
+        318985680,
+        318985674,
+        318985668
+      ],
+      "possible": [
+        318985668
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318992238,
+      "mark": 499,
+      "second": null,
+      "landing": 318991740,
+      "secondLanding": null,
+      "exit": 318991728,
+      "prefix": [
+        318991740,
+        318991728
+      ],
+      "possible": [
+        318991728,
+        318991722
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318992622,
+      "mark": 2857,
+      "second": null,
+      "landing": 318989766,
+      "secondLanding": null,
+      "exit": 318989748,
+      "prefix": [
+        318989766,
+        318989760,
+        318989748
+      ],
+      "possible": [
+        318989748
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318993210,
+      "mark": 1373,
+      "second": null,
+      "landing": 318991836,
+      "secondLanding": null,
+      "exit": 318991818,
+      "prefix": [
+        318991836,
+        318991830,
+        318991818
+      ],
+      "possible": [
+        318991818,
+        318991800
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318993978,
+      "mark": 823,
+      "second": null,
+      "landing": 318993156,
+      "secondLanding": null,
+      "exit": 318993132,
+      "prefix": [
+        318993156,
+        318993150,
+        318993132
+      ],
+      "possible": [
+        318993132,
+        318993144
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318994830,
+      "mark": 3907,
+      "second": null,
+      "landing": 318990924,
+      "secondLanding": null,
+      "exit": 318990912,
+      "prefix": [
+        318990924,
+        318990918,
+        318990912
+      ],
+      "possible": [
+        318990912,
+        318990906
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318995112,
+      "mark": 857,
+      "second": null,
+      "landing": 318994254,
+      "secondLanding": null,
+      "exit": 318994242,
+      "prefix": [
+        318994254,
+        318994248,
+        318994242
+      ],
+      "possible": [
+        318994242,
+        318994236,
+        318994230,
+        318994218
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318995862,
+      "mark": 1427,
+      "second": null,
+      "landing": 318994434,
+      "secondLanding": null,
+      "exit": 318994416,
+      "prefix": [
+        318994434,
+        318994428,
+        318994416
+      ],
+      "possible": [
+        318994416,
+        318994404,
+        318994392
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318995952,
+      "mark": 1879,
+      "second": null,
+      "landing": 318994074,
+      "secondLanding": null,
+      "exit": 318994062,
+      "prefix": [
+        318994074,
+        318994068,
+        318994062
+      ],
+      "possible": [
+        318994062,
+        318994050
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 318995982,
+      "mark": 809,
+      "second": null,
+      "landing": 318995172,
+      "secondLanding": null,
+      "exit": 318995160,
+      "prefix": [
+        318995172,
+        318995166,
+        318995160
+      ],
+      "possible": [
+        318995160,
+        318995142
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 318996192,
+      "mark": 1409,
+      "second": null,
+      "landing": 318994782,
+      "secondLanding": null,
+      "exit": 318994770,
+      "prefix": [
+        318994782,
+        318994776,
+        318994770
+      ],
+      "possible": [
+        318994770,
+        318994764,
+        318994734
+      ],
+      "highBad": true
+    }
+  ],
+  "protectedOrigins": [
+    318970668,
+    318970902,
+    318971208,
+    318972318,
+    318972498,
+    318973020,
+    318973098,
+    318973902,
+    318973932,
+    318974100,
+    318974472,
+    318974478,
+    318974808,
+    318974940,
+    318976368,
+    318977358,
+    318978198,
+    318979980,
+    318980088,
+    318980202,
+    318980862,
+    318982998,
+    318983280,
+    318983448,
+    318983880,
+    318984642,
+    318986892,
+    318987048,
+    318988470,
+    318988530,
+    318989550,
+    318989730,
+    318989970,
+    318990018,
+    318991062,
+    318992238,
+    318992622,
+    318993210,
+    318993978,
+    318995982
+  ]
+}
