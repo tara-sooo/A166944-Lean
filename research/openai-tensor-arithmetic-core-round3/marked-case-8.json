@@ -1,0 +1,2239 @@
+{
+  "w": 300007,
+  "X": 11250525006,
+  "J": 3397658550,
+  "K": 537,
+  "cfg": {
+    "Q": 2500,
+    "R": 12,
+    "P": 30,
+    "q1": [
+      2503,
+      40009
+    ],
+    "q2": [
+      1,
+      1
+    ],
+    "pmin": 5,
+    "oneMark": true,
+    "sampleCap": 64
+  },
+  "candidate": 261,
+  "forward": 145,
+  "private": 64,
+  "allPossibleExitEdges": 268,
+  "distinctChosenExits": 64,
+  "chosenExitBlocks": 64,
+  "anyExitCollisionPairs": 6,
+  "windowsWithPossibleHighIngress": 33,
+  "protected": 28,
+  "initialTrueExits": 3,
+  "initialBoundaryExits": 0,
+  "originRank": {
+    "rank": 64,
+    "cut": 64,
+    "reachableVertices": 85038,
+    "reachableTrue": 1559,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "rankAll": {
+    "rank": 64,
+    "cut": 64,
+    "reachableVertices": 84615,
+    "reachableTrue": 1551,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "rankNontrivial": {
+    "rank": 61,
+    "cut": 61,
+    "reachableVertices": 84615,
+    "reachableTrue": 1551,
+    "reachableBoundary": 467,
+    "deficiency": 0
+  },
+  "bandRanks": {
+    "all": 64,
+    "removeTop": 64,
+    "removeHigh": 56,
+    "removeMediumCross": 6,
+    "protected": 28,
+    "protectedTrueNonterminal": 28
+  },
+  "highExceptions": {
+    "highEdges": 13302,
+    "top": 937,
+    "pairs": 2534,
+    "through": 5190,
+    "removed": 9338
+  },
+  "policies": [
+    {
+      "mode": "least",
+      "limit": null,
+      "starts": 28,
+      "counts": {
+        "true": 28,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 18,
+      "components": 18,
+      "physicalComponents": 18,
+      "D": 12,
+      "M": 12,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 218,
+      "maxMedium": 94,
+      "maxDisplacement": 117438,
+      "energy": 74,
+      "withinPairs": 23,
+      "withinGroupNormalizedVandermondeLog": 202.7113399988344,
+      "withinPairCongruences": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398255958,
+          3398270622
+        ],
+        "end": 3398182518,
+        "difference": 14664
+      },
+      "blockEdges": 485
+    },
+    {
+      "mode": "greatest",
+      "limit": null,
+      "starts": 28,
+      "counts": {
+        "true": 27,
+        "boundary": 1,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 23,
+      "components": 17,
+      "physicalComponents": 23,
+      "D": 13,
+      "M": 13,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 166,
+      "maxMedium": 101,
+      "maxDisplacement": 598140,
+      "energy": 40,
+      "withinPairs": 6,
+      "withinGroupNormalizedVandermondeLog": 56.215074834552404,
+      "withinPairCongruences": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398255262,
+          3398264496
+        ],
+        "end": 3398230398,
+        "difference": 9234
+      },
+      "blockEdges": 637
+    },
+    {
+      "mode": "prefer",
+      "limit": null,
+      "starts": 28,
+      "counts": {
+        "true": 28,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 0
+      },
+      "uniqueEnds": 21,
+      "components": 20,
+      "physicalComponents": 21,
+      "D": 8,
+      "M": 8,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 147,
+      "maxMedium": 67,
+      "maxDisplacement": 175338,
+      "energy": 44,
+      "withinPairs": 8,
+      "withinGroupNormalizedVandermondeLog": 71.90277865559631,
+      "withinPairCongruences": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398255958,
+          3398292042
+        ],
+        "end": 3398186088,
+        "difference": 36084
+      },
+      "blockEdges": 539
+    },
+    {
+      "mode": "least",
+      "limit": 1,
+      "starts": 28,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 24,
+        "exception": 3
+      },
+      "uniqueEnds": 28,
+      "components": 27,
+      "physicalComponents": 28,
+      "D": 1,
+      "M": 1,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 4,
+      "maxMedium": 1,
+      "maxDisplacement": 4224,
+      "energy": 28,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 25
+    },
+    {
+      "mode": "least",
+      "limit": 4,
+      "starts": 28,
+      "counts": {
+        "true": 3,
+        "boundary": 0,
+        "horizon": 17,
+        "exception": 8
+      },
+      "uniqueEnds": 26,
+      "components": 26,
+      "physicalComponents": 26,
+      "D": 2,
+      "M": 2,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 12,
+      "maxMedium": 4,
+      "maxDisplacement": 10446,
+      "energy": 32,
+      "withinPairs": 2,
+      "withinGroupNormalizedVandermondeLog": 14.913818800415015,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 86
+    },
+    {
+      "mode": "least",
+      "limit": 16,
+      "starts": 28,
+      "counts": {
+        "true": 7,
+        "boundary": 0,
+        "horizon": 3,
+        "exception": 18
+      },
+      "uniqueEnds": 26,
+      "components": 26,
+      "physicalComponents": 26,
+      "D": 2,
+      "M": 2,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 38,
+      "maxMedium": 16,
+      "maxDisplacement": 10662,
+      "energy": 32,
+      "withinPairs": 2,
+      "withinGroupNormalizedVandermondeLog": 14.913818800415015,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 184
+    },
+    {
+      "mode": "least",
+      "limit": 64,
+      "starts": 28,
+      "counts": {
+        "true": 8,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 20
+      },
+      "uniqueEnds": 25,
+      "components": 25,
+      "physicalComponents": 25,
+      "D": 4,
+      "M": 4,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 71,
+      "maxMedium": 30,
+      "maxDisplacement": 73440,
+      "energy": 34,
+      "withinPairs": 3,
+      "withinGroupNormalizedVandermondeLog": 21.755434276892608,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 215
+    },
+    {
+      "mode": "prefer",
+      "limit": 1,
+      "starts": 28,
+      "counts": {
+        "true": 1,
+        "boundary": 0,
+        "horizon": 24,
+        "exception": 3
+      },
+      "uniqueEnds": 28,
+      "components": 27,
+      "physicalComponents": 28,
+      "D": 1,
+      "M": 1,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 6,
+      "maxMedium": 1,
+      "maxDisplacement": 24078,
+      "energy": 28,
+      "withinPairs": 0,
+      "withinGroupNormalizedVandermondeLog": 0,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": null,
+      "blockEdges": 27
+    },
+    {
+      "mode": "prefer",
+      "limit": 4,
+      "starts": 28,
+      "counts": {
+        "true": 2,
+        "boundary": 0,
+        "horizon": 14,
+        "exception": 12
+      },
+      "uniqueEnds": 27,
+      "components": 27,
+      "physicalComponents": 27,
+      "D": 1,
+      "M": 1,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 14,
+      "maxMedium": 4,
+      "maxDisplacement": 36906,
+      "energy": 30,
+      "withinPairs": 1,
+      "withinGroupNormalizedVandermondeLog": 8.351374706721296,
+      "withinPairCongruences": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 81
+    },
+    {
+      "mode": "prefer",
+      "limit": 16,
+      "starts": 28,
+      "counts": {
+        "true": 3,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 25
+      },
+      "uniqueEnds": 25,
+      "components": 25,
+      "physicalComponents": 25,
+      "D": 3,
+      "M": 3,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 40,
+      "maxMedium": 15,
+      "maxDisplacement": 43068,
+      "energy": 34,
+      "withinPairs": 3,
+      "withinGroupNormalizedVandermondeLog": 26.21963878674761,
+      "withinPairCongruences": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 136
+    },
+    {
+      "mode": "prefer",
+      "limit": 64,
+      "starts": 28,
+      "counts": {
+        "true": 3,
+        "boundary": 0,
+        "horizon": 0,
+        "exception": 25
+      },
+      "uniqueEnds": 25,
+      "components": 25,
+      "physicalComponents": 25,
+      "D": 3,
+      "M": 3,
+      "H": 0,
+      "highStart": 0,
+      "maxSteps": 40,
+      "maxMedium": 15,
+      "maxDisplacement": 43068,
+      "energy": 34,
+      "withinPairs": 3,
+      "withinGroupNormalizedVandermondeLog": 26.21963878674761,
+      "withinPairCongruences": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          31,
+          0
+        ]
+      ],
+      "example": {
+        "starts": [
+          3398264496,
+          3398268732
+        ],
+        "end": 3398264490,
+        "difference": 4236
+      },
+      "blockEdges": 136
+    }
+  ],
+  "flowCosts": [
+    {
+      "mode": "uniform",
+      "t": 1,
+      "starts": 28,
+      "cost": 2.4418295610425242,
+      "ratio": 0.08720819860866158,
+      "terminalEnergy": 17.09477880658436,
+      "counts": {
+        "true": 1.25,
+        "boundary": 0,
+        "horizon": 23.250000000000004,
+        "exception": 3.5
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 1,
+      "starts": 28,
+      "cost": 1.8942901234567904,
+      "ratio": 0.06765321869488537,
+      "terminalEnergy": 19.35648148148148,
+      "counts": {
+        "true": 1.25,
+        "boundary": 0,
+        "horizon": 22.583333333333336,
+        "exception": 4.166666666666666
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 4,
+      "starts": 28,
+      "cost": 8.104529070375355,
+      "ratio": 0.2894474667991198,
+      "terminalEnergy": 7.4727022844995465,
+      "counts": {
+        "true": 3.1769243907536007,
+        "boundary": 0,
+        "horizon": 17.598644667888408,
+        "exception": 7.224430941358027
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 4,
+      "starts": 28,
+      "cost": 5.6703805623972405,
+      "ratio": 0.20251359151418716,
+      "terminalEnergy": 10.888871169367182,
+      "counts": {
+        "true": 2.827199074074074,
+        "boundary": 0,
+        "horizon": 15.147236689814829,
+        "exception": 10.025564236111116
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 16,
+      "starts": 28,
+      "cost": 18.13114594233892,
+      "ratio": 0.6475409265121044,
+      "terminalEnergy": 7.970924103934575,
+      "counts": {
+        "true": 7.634289961682867,
+        "boundary": 1.5820908072334156e-8,
+        "horizon": 4.454469953454706,
+        "exception": 15.91124006904139
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 16,
+      "starts": 28,
+      "cost": 10.991199767262767,
+      "ratio": 0.3925428488308131,
+      "terminalEnergy": 12.627638471982273,
+      "counts": {
+        "true": 6.115565808196414,
+        "boundary": 0,
+        "horizon": 1.8696824990248313,
+        "exception": 20.014751692778493
+      }
+    },
+    {
+      "mode": "uniform",
+      "t": 64,
+      "starts": 28,
+      "cost": 21.21134939764437,
+      "ratio": 0.7575481927730132,
+      "terminalEnergy": 8.46973624420064,
+      "counts": {
+        "true": 9.136559732430479,
+        "boundary": 0.00004119087899172779,
+        "horizon": 0.018779814835659606,
+        "exception": 18.844619261854653
+      }
+    },
+    {
+      "mode": "prefer",
+      "t": 64,
+      "starts": 28,
+      "cost": 11.50225771735963,
+      "ratio": 0.4107949184771296,
+      "terminalEnergy": 12.850107339099141,
+      "counts": {
+        "true": 6.511006176329353,
+        "boundary": 0.000026485125860085247,
+        "horizon": 0.0002523156092118591,
+        "exception": 21.48871502293489
+      }
+    }
+  ],
+  "vandermonde": {
+    "n": 64,
+    "logDet": 13538.812681025214,
+    "width": 67032
+  },
+  "privateRows": [
+    {
+      "origin": 3398258892,
+      "mark": 8231,
+      "second": null,
+      "landing": 3398250660,
+      "secondLanding": null,
+      "exit": 3398250636,
+      "prefix": [
+        3398250660,
+        3398250648,
+        3398250636
+      ],
+      "possible": [
+        3398250636,
+        3398250630,
+        3398250588,
+        3398250570,
+        3398250606
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398259618,
+      "mark": 3643,
+      "second": null,
+      "landing": 3398255976,
+      "secondLanding": null,
+      "exit": 3398255958,
+      "prefix": [
+        3398255976,
+        3398255970,
+        3398255958
+      ],
+      "possible": [
+        3398255958,
+        3398255952,
+        3398255946,
+        3398255886
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398260038,
+      "mark": 9007,
+      "second": null,
+      "landing": 3398251032,
+      "secondLanding": null,
+      "exit": 3398251008,
+      "prefix": [
+        3398251032,
+        3398251026,
+        3398251020,
+        3398251008
+      ],
+      "possible": [
+        3398251008,
+        3398251014,
+        3398251002
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398260422,
+      "mark": 10151,
+      "second": null,
+      "landing": 3398250270,
+      "secondLanding": null,
+      "exit": 3398250210,
+      "prefix": [
+        3398250270,
+        3398250258,
+        3398250210
+      ],
+      "possible": [
+        3398250210,
+        3398250246
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398260428,
+      "mark": 5147,
+      "second": null,
+      "landing": 3398255280,
+      "secondLanding": null,
+      "exit": 3398255262,
+      "prefix": [
+        3398255280,
+        3398255262
+      ],
+      "possible": [
+        3398255256,
+        3398255244,
+        3398255232,
+        3398255262
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398261610,
+      "mark": 5231,
+      "second": null,
+      "landing": 3398256378,
+      "secondLanding": null,
+      "exit": 3398256348,
+      "prefix": [
+        3398256378,
+        3398256372,
+        3398256348
+      ],
+      "possible": [
+        3398256360,
+        3398256354,
+        3398256348,
+        3398256066,
+        3398256342
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398261652,
+      "mark": 5407,
+      "second": null,
+      "landing": 3398256246,
+      "secondLanding": null,
+      "exit": 3398256228,
+      "prefix": [
+        3398256246,
+        3398256240,
+        3398256234,
+        3398256228
+      ],
+      "possible": [
+        3398256228,
+        3398256222,
+        3398256210
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398261718,
+      "mark": 2887,
+      "second": null,
+      "landing": 3398258832,
+      "secondLanding": null,
+      "exit": 3398258784,
+      "prefix": [
+        3398258832,
+        3398258820,
+        3398258784
+      ],
+      "possible": [
+        3398258784,
+        3398258760,
+        3398258628,
+        3398258580,
+        3398258814,
+        3398258802,
+        3398258718
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398262870,
+      "mark": 13831,
+      "second": null,
+      "landing": 3398249040,
+      "secondLanding": null,
+      "exit": 3398249022,
+      "prefix": [
+        3398249040,
+        3398249028,
+        3398249022
+      ],
+      "possible": [
+        3398249022,
+        3398248998
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398263110,
+      "mark": 5987,
+      "second": null,
+      "landing": 3398257122,
+      "secondLanding": null,
+      "exit": 3398257098,
+      "prefix": [
+        3398257122,
+        3398257116,
+        3398257110,
+        3398257098
+      ],
+      "possible": [
+        3398257098,
+        3398257092,
+        3398257104,
+        3398257074
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398263200,
+      "mark": 16699,
+      "second": null,
+      "landing": 3398246502,
+      "secondLanding": null,
+      "exit": 3398246478,
+      "prefix": [
+        3398246502,
+        3398246490,
+        3398246478
+      ],
+      "possible": [
+        3398246478,
+        3398246382,
+        3398246484,
+        3398246460,
+        3398246370,
+        3398246364
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398264898,
+      "mark": 5477,
+      "second": null,
+      "landing": 3398259420,
+      "secondLanding": null,
+      "exit": 3398259402,
+      "prefix": [
+        3398259420,
+        3398259402
+      ],
+      "possible": [
+        3398259384,
+        3398259402
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398265750,
+      "mark": 4339,
+      "second": null,
+      "landing": 3398261412,
+      "secondLanding": null,
+      "exit": 3398261376,
+      "prefix": [
+        3398261412,
+        3398261376
+      ],
+      "possible": [
+        3398261388,
+        3398261394,
+        3398261376,
+        3398261172
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398268060,
+      "mark": 10433,
+      "second": null,
+      "landing": 3398257626,
+      "secondLanding": null,
+      "exit": 3398257608,
+      "prefix": [
+        3398257626,
+        3398257620,
+        3398257608
+      ],
+      "possible": [
+        3398257608,
+        3398257590,
+        3398257602,
+        3398257578,
+        3398257554,
+        3398257512
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398268300,
+      "mark": 3217,
+      "second": null,
+      "landing": 3398265084,
+      "secondLanding": null,
+      "exit": 3398265066,
+      "prefix": [
+        3398265084,
+        3398265078,
+        3398265066
+      ],
+      "possible": [
+        3398265066,
+        3398265024
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398268450,
+      "mark": 35507,
+      "second": null,
+      "landing": 3398232942,
+      "secondLanding": null,
+      "exit": 3398232924,
+      "prefix": [
+        3398232942,
+        3398232936,
+        3398232930,
+        3398232924
+      ],
+      "possible": [
+        3398232924,
+        3398232918
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398268720,
+      "mark": 4201,
+      "second": null,
+      "landing": 3398264520,
+      "secondLanding": null,
+      "exit": 3398264496,
+      "prefix": [
+        3398264520,
+        3398264508,
+        3398264496
+      ],
+      "possible": [
+        3398264496,
+        3398264490,
+        3398264502,
+        3398264484
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398269362,
+      "mark": 4337,
+      "second": null,
+      "landing": 3398265024,
+      "secondLanding": null,
+      "exit": 3398265000,
+      "prefix": [
+        3398265024,
+        3398265018,
+        3398265012,
+        3398265000
+      ],
+      "possible": [
+        3398265000,
+        3398264994,
+        3398264976,
+        3398264970
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398269578,
+      "mark": 3881,
+      "second": null,
+      "landing": 3398265696,
+      "secondLanding": null,
+      "exit": 3398265678,
+      "prefix": [
+        3398265696,
+        3398265690,
+        3398265684,
+        3398265678
+      ],
+      "possible": [
+        3398265678,
+        3398265672,
+        3398265648
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398270970,
+      "mark": 37409,
+      "second": null,
+      "landing": 3398233560,
+      "secondLanding": null,
+      "exit": 3398233530,
+      "prefix": [
+        3398233560,
+        3398233554,
+        3398233548,
+        3398233530
+      ],
+      "possible": [
+        3398233530,
+        3398233518,
+        3398233542
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398271378,
+      "mark": 32051,
+      "second": null,
+      "landing": 3398239326,
+      "secondLanding": null,
+      "exit": 3398239302,
+      "prefix": [
+        3398239326,
+        3398239320,
+        3398239302
+      ],
+      "possible": [
+        3398239308,
+        3398239302,
+        3398239266
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398273868,
+      "mark": 3229,
+      "second": null,
+      "landing": 3398270640,
+      "secondLanding": null,
+      "exit": 3398270622,
+      "prefix": [
+        3398270640,
+        3398270622
+      ],
+      "possible": [
+        3398270616,
+        3398270622
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398275008,
+      "mark": 6043,
+      "second": null,
+      "landing": 3398268966,
+      "secondLanding": null,
+      "exit": 3398268942,
+      "prefix": [
+        3398268966,
+        3398268960,
+        3398268942
+      ],
+      "possible": [
+        3398268948,
+        3398268942,
+        3398268924,
+        3398268900,
+        3398268852
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398275872,
+      "mark": 3067,
+      "second": null,
+      "landing": 3398272806,
+      "secondLanding": null,
+      "exit": 3398272788,
+      "prefix": [
+        3398272806,
+        3398272800,
+        3398272794,
+        3398272788
+      ],
+      "possible": [
+        3398272788,
+        3398272770
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398277582,
+      "mark": 10273,
+      "second": null,
+      "landing": 3398267310,
+      "secondLanding": null,
+      "exit": 3398267292,
+      "prefix": [
+        3398267310,
+        3398267292
+      ],
+      "possible": [
+        3398267292,
+        3398267268,
+        3398267250,
+        3398267238,
+        3398267208
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398277768,
+      "mark": 5557,
+      "second": null,
+      "landing": 3398272212,
+      "secondLanding": null,
+      "exit": 3398272194,
+      "prefix": [
+        3398272212,
+        3398272206,
+        3398272200,
+        3398272194
+      ],
+      "possible": [
+        3398272194,
+        3398272188
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398278158,
+      "mark": 4349,
+      "second": null,
+      "landing": 3398273808,
+      "secondLanding": null,
+      "exit": 3398273790,
+      "prefix": [
+        3398273808,
+        3398273802,
+        3398273790
+      ],
+      "possible": [
+        3398273790,
+        3398273784,
+        3398273766
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398278548,
+      "mark": 13163,
+      "second": null,
+      "landing": 3398265384,
+      "secondLanding": null,
+      "exit": 3398265366,
+      "prefix": [
+        3398265384,
+        3398265378,
+        3398265366
+      ],
+      "possible": [
+        3398265354,
+        3398265282,
+        3398265366
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398278968,
+      "mark": 22469,
+      "second": null,
+      "landing": 3398256498,
+      "secondLanding": null,
+      "exit": 3398256480,
+      "prefix": [
+        3398256498,
+        3398256486,
+        3398256480
+      ],
+      "possible": [
+        3398256480,
+        3398256474
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398279610,
+      "mark": 38393,
+      "second": null,
+      "landing": 3398241216,
+      "secondLanding": null,
+      "exit": 3398241198,
+      "prefix": [
+        3398241216,
+        3398241210,
+        3398241198
+      ],
+      "possible": [
+        3398241198,
+        3398241174
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398280078,
+      "mark": 11317,
+      "second": null,
+      "landing": 3398268762,
+      "secondLanding": null,
+      "exit": 3398268732,
+      "prefix": [
+        3398268762,
+        3398268732
+      ],
+      "possible": [
+        3398268720,
+        3398268666,
+        3398268744,
+        3398268732,
+        3398268432
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398280462,
+      "mark": 2591,
+      "second": null,
+      "landing": 3398277870,
+      "secondLanding": null,
+      "exit": 3398277846,
+      "prefix": [
+        3398277870,
+        3398277864,
+        3398277858,
+        3398277846
+      ],
+      "possible": [
+        3398277846
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398281128,
+      "mark": 2557,
+      "second": null,
+      "landing": 3398278572,
+      "secondLanding": null,
+      "exit": 3398278554,
+      "prefix": [
+        3398278572,
+        3398278554
+      ],
+      "possible": [
+        3398278548,
+        3398278530,
+        3398278422,
+        3398278554,
+        3398278446,
+        3398278380
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398281638,
+      "mark": 15173,
+      "second": null,
+      "landing": 3398266464,
+      "secondLanding": null,
+      "exit": 3398266434,
+      "prefix": [
+        3398266464,
+        3398266458,
+        3398266452,
+        3398266434
+      ],
+      "possible": [
+        3398266434,
+        3398266440
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398281950,
+      "mark": 17123,
+      "second": null,
+      "landing": 3398264826,
+      "secondLanding": null,
+      "exit": 3398264808,
+      "prefix": [
+        3398264826,
+        3398264820,
+        3398264814,
+        3398264808
+      ],
+      "possible": [
+        3398264808,
+        3398264802
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398283042,
+      "mark": 30817,
+      "second": null,
+      "landing": 3398252226,
+      "secondLanding": null,
+      "exit": 3398252208,
+      "prefix": [
+        3398252226,
+        3398252220,
+        3398252214,
+        3398252208
+      ],
+      "possible": [
+        3398252208,
+        3398252196,
+        3398252190
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398285382,
+      "mark": 9199,
+      "second": null,
+      "landing": 3398276184,
+      "secondLanding": null,
+      "exit": 3398276160,
+      "prefix": [
+        3398276184,
+        3398276178,
+        3398276160
+      ],
+      "possible": [
+        3398276142,
+        3398275932,
+        3398276160,
+        3398276166
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398286390,
+      "mark": 3919,
+      "second": null,
+      "landing": 3398282472,
+      "secondLanding": null,
+      "exit": 3398282454,
+      "prefix": [
+        3398282472,
+        3398282454
+      ],
+      "possible": [
+        3398282454,
+        3398282448,
+        3398282214
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398287662,
+      "mark": 13693,
+      "second": null,
+      "landing": 3398273970,
+      "secondLanding": null,
+      "exit": 3398273940,
+      "prefix": [
+        3398273970,
+        3398273940
+      ],
+      "possible": [
+        3398273946,
+        3398273940,
+        3398273928,
+        3398273904
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398288190,
+      "mark": 2897,
+      "second": null,
+      "landing": 3398285292,
+      "secondLanding": null,
+      "exit": 3398285250,
+      "prefix": [
+        3398285292,
+        3398285280,
+        3398285250
+      ],
+      "possible": [
+        3398285250,
+        3398285148,
+        3398285196
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398289438,
+      "mark": 4933,
+      "second": null,
+      "landing": 3398284506,
+      "secondLanding": null,
+      "exit": 3398284482,
+      "prefix": [
+        3398284506,
+        3398284500,
+        3398284482
+      ],
+      "possible": [
+        3398284488,
+        3398284482,
+        3398284464,
+        3398284326
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398289540,
+      "mark": 2903,
+      "second": null,
+      "landing": 3398286636,
+      "secondLanding": null,
+      "exit": 3398286612,
+      "prefix": [
+        3398286636,
+        3398286630,
+        3398286612
+      ],
+      "possible": [
+        3398286618,
+        3398286612,
+        3398286516
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398290002,
+      "mark": 14891,
+      "second": null,
+      "landing": 3398275110,
+      "secondLanding": null,
+      "exit": 3398275092,
+      "prefix": [
+        3398275110,
+        3398275104,
+        3398275098,
+        3398275092
+      ],
+      "possible": [
+        3398275092
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398290038,
+      "mark": 12113,
+      "second": null,
+      "landing": 3398277924,
+      "secondLanding": null,
+      "exit": 3398277900,
+      "prefix": [
+        3398277924,
+        3398277918,
+        3398277900
+      ],
+      "possible": [
+        3398277906,
+        3398277882,
+        3398277876,
+        3398277900
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398290140,
+      "mark": 25147,
+      "second": null,
+      "landing": 3398264994,
+      "secondLanding": null,
+      "exit": 3398264952,
+      "prefix": [
+        3398264994,
+        3398264988,
+        3398264982,
+        3398264952
+      ],
+      "possible": [
+        3398264952,
+        3398264976
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398290170,
+      "mark": 16267,
+      "second": null,
+      "landing": 3398273904,
+      "secondLanding": null,
+      "exit": 3398273880,
+      "prefix": [
+        3398273904,
+        3398273898,
+        3398273880
+      ],
+      "possible": [
+        3398273886,
+        3398273880,
+        3398273874,
+        3398273814
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398290800,
+      "mark": 19927,
+      "second": null,
+      "landing": 3398270874,
+      "secondLanding": null,
+      "exit": 3398270850,
+      "prefix": [
+        3398270874,
+        3398270868,
+        3398270862,
+        3398270850
+      ],
+      "possible": [
+        3398270850,
+        3398270838,
+        3398270760,
+        3398270712
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398290980,
+      "mark": 8753,
+      "second": null,
+      "landing": 3398282226,
+      "secondLanding": null,
+      "exit": 3398282202,
+      "prefix": [
+        3398282226,
+        3398282220,
+        3398282202
+      ],
+      "possible": [
+        3398282208,
+        3398282202,
+        3398282172
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398291622,
+      "mark": 8389,
+      "second": null,
+      "landing": 3398283234,
+      "secondLanding": null,
+      "exit": 3398283216,
+      "prefix": [
+        3398283234,
+        3398283228,
+        3398283216
+      ],
+      "possible": [
+        3398283204,
+        3398283162,
+        3398283120,
+        3398283216,
+        3398283210
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398292408,
+      "mark": 3163,
+      "second": null,
+      "landing": 3398289246,
+      "secondLanding": null,
+      "exit": 3398289222,
+      "prefix": [
+        3398289246,
+        3398289240,
+        3398289222
+      ],
+      "possible": [
+        3398289228,
+        3398289222,
+        3398289114,
+        3398289012
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398293428,
+      "mark": 29251,
+      "second": null,
+      "landing": 3398264178,
+      "secondLanding": null,
+      "exit": 3398264154,
+      "prefix": [
+        3398264178,
+        3398264172,
+        3398264154
+      ],
+      "possible": [
+        3398264160,
+        3398264154,
+        3398264124
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398293530,
+      "mark": 13799,
+      "second": null,
+      "landing": 3398279730,
+      "secondLanding": null,
+      "exit": 3398279712,
+      "prefix": [
+        3398279730,
+        3398279724,
+        3398279718,
+        3398279712
+      ],
+      "possible": [
+        3398279712,
+        3398279700
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398294130,
+      "mark": 6659,
+      "second": null,
+      "landing": 3398287470,
+      "secondLanding": null,
+      "exit": 3398287452,
+      "prefix": [
+        3398287470,
+        3398287452
+      ],
+      "possible": [
+        3398287452,
+        3398287422,
+        3398287446,
+        3398287278
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398295582,
+      "mark": 5023,
+      "second": null,
+      "landing": 3398290560,
+      "secondLanding": null,
+      "exit": 3398290518,
+      "prefix": [
+        3398290560,
+        3398290518
+      ],
+      "possible": [
+        3398290524,
+        3398290542,
+        3398290518,
+        3398290332,
+        3398290014
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398295912,
+      "mark": 3853,
+      "second": null,
+      "landing": 3398292060,
+      "secondLanding": null,
+      "exit": 3398292042,
+      "prefix": [
+        3398292060,
+        3398292042
+      ],
+      "possible": [
+        3398292012,
+        3398291430,
+        3398292042,
+        3398291994
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398296170,
+      "mark": 6113,
+      "second": null,
+      "landing": 3398290056,
+      "secondLanding": null,
+      "exit": 3398290038,
+      "prefix": [
+        3398290056,
+        3398290050,
+        3398290044,
+        3398290038
+      ],
+      "possible": [
+        3398290038,
+        3398290020,
+        3398290032,
+        3398290014
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398296830,
+      "mark": 22567,
+      "second": null,
+      "landing": 3398274264,
+      "secondLanding": null,
+      "exit": 3398274240,
+      "prefix": [
+        3398274264,
+        3398274258,
+        3398274252,
+        3398274240
+      ],
+      "possible": [
+        3398274240,
+        3398274228
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398299110,
+      "mark": 3917,
+      "second": null,
+      "landing": 3398295192,
+      "secondLanding": null,
+      "exit": 3398295144,
+      "prefix": [
+        3398295192,
+        3398295144
+      ],
+      "possible": [
+        3398295162,
+        3398295126,
+        3398295144,
+        3398295024,
+        3398294964,
+        3398294316
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398301630,
+      "mark": 34031,
+      "second": null,
+      "landing": 3398267598,
+      "secondLanding": null,
+      "exit": 3398267556,
+      "prefix": [
+        3398267598,
+        3398267556
+      ],
+      "possible": [
+        3398267580,
+        3398267574,
+        3398267556,
+        3398267316
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398301858,
+      "mark": 2797,
+      "second": null,
+      "landing": 3398299062,
+      "secondLanding": null,
+      "exit": 3398299020,
+      "prefix": [
+        3398299062,
+        3398299020
+      ],
+      "possible": [
+        3398299044,
+        3398299038,
+        3398299020
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398302068,
+      "mark": 10831,
+      "second": null,
+      "landing": 3398291238,
+      "secondLanding": null,
+      "exit": 3398291196,
+      "prefix": [
+        3398291238,
+        3398291232,
+        3398291196
+      ],
+      "possible": [
+        3398291220,
+        3398291208,
+        3398291196,
+        3398291214
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398302080,
+      "mark": 8017,
+      "second": null,
+      "landing": 3398294064,
+      "secondLanding": null,
+      "exit": 3398294028,
+      "prefix": [
+        3398294064,
+        3398294058,
+        3398294028
+      ],
+      "possible": [
+        3398294046,
+        3398294040,
+        3398294028,
+        3398293878
+      ],
+      "highBad": true
+    },
+    {
+      "origin": 3398303268,
+      "mark": 4721,
+      "second": null,
+      "landing": 3398298546,
+      "secondLanding": null,
+      "exit": 3398298528,
+      "prefix": [
+        3398298546,
+        3398298540,
+        3398298528
+      ],
+      "possible": [
+        3398298528
+      ],
+      "highBad": false
+    },
+    {
+      "origin": 3398303478,
+      "mark": 3491,
+      "second": null,
+      "landing": 3398299986,
+      "secondLanding": null,
+      "exit": 3398299956,
+      "prefix": [
+        3398299986,
+        3398299980,
+        3398299956
+      ],
+      "possible": [
+        3398299968,
+        3398299956
+      ],
+      "highBad": false
+    }
+  ],
+  "protectedOrigins": [
+    3398259618,
+    3398260038,
+    3398260422,
+    3398260428,
+    3398261652,
+    3398264898,
+    3398265750,
+    3398268450,
+    3398268720,
+    3398269578,
+    3398270970,
+    3398271378,
+    3398273868,
+    3398275872,
+    3398277768,
+    3398279610,
+    3398280078,
+    3398280462,
+    3398281128,
+    3398281950,
+    3398283042,
+    3398289540,
+    3398290002,
+    3398293530,
+    3398295912,
+    3398301858,
+    3398303268,
+    3398303478
+  ]
+}
