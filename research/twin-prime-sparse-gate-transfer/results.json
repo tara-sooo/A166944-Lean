@@ -1,0 +1,575 @@
+{
+  "cases": [
+    {
+      "boundary": 233,
+      "cut": 318769122,
+      "exits": 4,
+      "scans": [
+        {
+          "b": 31,
+          "distinct_true": 0,
+          "gates": 9305,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 4
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 1,
+          "gates": 9305,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 3,
+            "true": 1
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 3,
+          "gates": 9305,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "budget": 1,
+            "true": 3
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 4,
+          "gates": 9305,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 4
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 0,
+          "gates": 5765,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 4
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 0,
+          "gates": 5765,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 4
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 4,
+          "gates": 5765,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "true": 4
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 4,
+          "gates": 5765,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 4
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 1,
+          "gates": 3411,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 3,
+            "true": 1
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 2,
+          "gates": 3411,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 2,
+            "true": 2
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 4,
+          "gates": 3411,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "true": 4
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 4,
+          "gates": 3411,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 4
+          }
+        }
+      ],
+      "stress": {
+        "arrivals": {
+          "equal_shift": 4080,
+          "exact": 10947,
+          "near": 41948,
+          "same_source_omitted": 2040,
+          "unequal_shift": 48815
+        },
+        "greatest": {
+          "all_contacts": 19341,
+          "charged": 12696,
+          "first_flags": 329,
+          "high_or_initial": 5679,
+          "independent": 414,
+          "starts": 980,
+          "two_short_descents": 966
+        },
+        "least": {
+          "all_contacts": 9071,
+          "charged": 6561,
+          "first_flags": 253,
+          "high_or_initial": 1585,
+          "independent": 367,
+          "starts": 980,
+          "two_short_descents": 925
+        }
+      },
+      "w": 100003
+    },
+    {
+      "boundary": 537,
+      "cut": 3397658550,
+      "exits": 6,
+      "scans": [
+        {
+          "b": 31,
+          "distinct_true": 0,
+          "gates": 27917,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 6
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 2,
+          "gates": 27917,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 4,
+            "true": 2
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 3,
+          "gates": 27917,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "budget": 3,
+            "true": 3
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 6,
+          "gates": 27917,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 6
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 0,
+          "gates": 17161,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 6
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 2,
+          "gates": 17161,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 4,
+            "true": 2
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 6,
+          "gates": 17161,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "true": 6
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 6,
+          "gates": 17161,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 6
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 0,
+          "gates": 10155,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 6
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 3,
+          "gates": 10155,
+          "jumps": 3,
+          "pairs": 0,
+          "stops": {
+            "budget": 3,
+            "true": 3
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 5,
+          "gates": 10155,
+          "jumps": 10,
+          "pairs": 0,
+          "stops": {
+            "budget": 1,
+            "true": 5
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 6,
+          "gates": 10155,
+          "jumps": 30,
+          "pairs": 0,
+          "stops": {
+            "true": 6
+          }
+        }
+      ],
+      "w": 300007
+    },
+    {
+      "boundary": 233,
+      "cut": 318769122,
+      "exits": 40,
+      "scans": [
+        {
+          "b": 31,
+          "distinct_true": 9,
+          "gates": 9305,
+          "jumps": 1,
+          "pairs": 1,
+          "stops": {
+            "budget": 31,
+            "true": 9
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 14,
+          "gates": 9305,
+          "jumps": 3,
+          "pairs": 8,
+          "stops": {
+            "budget": 21,
+            "true": 19
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 17,
+          "gates": 9305,
+          "jumps": 10,
+          "pairs": 37,
+          "stops": {
+            "budget": 7,
+            "true": 33
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 17,
+          "gates": 9305,
+          "jumps": 30,
+          "pairs": 46,
+          "stops": {
+            "budget": 2,
+            "true": 38
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 8,
+          "gates": 5765,
+          "jumps": 1,
+          "pairs": 4,
+          "stops": {
+            "budget": 32,
+            "true": 8
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 12,
+          "gates": 5765,
+          "jumps": 3,
+          "pairs": 11,
+          "stops": {
+            "budget": 25,
+            "true": 15
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 21,
+          "gates": 5765,
+          "jumps": 10,
+          "pairs": 28,
+          "stops": {
+            "budget": 10,
+            "true": 30
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 23,
+          "gates": 5765,
+          "jumps": 30,
+          "pairs": 28,
+          "stops": {
+            "true": 40
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 11,
+          "gates": 3411,
+          "jumps": 1,
+          "pairs": 5,
+          "stops": {
+            "budget": 28,
+            "true": 12
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 21,
+          "gates": 3411,
+          "jumps": 3,
+          "pairs": 18,
+          "stops": {
+            "budget": 8,
+            "true": 32
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 26,
+          "gates": 3411,
+          "jumps": 10,
+          "pairs": 19,
+          "stops": {
+            "true": 40
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 26,
+          "gates": 3411,
+          "jumps": 30,
+          "pairs": 19,
+          "stops": {
+            "true": 40
+          }
+        }
+      ],
+      "w": 100003
+    },
+    {
+      "boundary": 537,
+      "cut": 3397658550,
+      "exits": 28,
+      "scans": [
+        {
+          "b": 31,
+          "distinct_true": 2,
+          "gates": 27917,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 26,
+            "true": 2
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 3,
+          "gates": 27917,
+          "jumps": 3,
+          "pairs": 2,
+          "stops": {
+            "budget": 25,
+            "true": 3
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 13,
+          "gates": 27917,
+          "jumps": 10,
+          "pairs": 15,
+          "stops": {
+            "budget": 15,
+            "true": 13
+          }
+        },
+        {
+          "b": 31,
+          "distinct_true": 19,
+          "gates": 27917,
+          "jumps": 30,
+          "pairs": 24,
+          "stops": {
+            "budget": 2,
+            "true": 26
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 5,
+          "gates": 17161,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 23,
+            "true": 5
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 11,
+          "gates": 17161,
+          "jumps": 3,
+          "pairs": 3,
+          "stops": {
+            "budget": 15,
+            "true": 13
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 24,
+          "gates": 17161,
+          "jumps": 10,
+          "pairs": 4,
+          "stops": {
+            "true": 28
+          }
+        },
+        {
+          "b": 97,
+          "distinct_true": 24,
+          "gates": 17161,
+          "jumps": 30,
+          "pairs": 4,
+          "stops": {
+            "true": 28
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 8,
+          "gates": 10155,
+          "jumps": 1,
+          "pairs": 0,
+          "stops": {
+            "budget": 20,
+            "true": 8
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 14,
+          "gates": 10155,
+          "jumps": 3,
+          "pairs": 1,
+          "stops": {
+            "budget": 13,
+            "true": 15
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 24,
+          "gates": 10155,
+          "jumps": 10,
+          "pairs": 3,
+          "stops": {
+            "budget": 1,
+            "true": 27
+          }
+        },
+        {
+          "b": 397,
+          "distinct_true": 25,
+          "gates": 10155,
+          "jumps": 30,
+          "pairs": 3,
+          "stops": {
+            "true": 28
+          }
+        }
+      ],
+      "w": 300007
+    }
+  ],
+  "local": {
+    "five_form_cases": 1056,
+    "six_form_cases": 1016,
+    "translation_cases": 2205
+  }
+}
