@@ -1,0 +1,265 @@
+{
+  "census": {
+    "actual_trees": 43388,
+    "residual_pairs": {
+      "matches": 358,
+      "plus_five_root_pairs": 10,
+      "tested": 4919,
+      "through": 8192
+    },
+    "through": 524288,
+    "windows": [
+      {
+        "both_signs": {
+          "1": {
+            "endpoints": 140,
+            "nonterminal_child": 184,
+            "terminal_child": 140
+          },
+          "1/1024": {
+            "endpoints": 140,
+            "nonterminal_child": 15,
+            "terminal_child": 41
+          },
+          "1/128": {
+            "endpoints": 140,
+            "nonterminal_child": 31,
+            "terminal_child": 73
+          }
+        },
+        "low_max_degree": 5,
+        "low_max_fibre_rank_at_8": 0,
+        "low_nonterminal": 166,
+        "low_rank": 32,
+        "upper": 8192
+      },
+      {
+        "both_signs": {
+          "1": {
+            "endpoints": 710,
+            "nonterminal_child": 1431,
+            "terminal_child": 889
+          },
+          "1/1024": {
+            "endpoints": 710,
+            "nonterminal_child": 72,
+            "terminal_child": 250
+          },
+          "1/128": {
+            "endpoints": 710,
+            "nonterminal_child": 238,
+            "terminal_child": 436
+          }
+        },
+        "low_max_degree": 7,
+        "low_max_fibre_rank_at_8": 0,
+        "low_nonterminal": 1161,
+        "low_rank": 140,
+        "upper": 65536
+      },
+      {
+        "both_signs": {
+          "1": {
+            "endpoints": 4142,
+            "nonterminal_child": 10852,
+            "terminal_child": 5396
+          },
+          "1/1024": {
+            "endpoints": 4142,
+            "nonterminal_child": 542,
+            "terminal_child": 1562
+          },
+          "1/128": {
+            "endpoints": 4142,
+            "nonterminal_child": 1588,
+            "terminal_child": 2577
+          }
+        },
+        "low_max_degree": 8,
+        "low_max_fibre_rank_at_8": 0,
+        "low_nonterminal": 8107,
+        "low_rank": 645,
+        "upper": 524288
+      }
+    ]
+  },
+  "close_products": {
+    "basis": [
+      [
+        321,
+        -50
+      ],
+      [
+        -199,
+        31
+      ]
+    ],
+    "equal_degree": 514,
+    "labels": [
+      [
+        196,
+        0,
+        318
+      ],
+      [
+        93,
+        271,
+        150
+      ],
+      [
+        28,
+        442,
+        44
+      ],
+      [
+        1,
+        513,
+        0
+      ],
+      [
+        12,
+        484,
+        18
+      ]
+    ],
+    "ratio_below": "9/8"
+  },
+  "contrasts": {
+    "affine_minors": 10,
+    "contrast_det": "377487360/676507232009045396608494277879741",
+    "pivot_minors": 1962,
+    "seeds": [
+      5,
+      47,
+      929,
+      2399,
+      247301,
+      5260589,
+      823541,
+      5764799,
+      74942411
+    ]
+  },
+  "five": {
+    "cauchy_det": "31/147333097165992465",
+    "coefficients_checked": 32,
+    "roots": [
+      {
+        "decoded": [
+          0,
+          0
+        ],
+        "leaves": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          13,
+          61
+        ],
+        "ninth": "18/653069599",
+        "p": 653069597,
+        "projection": [
+          0,
+          0
+        ]
+      },
+      {
+        "decoded": [
+          1,
+          0
+        ],
+        "leaves": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          13,
+          13,
+          43
+        ],
+        "ninth": "18/854955283",
+        "p": 854955281,
+        "projection": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "decoded": [
+          0,
+          1
+        ],
+        "leaves": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          13,
+          13,
+          19,
+          19
+        ],
+        "ninth": "18/1025378263",
+        "p": 1025378261,
+        "projection": [
+          -2,
+          -1
+        ]
+      },
+      {
+        "decoded": [
+          1,
+          0
+        ],
+        "leaves": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          13,
+          19,
+          31
+        ],
+        "ninth": "18/900838393",
+        "p": 900838391,
+        "projection": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "decoded": [
+          0,
+          1
+        ],
+        "leaves": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          13,
+          13,
+          13,
+          31
+        ],
+        "ninth": "18/1144674349",
+        "p": 1144674347,
+        "projection": [
+          -2,
+          -1
+        ]
+      }
+    ]
+  },
+  "four_form_tests": 186624
+}
