@@ -1,0 +1,90 @@
+{
+  "odd_cross_checks": 491520,
+  "prime_data": {
+    "common_leaves": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      181
+    ],
+    "dyadic": {
+      "16384": {
+        "composite_zero": 0,
+        "divisible_343": 6,
+        "divisible_49": 27,
+        "divisible_7": 150,
+        "endpoints": 226,
+        "primes": 872
+      },
+      "131072": {
+        "composite_zero": 0,
+        "divisible_343": 20,
+        "divisible_49": 151,
+        "divisible_7": 959,
+        "endpoints": 1332,
+        "primes": 5709
+      },
+      "1048576": {
+        "composite_zero": 0,
+        "divisible_343": 139,
+        "divisible_49": 926,
+        "divisible_7": 6442,
+        "endpoints": 7570,
+        "primes": 38635
+      }
+    },
+    "p": 1043428979,
+    "p_coefficients": [
+      1043428981,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2
+    ],
+    "p_traces": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "q": 1043428621,
+    "q_coefficients": [
+      1043428981,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -362,
+      2
+    ],
+    "q_traces": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "16/5764801"
+    ],
+    "through": 1048576,
+    "trees_through_limit": 82023
+  }
+}
