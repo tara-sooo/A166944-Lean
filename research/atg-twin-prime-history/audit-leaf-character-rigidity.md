@@ -103,3 +103,53 @@ In any fixed unit residue a modulo M with 12|M, the more precise count is
                + o_(m,M)(X),                      if m is even.
 
 Indeed chi12 cannot factor through an odd-order quotient: it is nontrivial of order two. In the even case its linear sign restriction is the only possible additional periodic term. These are stronger actual integer statements about the finite-rank hypothesis and exact nonperiodicity of each individual nonconstant leaf observable. They still do not give the corresponding prime distribution, nor a uniform estimate as m grows with X. Especially one must not set m larger than a multiple of log X and then use the fixed-m argument to conclude the existence of a high prime with all leaf coordinates zero.
+
+## 5. Arbitrary circle-valued leaf characters, via the common multiplier comparison
+
+There is a stronger version for completely multiplicative unit-circle values g on the coprime-to-six integers, with the exact identity g(p)=g(T(p)) for all genuine primes. Unlike sections 1--4 it uses the external Hughes Theorem 3 stated in arXiv:2612.15815v1 (the ordinary prime/Cramér comparison for bounded multiplicative functions) and the explicit common-multiplier variance and multiplicity proof in [ALL_PRIME_LEAF_CHARACTER_MULTIPLIER_RIGIDITY.md](round-02/ALL_PRIME_LEAF_CHARACTER_MULTIPLIER_RIGIDITY.md), section 4. We describe the required fixed-residue modification; an approximate relation must not silently be treated as an exact one.
+
+Suppose for a FIXED Dirichlet character chi of conductor dividing M and a fixed t in R one has finite distance
+\[
+ \sum_{p>3}\frac{1-\Re(g(p)\bar\chi(p)p^{-it})}{p}<\infty .   \tag{8}
+\]
+Set N_0=lcm(6,M), let D be the unit classes a modulo N_0 for which T(a)=a-2e(a) is also a unit, and let sigma(a)=chi(a) conjugate(chi(T(a))) on D. Set h(n)=g(n) conjugate(chi(n)) n^(-it) on units. For an unramified true prime p=T(u) with u=a mod N_0, the exact relation gives
+\[
+ h(p)=\sigma(a) h(u) (u/p)^{it}.                            \tag{10}
+\]
+We claim that for every fixed prime q coprime to N_0 and every a with a,qa in D, (8) forces the exact identity
+\[
+                   h(q)\sigma(qa)=\sigma(a).               \tag{11}
+\]
+
+**Proof of this claim using true prime multipliers.** If the two unit phases in (11) differ, fix a positive separation delta no larger than their distance. Use the actual small prime bands [A,2A] with H^2<=A<=H^3, H=loglog Y as in the cited multiplier argument, where Y is the large output height. Fix one unit residue r_0 modulo N_0 (one can take r_0=1). In each band restrict its prime multipliers r to that fixed class, and a most populous small arc of the values h(r), of diameter at most delta/10. This still leaves a fixed positive proportion (depending on N_0,delta) of the whole prime band by the fixed-modulus PNT. Make the two multiplier groups r and q r. For their common integer input n in [Y/A,2Y/A] impose n=a r_0^(-1) modulo N_0. The two genuine shifted forms are then T(r n) and T(q r n), with their e signs fixed by the indicated residues. At primes dividing N_0 neither form is zero, by a,qa in D. At each other prime the usual at most four nonzero-coefficient linear tests have distinct forbidden roots except at the determinant/leading-coefficient primes already accounted for in the multiplier proof.
+
+For clarity, the lower pair sieve and the upper fourth moment in that proof apply on this one fixed progression: at exceptional primes dividing N_0 the tests are already satisfied; for a squarefree divisor modulus coprime to N_0 its CRT lattice is combined with the fixed progression, with the usual rounding. In the determinant averages for the prime multipliers, a nonzero modulus d coprime to qN_0, d<=sqrt(A), singles out one unit class for the other prime multiplier; Brun--Titchmarsh (even without the extra progression, for an upper bound) gives O_q(1/phi(d)) of the whole prime band. Restriction to the chosen arc does not increase the positive upper sums. The larger-divisor tail for a determinant of size O_q(A) is A^(-1/4+o(1)) as in that proof. Thus on a fixed positive fraction of the common n progression BOTH groups contain at least c P_A/H passing Cramér tests, with P_A the whole-band prime count. The phases sigma(a) h(r n) and sigma(qa) h(q r n) of passing tests from the two groups are separated by at least a fixed fraction of delta, independently of h(n); at least one group is then separated from 1. After the Cramér normalization the model sum of their nonnegative distances 1-Re(phase) is >>Y/log A per band. The disjoint prime bands between H² and H³ have total reciprocal mass comparable to one, hence together give >>Y, exactly as in the cited strong multiplier argument.
+
+Transfer this weighted sum to actual prime outputs with Hughes Theorem 3. For each multiplier r or q r the test on its shifted partner u is:
+  - one fixed unit class of u modulo N_0,
+  - divisibility by r or q r,
+  - the bounded nonnegative phase weight 1-Re(sigma(u mod N_0) h(u)).
+On the given class sigma is one fixed constant. The fixed unit class expands by Dirichlet-character orthogonality, and the fixed divisibility test by inclusion-exclusion of coprimality indicators for its one or two large/specified prime factors. The resulting functions of u are multiplicative bounded by one, up to a bounded number of linear terms with fixed coefficients. The source comparison is thus valid, with all the O(H³) multiplier errors together o(Y). All actual outputs are in a constant-ratio interval [Y-O(1),4qY+O(1)]. Their model phase at prime p differs from h(p) itself by O_t(1/Y) from (10). This error is negligible also after summing multipliers: the actual divisor multiplicity is at most twice the number of distinct prime factors from [H²,H³], whose square-weighted prime sum is O(Y) by the true-prime SW/CRT calculation of the strong multiplier proof. Its first log-weighted moment is consequently O(Y). The same second-moment bound and Cauchy--Schwarz, now applied to the nonnegative phase weight 1-Re h(p), yield
+\[
+ \sum_{Y-O(1)<p\le4qY+O(1)}(\log p)(1-\Re h(p))
+                       \gg_{\delta,q,N_0,t} Y.
+\]
+Only unramified primes have been used in this deduction. It is incompatible with (8) by summing over disjoint constant-ratio slabs (each yields a reciprocal-prime contribution comparable to 1/log Y, a divergent sum). This proves (11).
+
+For any fixed unit class b modulo N_0 there exists a with a,b a in D. At an odd prime ell>=5 dividing N_0, choose e(a) first and then exclude at most the three residues 0, 2e(a) and 2e(ba)/b modulo ell. At 2 and 3 the unit condition is automatic under T. CRT completes the choice, including arbitrary compatible lifts to prime powers. Equation (11) therefore forces one common value of h(q) on every unramified prime class q=b mod N_0. A nonidentity value on even one such unit class contradicts the fixed-modulus prime harmonic divergence in (8). Thus h(q)=1 exactly for each unramified prime q>3.
+
+Consequently g(q)=chi(q)q^(it) on all those primes, hence on all positive units of N_0 by multiplicativity. For every a in D there are infinitely many genuine primes p=a mod N_0; at these, both p and T(p) are units and the exact relation gives
+\[
+       \chi(p)/\chi(T(p))=(T(p)/p)^{it}.
+\]
+The left side is constant on the class and the right side tends to 1. They must be exactly 1 there. Since T(p)/p differs from 1 and its real logarithm tends to zero, this also forces t=0. The complex periodic classification of section 4 now leaves only the primitive character chi_0=1 or chi12. Replacing the original possibly imprimitive chi by chi_0 changes finitely many prime terms of (8). On the coprime-to-six integers the function g times the conjugate of chi_0 satisfies the exact prime relation (1). Any value different from 1 at a remaining prime q>3 gives divergent distance to 1 by the original unit-circle multiplier theorem, without a residue restriction. Thus it is identically 1, including the originally ramified primes.
+
+This proves full fixed-character nonpretentiousness for arbitrary unit-circle leaf characters (apart from the two genuine periodic exceptions), with Hughes Theorem 3 as used above. In particular the Halasz mean implication applies to arbitrary fixed torus characters of a finite list of leaf values, and so does the carrier-variance proof in [audit-leaf-prime-support.md](audit-leaf-prime-support.md), section 5: that proof uses only fixed-AP mean zero of nonperiodic g, not that its values have finite order. The known periodic exceptions behave just as there.
+
+One consequence under finite total rank r is the genuine exact-fibre estimate
+\[
+ \max_{u\in\mathbb Z^r}
+   \#\{X<p\le2X:\ p\equiv e\bmod6,\ \Phi(p)=u\}
+                             = o(X/\log X)                  \tag{12}
+\]
+on either true prime side. Apply Fourier inversion over the compact r-dimensional torus to the finite probability distribution of the actual prime vectors, normalized by their total number. For every fixed character its Fourier transform tends to zero except the principal and the one chi12 character (the latter also averages zero in either six-residue class, but this is not needed for the integral). These exceptions are of measure zero for r>=1; dominated convergence bounds the integral of the absolute transform by o(1), uniformly bounding every individual atom. This obtains a genuine anti-concentration of exact leaf profiles on the true prime rows. It does not bound the atom by the much smaller scale X/(log X)^r, nor imply existence of a prime with exact zero profile, nor contradict finite rank. The constants used in (11) depend on fixed conductor, t and separation; a growing-precision uniform claim would need additional work.
