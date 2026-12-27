@@ -1,0 +1,43 @@
+# A single polynomial family for every real prime, with true specialization and a common finite place
+
+Use the complete-prime genealogy in [the preceding note](complete-prime-genealogy.md). These are algebraic properties of the **whole** integer prime set in its actual recursive history, not a relabeling of finitely many edges separately at different places. They are not a proof of the twin-prime conjecture.
+
+### A universal family and its true point
+
+Give each actual twin pair (6k−1,6k+1), except (3,5), an indeterminate X_k. All polynomials have finite support even when the set of indeterminates is infinite. Define U_(6k−1)=1−X_k and U_(6k+1)=1+X_k on terminal pairs. Extend by U_p=2−U_D for every nonterminal p, where D=p−2e(p), and define U_n multiplicatively on all positive integers coprime to 6. This is well-defined by strict descent. The same equality U_p+U_D=2 holds on every terminal pair as well. We have
+
+    U_n(0)=1,    U_n((6k)_k)=e(n)n,    total degree(U_n)=g(n).
+
+The last part follows because the unique top-degree monomial is, up to sign, the product of X_k to the powers Φ_k(n). Induction proves the middle part using e(D)=−e(p). Under the finite-twins hypothesis this entire infinite population, not only one finite box, is realized in a single finite-dimensional polynomial space of parameters (unbounded degrees).
+
+The distinction between this and a list of interpolating polynomials matters. Each integer uses a product of the **same prime polynomials** across every evaluation, and the additive relation at actual prime sites holds identically as a polynomial, not merely at the true point. Other affine relations among arbitrary physical sites need only hold at the true point; we do not extend them formally.
+
+### Irreducibility at the actual specialization
+
+On the common diagonal X_k=kZ put P_n(Z)=U_n((kZ)_k). The degree and nonzero top monomial survive, and P_n(6)=e(n)n. For complex |Z|≥3 every terminal value has modulus ≥2. So does every nonterminal: there are at least two factors of modulus ≥2 and |2−product|≥2. Every zero of a nonconstant P_n is therefore in |Z|<3. In particular any nonconstant integral factor A of P_p has |A(6)|>3^deg(A): its leading coefficient is a nonzero integer and all its zeros are in this disk. Since |P_p(6)| is an actual prime and its constant term is 1, P_p is primitive irreducible in Q[Z]. Different prime polynomials are not associates. U_p itself is irreducible over Q in the multivariate ring: in any hypothetical factorization the diagonal retains the full total degree, hence retains a positive degree for each nonconstant factor. This does not assert absolute irreducibility, nor irreducibility modulo every rational prime.
+
+For an actual parent p and its child q, the residue of P_p modulo P_q is precisely 2. Consequently |Res(P_q,P_p)|=|lc(P_q)|^g(p) · 2^g(q). In the finite-terminal case the rational prime support of these resultants is fixed (2 and primes dividing terminal k). The effect of these **overlapping** resultants is not a sum of independent comparisons.
+
+### One common 2-adic test on the same population
+
+Take instead the single affine line X_k=1+(6k−1)T, and write V_n(T) for the restriction. It retains degree g(n) and specializes at T=1 to e(n)n. A terminal lower prime h=6k−1 has V_h=−hT; its terminal partner has V_(h+2)=2+hT. Both reduce to T modulo 2. Consequently for *every* n the reduction is exactly T^g(n), and the leading coefficient is odd.
+
+At T=0 both terminal values are even, as are all descendants by induction. For a **nonterminal prime** p, U_D(0 along this line) is a product of at least two even integers. Thus V_p(0)≡2 (mod 4), and V_p is Eisenstein at 2. Its integer content is 1 as well: it divides |V_p(1)|=p and, by the leading term, its prime divisors would be terminal lower primes, whereas p is nonterminal. Thus each such polynomial defines a totally ramified degree g(p) extension of Q_2; all its roots have additive 2-adic valuation 1/g(p), with v(2)=1. Upper terminal primes have the same valuation with degree 1. A lower terminal prime contributes the displayed T-factor, with zero constant, and must be treated separately.
+
+For a real squarefree false Chen row D(p)=qr in which q,r are nonterminal, the *same* deformation gives the Newton polygon of 2−V_p=V_q V_r: the multiset of root valuations is g(q) copies of 1/g(q) and g(r) copies of 1/g(r). Equivalently its total downward height, in increasing-coefficient-degree convention, is 2 versus 1 for V_p itself. Equal slopes coalesce geometrically but the height remains 2. Under finite twins all sufficiently large false polynomially rough Chen rows meet this hypothesis. If there are already infinitely many actual terminal pairs, no contradiction is required. This is a genuine single-place comparison between the two sides at the very same prime, also retaining the true integer specialization at T=1. It is not evidence that cost on other places vanishes. In particular the unequal root radii on the two ends of a genealogy edge already account for the requisite factor 2 in its resultant.
+
+### Two-sided jets on the complete-prime deformation
+
+Assume finitely many terminal colors, largest terminal prime B. In the first diagonal family P, let d=g(p)=O(log X) for p≤2X, with |lc(P_p)| fixed by the complete terminal vector. For j≥1 the coefficient of Z^j is bounded by (C_B d)^j: coefficientwise in absolute value, P_p−1 is majorized by the product of (1+kZ) over terminal occurrences, minus 1. Indeed passage from children to parent replaces the product by 2−product, changing only the sign of its nonconstant coefficients. Also, by the root bound, |[Z^(d−j)]P_p / lc(P_p)| ≤ binom(d,j) 3^j.
+
+The latter normalized coefficient has denominator dividing M^j for the fixed M=lcm of the terminal k. To see this directly in the expression tree, expand 2−product at each nonterminal. A degree deficit of j is obtained by selecting constants at an antichain of internal vertices (discarding all leaves under those vertices), and/or omitting the linear term at individual remaining leaves. Exactly j leaf occurrences are lost; each omitted factor k divides M. Normalization by the one surviving top coefficient therefore has denominator dividing M^j for each summand. No factor 2 in a numerator or cancellation affects this bound. The same argument applies to products in the forest. As a result, the complete prime set up to 2X can be partitioned into
+    (log X)^O_B(1) exp(O_B(K² log(2 log X)))
+types so that the vector Φ, signed top coefficient, bottom K and top K coefficients all agree inside each type (use Z^(d−j) for j≤K). We never use a separate partition for each finite place.
+
+Let two primes p,q of the same type have d>K and the same sign e; include that sign in the type at cost 2 if necessary. Their difference at Z=6 is a multiple of 6^(K+1) by the lower contact. By Newton's identities the power sums of the roots of their monic normalizations agree up to order K. Expanding log|P_p(6)/P_q(6)| in the convergent root-series therefore gives
+    |log(p/q)| ≤ 2d 2^(−K)/(K+1).
+This is both real and 2,3-adic concentration, on the same actual primes. For K² log log X=o(log X) the number of types is X^o(1); a genuine Chen subpopulation at that density remains in a single type. It does not follow that this type fills the whole residue class or that the associated tensor has an otherwise unaccounted local gain.
+
+Finally the real integer evaluations give another exact formulation. At any fixed integer t>3 let G_t(n)=e(n)P_n(t). This is positive (the sign on (3,∞) is that at 6), integer-valued, and completely multiplicative. It has *exact* differences G_t(p)−G_t(D(p))=2e(p) at every prime, no matter the depth of its tree. Under finite twins, for any fixed A>1, by taking t large in terms of B and A we have n^A≤G_t(n)≤n^C for all n coprime to 6 and some finite C: each real distance from t to a complex root is between t−3 and t+3; the upper leading coefficient is ≤C_B^g(n), and g(n) is comparable to log n. Conversely such a lower power bound on this canonical family is impossible on arbitrarily large terminal primes, whose specializations are only linear in k. The existence of an independent theorem ruling out this joint superlinear growth and actual shifted-prime identity is open here.
+
+**Outstanding:** the shared input and its higher contacts are now explicit, including a nontrivial, genuine finite-place measurement. A strict adelic or arithmetic inequality excluding the entire finite-terminal scenario is missing. Irreducibility, a visible change of Newton polygon, and finite local ranks are not such an inequality.
