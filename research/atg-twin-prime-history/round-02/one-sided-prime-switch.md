@@ -1,0 +1,40 @@
+# A one-side prime / large semiprime switch on the same real adaptive sample
+
+**Explicit external hypothesis.** We use the Generalized Riemann Hypothesis for Dirichlet L-functions, not the twin-prime or prime-pair conjecture. The [11 December ATG manuscript on Dedekind zeta functions](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex) claims the extended Riemann hypothesis for every number field; the cyclotomic zeta factorization gives the needed Dirichlet case. We have not independently certified that manuscript. The result below is stated **conditional on this external input**. See also [Eto's analysis of what the ATG product axioms provide](https://arxiv.org/abs/2612.39031); we use the analytic conclusion of the cited application, not an arithmetic density inferred merely from abstract tensor axioms.
+
+Fix a compact constant 0<a<1/2. On the **same** marked actual births and charged signed decision histories as [the real-place comparison](adaptive-late-readout.md), choose a physical output b=x+d with |d|=O(sqrt X), a sign sigma=+1 or -1, and a nonnegative weight <=1. Both the sign and the weight may be functions of the leaf. If both signs are tested for the same b, the same leaf weight is used in the two tests. Birth/leaf selection is made without consulting the two final true primality labels. Work over the genuine macro interval [X,2X). Distinct markings or repeated physical endpoints have not been combined with different weights when switching classes.
+
+Set n=b+sigma. Let N_1 count actual primes n, and N_2(a) count products n=sr of exactly two primes, s<=r, with s>n^a. Repeated prime factors may be included; their treatment affects only the stated absolute error. For each fixed subset of leaves (or bounded nonnegative weights) there is one **positive unit-conditioned weight** W, identical for N_1 and N_2(a), such that
+    N_1 = (1+o(1)) (X/log X) W + O(X^(1-eta)),
+    N_2(a) = (log((1-a)/a)+o(1)) (X/log X) W + O(X^(1-eta)).
+Here eta>0 after choosing the small charge and low-wheel constants, and the multiplicative errors are uniform over such selections with fixed a. If the common main term dominates the absolute error, their ratio tends to log((1-a)/a). We do not assert such a ratio for zero or very rare selections.
+
+## Proof
+
+For a leaf and its fixed readout, temporarily sample x mod p uniformly among the p-1 residues with x+d+sigma nonzero mod p, for every place p<=B. Multiply the probabilities of all the constraints for this leaf (including low class, signed positive pins for both birth and learned labels, and negative conditions). If a pinned residue places n at zero the leaf has unit weight zero. Otherwise all pinned allowed residues get their density relative to p-1, not p. Sum these products with the selected weights to obtain W. The target d+sigma may differ across leaves: this is a positive sum, not an assertion that these are disjoint events of one global sample conditioned on one universal unit. The same W is applicable to n prime and n a product of two primes both exceeding X^{a-o(1)}, since neither class has a prime factor <=B.
+
+The upper and vector lower Bonferroni construction in the companion note works for the new product measure as well. For the unpinned middle primes there are still at most 2(k+2) forbidden classes out of p-1, rather than p; the same band product and error comparisons apply. A term in either expansion fixes one residue x mod m, where m<=X^(2kappa+C lambda+o(1)) and involves only primes <=B. Count the true values n in that progression, in the interval I=[X+d+sigma,2X+d+sigma). A nonunit residue counts neither species. In a unit residue every expanded term has **the same interval-dependent main factor divided by phi(m)** for all residue values.
+
+Indeed, the explicit formula on Dirichlet GRH gives uniformly
+    pi(t; m,c)=Li(t)/phi(m) + O(sqrt(t) log²(2mt))
+for (m,c)=1 in these ranges. For example it follows by averaging the character explicit formulas at truncation height t: each zero has real part 1/2, and the reciprocal-zero sum to that height is O(log²(2mt)); prime powers and partial summation have the same or smaller cost. For bounds of this type in progressions see [Grenié, Molteni and Perelli](https://doi.org/10.1112/S0025579316000310). Thus the interval main factor for the prime is H_1(I)=integral_I dt/log t, with error O(sqrt(X) L²) per term.
+
+For the second species sum over the smaller prime s>=c_a X^a and s<=sqrt(3X). This s is coprime to the small m. The larger r runs over one reduced residue modulo m and a single interval inside I/s, intersected with r>=s and with sr<s^(1/a). The main factor H_2(I,a) is the sum of the corresponding logarithmic integrals, and has the **same** 1/phi(m) coefficient as for prime n. The GRH errors summed over s are at most
+    O(L² sum_(s<=sqrt(3X)) sqrt(X/s)) = O(X^(3/4) L²).
+No assumptions on primality at two neighboring integers are used here. Standard partial summation with the ordinary prime number theorem, or Riemann summation in t=log s/log X on [a,1/2], gives uniformly for these intervals
+    H_1(I)=(1+o(1)) X/L,
+    H_2(I,a)/H_1(I)= integral_a^(1/2) dt/[t(1-t)] + o(1)
+                      = log((1-a)/a)+o(1).
+To see the endpoint controls, s between (X+O(sqrt X))^a and (2X+O(sqrt X))^a, or between constant multiples of sqrt X, contributes O(X/L²) via the dyadic prime upper bound; away from these ranges the full interval I/s applies and 1/log r is (1+O(1/L))/((1-t)L). Include the O(1) per endpoint prime in the previous absolute error.
+
+Keep H_i(I) **exactly fixed within each leaf** until the positive unit main product has been squeezed between its vector lower and upper expansions. Thus cancellation of a large signed polynomial is not used to multiply an uncontrolled approximation error. After this operation W is nonnegative and the uniform asymptotic factors may be substituted. The total absolute number of expanded terms, including all allowed marks and records, is X^(C'lambda+2kappa+o(1)). Choose C'lambda+2kappa<1/4; even the larger per-term X^(3/4) error is then power-saving. This proves both statements.
+
+## A direct signed consequence and the remaining gap
+
+For a single weighted selection of actual centers b, let P be the total of the two one-side true prime incidences, D the weighted number of centers where both neighbors are prime, and U_a the number of true prime incidences whose *opposite* neighbor is neither prime nor a large semiprime as above. There is the deterministic inequality
+    2 D + U_a >= P - (total balanced-semiprime incidences on the two sides).
+This uses the two signs on the SAME rows and with the SAME weights. Every center with exactly one prime and one counted semiprime can be charged to its actual semiprime once. Summing the two proven comparisons, for either fixed 1/(1+e)<a<1/2 or a=1/3 in particular, gives
+    2 D + U_a >= (1-log((1-a)/a)-o(1)) P - O(X^(1-eta)).
+At a=1/3 the coefficient is 1-log 2, about 0.307. If twins are finite and P dominates the absolute error, at least this fraction (up to o(1)) of the genuine prime incidences must have an opposite neighbor with a prime divisor at most its cube root. A purported weight defeating this alternative would give a true twin, not simply a large-prime hit. We do not have such a weight: the opposite-neighbor primality / cube-rough condition is not among the cheap observations. Conditioning on it to reuse the one-side conclusion is exactly the unsupported two-variable step.
+
+For orientation on an external possible shortcut: the author of [the current rough-Chen preprint](https://zenodo.org/records/24441524) explicitly withdrew the earlier cube-root claim and replaced it by a claimed exponent 0.300816. We do not use any version of that result as an unconditional cube-root input. Ordinary Chen lower bounds, Lewulis' progression version, the one-side GRH switch above and the twin-prime conclusion are four different assertions.

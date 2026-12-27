@@ -1,0 +1,53 @@
+# Actual cut coverage of a bounded-cost arithmetic readout
+
+A quantitative limitation on the proposed conversion of adaptive-late-readout.md into a boundary test. The same ***dense marked birth population***, marks, actual integer sample, low CRT field, bounded-cost exploration, and unconditioned intensities are used. No Chen primality or semiprime cofactor condition is appended to this population. This is not a no-go theorem for arbitrary cut-dependent or deeper routing. The all-absorption gap remains.
+
+Write M_X for the actual total birth mass (marked triples (x,s,r), with their true multiplicity, x in [X,2X)); the transfer theorem implies M_X∼X D_X, with D_X≍L^{-1/2}. As there use B=exp(sqrt(L)H)=X^{o(1)}, w≍sqrt(X), and small budget constants such that total absolute raw CRT rounding in the proof, BEFORE adding an unseen pin, is O(X^{δ}) for a fixed δ<1/3. In particular this is a bound over all allowed leaf records together, not a uniform relative error per leaf.
+
+For each leaf E choose any list of ≤K candidate physical sites v=x+d, where each offset d is a function of the recorded leaf only. These candidates need not actually be visited by the path, nor need be rough. The list is chosen **without the exact cut to be tested**, or the cut is chosen after generating the list. We will measure the number of real cuts for which it could capture the actual crossing source. No conditioning on a late prime or on unknown digits of x is permitted in selecting these offsets. For all statements involving a specified, separate cut input, keep the distinctions below.
+
+## 1. Weight the ACTUAL crossing interval, rather than the number of late hits
+
+An original edge of label q at v crosses precisely the lattice cuts in its physical interval [v-d(q),v), up to the harmless endpoint convention. Its cut length in ordinary integer units is d(q)≤q+1. In particular a site whose actual least crossing label is ≤B can account for at most B+1 such cuts. Even with an arbitrary cut-dependent choice of label among legal q≤B, the union of these nested crossing intervals has length ≤B+1. For each candidate site this bound does not require knowing its true least prime.
+
+For q>B, the prime q ITSELF is fresh to the cheap record, even when it is below the square root of the ambient integer (which means it need not be the late large cofactor studied in adaptive-late-readout.md). For any one selected offset d_E impose one additional pin q|x+d_E−1 or q|x+d_E+1. It is coprime to all original low pins, marked primes, query positives and expanded forbidden congruences. The same vector upper/lower-polynomial comparison applies, with model main term 2/q. Weight that pin by d(q). Then uniformly for the allowed lists,
+
+    Σ_(actual birth triples) Σ_(v in its list) Σ_(B<q≤w)
+         d(q) [1_(q|v−1)+1_(q|v+1)]
+       ≪ K M_X w/L + O(K X^{1+δ+o(1)}).                    (1)
+
+Indeed the main-term weight per candidate is
+
+    2 Σ_(B<q≤w) d(q)/q ≪ π(w) ≪ w/L.
+
+The summed absolute rounding is at most K X^{δ} Σ_(q≤w) d(q)=O(K X^{1+δ+o(1)}). This follows from applying the original comparison on the actual expanded CRT progression with the extra pin; the positive weight is fixed per q. Dividing this error by M_X w = X^{3/2-o(1)} gives a power saving for K polylogarithmic. A leaf subset or bounded leaf weights can be retained by the same comparison. The sum over candidate sites uses only linearity; no independence of the two marked arms, of different candidates, or of different roots is assumed. We count actual prime divisibilities at any candidate; neglecting leastness/reachability only increases this upper bound.
+
+## 2. Same roots, real common cut family: a quantitative failure of coverage
+
+For each actual birth x use the ordinary set of real lower cuts J in [x−3w,x−2w]∩6Z, or any uniformly comparable cut-set size of order w. These are the genuine cuts on which the full least history under finite twins would have to cross. The denominator of this root-cut counting unit is ≍M_X w. A list "hits" a root-cut pair if one of its candidates is the actual physical crossing source of the relevant full path. The same inequality holds if either actual marked arm qualifies, with the union of the corresponding candidate lists. In particular the candidates do not themselves have to lie on the executed cheap portion of either path.
+
+For any realized birth, the number of such cut incidences attributable to q≤B is ≤K(B+1). All other successful cut incidences are bounded by the sum of the lengths of the intervals in (1), even if the list contains unrelated sites, many cuts share the same final source, or the route has accumulated many different root histories. Thus the **fraction of all actual root-cut pairs** whose true boundary can be located by this cut-oblivious K-list satisfies
+
+    coverage ≤ O(K/L) + O(K B/w) + o(1).                   (2)
+
+For K=o(L) this tends to zero. In particular K=floor(cL/H) gives O(1/H)+o(1); using the entire allowed number of readouts doesn't fix the problem. Invoking complete absorption changes only existence of the actual full crossing for each pair, not this upper bound. For the same dense birth family one can select most macroscopic ordinary common cuts accordingly: the supply in every suitable width-w upper strip has order w D_X by the two-form lower/upper sieve with its original two subexponential mark pins (product and fixed sieve remainders leave ample room). Therefore (2), divided by the number of cut-site incidences and using Markov, rules out positive-proportion coverage on a positive proportion of these common cuts by the same cut-oblivious K-list rule. No assertion about the absolute real density at any specific exceptional cut is made.
+
+Actual low-prime traversals need not be counted as separate guessed sites. If the exploration follows the two real arms, the union of all previously EXECUTED small-label edge intervals lies in physical displacement O(2 exp(6t)+(k+1)M+k(B+1))=o(w), since each fully known ≤T cleanup moves less than the low period M, as in the parent. Their combined ability to cover cuts adds only o(1), no matter how many tiny physical steps were used. Unexecuted projected sites remain charged to (1). This distinction avoids accidentally charging the same long but finite low cleanup both as K independent readouts and as known travel.
+
+### Optional randomized, leaf-dependent cut sampling
+
+The same bound handles an adaptive sampling kernel choosing a relative cut after seeing the cheap leaf, with maximum atom ≤A/w (A≥1). For each birth and each candidate edge the possible cuts occupy at most O(d(q)+1) lattice positions, so its hitting probability ≤O(A(d(q)+1)/w), regardless of other observed quantities. This bound even allows more general cut kernels if the same point-mass cap is satisfied; it is an upper envelope, not an independence assumption. Summing actual root-weighted incidences gives coverage O(AK/L)+O(AKB/w)+power-small error times A K. In particular with A K=o(L) the real coverage is o(1). Achieving nonvanishing coverage via such kernels with K=1 needs concentration of cuts on a substantially narrower scale than a uniform width-w window (the bound demands A≳L), or more candidate observations. This formalizes why safely sampling broadly along the trajectory does not make an actual high crossing cheap.
+
+The bounds allow a highly concentrated cut, e.g. C=v−6, to fall outside (2). They do not assert no-go for that choice. They also do not apply to a new arbitrary K-list rule generated SEPARATELY after receiving each exact cut J: then the union of candidates across root-cut pairs need not have size K, and one cannot sum interval lengths of one fixed list. Neither do they apply when the cut is chosen by inspecting a late prime's value or the as-yet-unobserved true next jump. These distinctions are essential; giving both the exact J and exact relative x−J as inputs makes x itself known.
+
+## 3. Concentrating on the end of a cheaply known route is insufficient without a new same-site roughness estimate
+
+Suppose the cheap rule finds a site v where it has genuinely observed no small factor through B. If it sets the cut C=v−6, the actual path, if continued and nonterminal, crosses there with its true (unknown) least label; the fact that it crosses ensures only p(v)>B. It need NOT cross with q>X^{1/3}, the threshold at which non-twin neighbors produce a required late large cofactor in the parent comparison. Conversely choosing a cut about X^{1/3} BELOW v means the event that v really crosses that cut is itself the unknown large-least-factor event; this is not a leaf-weight. A cut that is inside an already executed cheap step certainly uses its known low label, not the sought polynomial-scale label. A cut beyond the executed route may lie inside an unknown continuation step, but its actual source there is not thereby recorded.
+
+For a single selected site (or a convex mixture of sites with total weight≤1), under any cut kernel not using unread factors we can still bound:
+* ordinary high q≥w/L crossings by the late-pin method applied to q itself, giving O(H/L) of total marked root mass;
+* cube-threshold q>X^{1/3} crossings under finite twin finiteness by the late-factor implication and upper bound of the parent theorem, at most 2 log(4/3)+o(1) apart from its treated exceptions.
+
+The second inequality is an obstruction only if one establishes a larger same-input lower mass by some other argument. It is fully compatible with a cube-rough rate of o(1) even among genuine B-rough readouts. A lower bound on all full-path crossing mass does not fill this gap because the crossing can occur vastly beyond the readout. Likewise a priori postselecting only roots at which the chosen v is found cube-rough, or only successful adaptive cut realizations that disclose such an event, invalidates the low-record conditioning unless an additional transfer is proved.
+
+Thus finite-cost physical-readout sampling does NOT by itself recover the desired same-root/same-cut/same-site high-boundary criterion, even on the much denser subexponential marked population. The missing bridge could take the form of a new conditional cube-rough lower estimate at cheap sites, an algorithmic compression of the actual intermediate-prime history beyond B, or a demonstrably small shared list of actual endpoints using genuinely different data. Equation (2) excludes one naive compression and sampling scheme quantitatively. It does not exclude plateaus with strong late high-label congestion, a specially chosen cut-dependent family of deeper selectors, or a new proof of roughness/rank. The twin-prime problem is not solved.
