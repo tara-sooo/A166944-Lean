@@ -1,0 +1,31 @@
+# What the full adelic spectrum measures on a broadened real prime edge
+
+**Paper deduction, not a twin-prime proof.** The physical frequency-sheet obstruction [in the preceding audit](audit-quadratic-flags.md#6-the-precise-boundary-obstruction-to-one-physical-vertex--one-frequency) cannot just be evaded by broadening the bands while continuing to count only the intended place. This note computes the unintended places for a genuine two-slot model. It uses the definitions and Example E1joint of [OpenAI, *Absolute spectral height inequalities on the projective line*, §§2.2–2.3](https://raw.githubusercontent.com/openai/math/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex), and the ordinary prime number theorem in the two reduced classes modulo four.
+
+Let P tend to infinity through prime labels (the calculation works for any positive real P). Fix a logarithmic width `0<W<(log 2)/2`. Write `I=f[1,exp W)`, `J=P I`, `M=R(I)=(1-exp(-W))/f`, where `dR(z)=dz/z²`, and f>0 may vary. Use just I,J, both of order one, with Gaussian marks `[1:i+a]`, `[1:i+b]`, respectively, for integers a,b; all flag weights are zero. Both marks are nonreal, with two equal-weight conjugates, so these data satisfy the no-line-over-half-mass condition. Put D=b−a. Let S be the **whole** finite-site side of the cited spectral inequality (all places with their local degrees), not just the one for P. Then:
+
+1. For arbitrary a,b, `S/M <= o_W(1)` as P→∞, uniformly in the two integer tags.
+2. If `D != 0` and `log(2+|D|)=o(P)`, then `S/M = -W/2+o_W(1)`. This holds even if P splits and the intended P-edge matches modulo P to many digits.
+3. If D=0, `S/M=o_W(1)`; thus the upper bound in 1 is best possible at this scale. Equal tags produce no information separating arithmetic histories.
+
+### Proof
+
+There are no two slots from a single interval at a fixed prime. In interacting orbits there are exactly two slots, one per interval. At a prime r and gap k≥1, the larger-frequency measure is
+
+    m_(r,k) = R( J intersect r^k I ).
+
+The contact correction is `(log r) m_(r,k)/2`. The joint unshifted pivot gives between zero and `log r` in the larger slot at this scale: dropping the earlier request gives 0, and multiplying a column by its kernel generator gives the contact bound (equation E1separate). Thus each difference from zero has absolute value at most `(log r) m_(r,k)/2`. Also `m_(r,k)<=M/P`, and it is zero unless `r^k` lies between `P exp(-W)` and `P exp W`. There are `O_W(sqrt(P) log P)` prime powers with k≥2 in this range, even on counting all integer powers rather than primes. Their total absolute contribution divided by M is `O_W((log P)^2/sqrt(P))`. This also covers the finitely ramified case r=2 when P is large.
+
+For k=1 the sign can be computed. At r=1 modulo four the two completions are `Q_r`, each of degree weight 1/2. The Frobenius-fixed constant lift of `i+a` at each place makes the later evaluation have image `r O+(b-a)O` after the first kernel. It gives the sign + iff `r | D`, and − otherwise, where + denotes `(log r)m_(r,1)/2`. At r=3 modulo four the completion is unramified quadratic, with weight 1. Choose the coefficient in its unramified constant Witt ring giving `i+a` at the earlier slot. At the next slot it gives `-i+a`: residue Frobenius conjugates the fourth root of unity and fixes integers. Now `2i+D` is nonzero mod r for **every** ordinary integer D, since the reduction of i does not belong to `F_r`. The later pivot is zero, giving the negative sign. Singleton orbits have zero gain.
+
+For either residue class c=1 or 3 modulo 4, uniformly for z∈J, the total von Mangoldt prime weight of r in that class with `z/r in I` is
+
+    sum_{z/(f exp W) < r <= z/f, r=c mod 4} log r = (1/2) z M + o_W(P).
+
+This is the standard fixed-modulus prime number theorem; the relative error is uniform as z/f stays between P and P exp W. Integrating over J against `dR(z)` shows the unsigned overlap of each class is `(W/2+o_W(1))M`. All split terms are at most + and all inert ones are −, proving 1, while equality of the tags gives + at every split prime and proves 3. If D is nonzero, the sum at exceptional split matches, relative to treating them as negative, is at most `(M/P) sum_{r|D} log r <= (M/P)log|D|`. Both classes are therefore asymptotically negative and yield 2. Scaling f changes every mass by the same factor.
+
+For instance on a protected real tree edge one may use the integer vertex tag `v - sum_(prefix) e(q)`: its difference there is precisely P. Thus P itself is a perfect match, but the all-place value on these two positive-width bands is strictly negative in the asymptotic sense of 2. This is an obstruction to a particular inference from intended local measurements. It does **not** rule out very narrow or unequal widths, higher/fused slots, different arithmetic marks, same-prime interactions among three or more bands, or an actual absorption-sensitive height mechanism. We do not infer a global lower bound or a contradiction from this finite-side calculation.
+
+**Not only fixed widths.** For any fixed A>0 the same relative main terms hold with `W=W(P)>=1/(log P)^A`, `W<log(2)/2`, provided assertion 2 assumes `log(2+|D|)=o(P W)`. In the proof the classical fixed-modulus PNT error `O(P exp(-c sqrt(log P)))` is then `o(P W)`. The higher-power error `O((log P)^2/sqrt(P))` and exceptional-match error `log|D|/P` are `o(W)` after division by M. Thus the two respective conclusions are `S/M<=o(W)` and `S/M=-W/2+o(W)`; equal marks give `o(W)`. No PNT in intervals of a fixed absolute length is asserted.
+
+As a numerical sign check, take W=.16, f=1 and integer tag difference D=P. Summing the exact overlap lengths over powers of odd primes (for an inert r, Frobenius fixes i at gap k exactly when k is even), and bounding the sole ramified prime by its contact bound, gives `S/M` in [-.07148,-.07147], [-.07950,-.07948], [-.08004,-.08003], [-.08000,-.07998] respectively at split centers P=1201,12037,120017,1200061. The intended positive P term alone is respectively about .002952, .000390, .000049, .000006. These finite floating-point checks are illustrative and are not proofs of the asymptotic or of twin infinitude.
