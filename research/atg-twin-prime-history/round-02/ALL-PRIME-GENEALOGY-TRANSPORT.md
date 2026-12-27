@@ -101,3 +101,52 @@ To iterate, choose any sufficiently large x₀ and set `x_{j+1}=3x_j^(1/c)`, so 
 If the actual genealogy had finite rank d, every prime vector for p≤X would have nonnegative coordinates bounded by O(log X), so there are only O_d((log X)^d) possible colors. This does not identify the actual endpoints: different crossing primes can share a color and cannot be equated physically. The uniform estimate (3) states that **every** proper subgroup or nonzero modular character of this finite lattice must see infinitely much prime harmonic mass outside its kernel, quantitatively ≥(1/2)log log log X−O(1). It can supply real directional input to a future simultaneous distribution inequality for additive neighbor differences, unlike a hypothetical independent random terminal color. It does not assert that the colors have uniform prime frequencies at polynomial scales, or that the two additive vectors at all prime-bearing centers contradict those frequencies. A finite-rank lattice can have this kind of dispersion; the statement itself also applies in suitable quotient projections without a finite-twin assumption.
 
 The unweighted neighboring-vector difference is exactly zero on every original full-prime birth and every PP boundary endpoint. On a real non-PP crossing, the q-factor moves to an even neighbor and no conservation of this difference has been derived. On a split-only Chen history the symmetric anchor (2) is genuinely determined by the genealogy, but the true path only uses its first half-stride; reaching the opposite anchor, or another vertex with the same vector, requires additional arithmetic and physical contact control. Neither (1)–(2) nor the tail estimate can substitute for the true effective all-prime mixing of `COMPLETE-PRIME-MIXED-TRANSPORT.md`. The open bridge is a quantitative relation of these complete-prime colors or their differences to the actual common-path loads (or a sufficiently strong multidirectional anti-concentration statement on the physical lattice). The proved directional lower bound is only logarithmic in loglog X; it is not a small-enough atom estimate to contradict the density ≍1/log X of actual prime-bearing centers. No claim of twin infinitude is made.
+
+## 6. Actual complete-prime affine general position in a growing quotient (under finite terminal rank)
+
+The uniformity in H of (3) admits a further genuine joint distribution statement. Assume the terminal rank d is finite, put `L=log X`, `H₀=log L`, `K=log H₀`, and choose an odd prime M comparable to `K^(1/4)` (rounding the endpoints by a fixed factor is immaterial). For every nonzero linear form ℓ over F_M on the terminal lattice, set
+
+    g(n)=exp(2πi ℓ(Φ(n))/M)  for gcd(n,6)=1,
+    g(2)=g(3)=1, extended completely multiplicatively.
+
+The following bound is uniform over ℓ, every ζ in the Mth roots of unity, and the two fixed shifts a=±2:
+
+    #{p≤X: g(p+a)=ζ} ≪ π(X) (log M)²/M.                 (8)
+
+In particular, since for every true prime p≥5 we have `g(p)=g(p−2e(p))`,
+
+    max_{proper affine hyperplane U⊂ F_M^d}
+    #{p≤X: Φ(p) mod M belongs to U} / π(X)
+                   ≪ (log M)²/M = o(1).                 (9)
+
+The corresponding bound on `[X,2X]` follows by applying the cumulative estimate at 2X (the choice of M is still in range), since π(2X) is comparable to the prime count in that dyadic interval. Successively sampling d+1 true primes from this same entire population, the affine span of the previous i vectors is proper for i≤d, and is contained in a proper hyperplane. Uniformity in (9) shows that their actual reduced vectors are affinely independent with probability `1−O_d((log M)²/M)`. Thus this is a genuine complete-prime joint general-position conclusion, not just a formal full span or one chosen color. It is a macro-interval result, not a uniform short-strip statement for adaptive path selections.
+
+**Proof.** For a unit-modulus multiplicative function define the usual squared pretentious distance by `D(f,h;x)²=Σ_{p≤x}(1−Re(f(p) conj(h(p))))/p`. Fix any power j with `1≤j<M`; in all the following estimates replace g by g^j. Its nontrivial kernel is a proper subgroup, so (3), with the finite-terminal uniform constant, gives
+
+    D(g^j,1; exp(√L))² ≫ K/M² ≍ √K.
+
+Indeed the smallest nonzero root-of-unity angular cost is ≫M^{-2}, and `logloglog(exp(√L))=K−log 2`. For |t|≤L^{-1/2}, the distance from 1 to `n^{it}` through `exp(√L)` is O(1), using `1−cos(t log p)≤(t log p)²/2` and the usual prime harmonic log-square sum. Triangle inequality yields `D(g^j,n^{it};X)²≫√K` in this range.
+
+For `L^{-1/2}<|t|≤2T`, take `T=K^20`. Since (g^j)^M=1, the unit-circle power inequality gives
+
+    D(g^j,n^{it};X)² ≥ M^{-2} D(1,n^{iMt};X)² ≫ H₀/M².
+
+For the last inequality, restrict the prime sum to `exp(√L)<p≤X`. By the PNT with its usual zero-free-region error and partial summation, the sum of `1−cos(Mt log p)` divided by p there equals, up to o(1), the integral of `(1−cos(Mt u))/u` from √L to L, uniformly for |Mt|≤2M K^20. Integration by parts bounds the cosine integral by O(1) because |Mt|√L≥1, whereas the nonoscillating integral is H₀/2. This proves the advertised uniform minimum distance ≫√K for |t|≤2T. The quantitative Halász bound in [Granville–Soundararajan, Pretentious Multiplicative Functions and an Inequality for the Zeta-Function, quantitative mean bound p.206](https://dms.umontreal.ca/~andrew/PDF/Norm.pdf#page=2), in its form `(1+min D²)e^{-min D²}+1/√T`, therefore gives
+
+    (1/X)|Σ_{n≤X} g(n)^j| ≪ K^{-10}   uniformly in 1≤j<M.
+
+Apply [N. M. Timofeev, Multiplicative Functions on the Set of Shifted Prime Numbers, Math. USSR Izvestiya 39 (1992), Theorem 2, p.1192](https://www.mathnet.ru/links/27971d3bc57f10216baecbc40fe2f5a5/im971_eng.pdf#page=4), which bounds the fraction of primes with `|g(p+a)−ζ|≤∆` by
+
+    C_a [∆ log²(1/∆) + (log²(1/∆)/∆) Σ_{1≤j≤1/∆} |Σ_{n≤X}g(n)^j|/(jX)].
+
+This theorem is for any fixed nonzero shift a and fixed unimodular ζ, uniformly in g and the radius. Take ∆=2/M. Only nonzero powers below M occur, so the bound is `O_a((log M)²/M + M(log M)^3 K^{-10})`, proving (8). No assertion of a full Halász theorem on shifted primes, which has substantially different difficulties, is used here. Equation (9) then follows by applying (8) to the two actual allowed signs of each prime. All constants in the character estimates before Timofeev are uniform in the proper kernel by finite terminal rank, a point that allows M to grow at this specified slow rate.
+
+### Fixed-modulus strengthening: nonpretentiousness relative to every Dirichlet character
+
+For every fixed odd prime M and nonzero ℓ, the same g is nonpretentious to all Dirichlet characters times `n^{it}`. Here is the elementary extra argument, which is not needed for (8). If the pertinent harmonic distance were finite, raising the quotient to a power divisible by M and the Dirichlet character order would imply `Σ_p (1−cos(ct log p))/p<∞`, impossible by the PNT for t≠0. Thus t=0, and the mismatch set between g(p) and the relevant character χ(p) (or inverse, according to sign convention) has convergent prime harmonic sum. Also χ^M must be principal by Dirichlet, since away from finitely many modulus primes a nontrivial χ^M would yield a positive-density mismatch. Thus χ has odd order. The trivial case is already ruled out by (3).
+
+For a nontrivial odd-order Dirichlet χ modulo d₀ there exists a reduced residue class b modulo lcm(6,d₀) such that b≡1 mod6, `gcd(b−2,d₀)=1` and `χ(b)≠χ(b−2)`. Otherwise all local character ratios `χ_r(u/(u−2))` at prime-power factors of d₀ would be constant over the available local unit pairs, by varying each independently in the CRT. At every r≥5 the set of achievable ratios is exactly the set of units z with z−1 a unit; for any unit h there exists z with both z and hz in that set (exclude just 1 and h^{-1} at r). Constancy would therefore imply χ_r(h)=1 for all h. At 3 the ratio ranges over the entire coset −1 mod3, implying triviality on the principal units; at 2 it ranges over the coset −1 mod4 for exponent at least 2, with the same conclusion on principal units (exponent 1 is trivial). These leave only characters of order dividing 2, which are trivial here. This contradicts nontrivial χ and proves the existence of b.
+
+In that fixed prime progression b, avoid the finitely many mismatched prime factors up to Y in p−2. Prime AP distribution gives a lower density bounded below independently of Y, because their reciprocal sum converges (modulus factors are already excluded by gcd). The middle-factor BT and very-large-factor two-prime upper bounds (5),(6), now with a fixed small ε and then Y large, remove fewer than half of these primes due to a mismatched factor >Y. For every remaining p, `g(p−2)=χ(p−2)≠χ(p)`, so by the all-prime genealogy equality p itself is a mismatch prime. This gives positive density of mismatch primes on the dyadic macro intervals, contradicting harmonic convergence. The nonpretentious assertion follows. Halász applied to g^j times any fixed Dirichlet character (1≤j<M), and orthogonality on reduced progressions, now imply that every nontrivial modular character of Φ has zero mean on each fixed arithmetic progression of integers; nonunit progressions reduce by their fixed gcd and complete multiplicativity. This proves uniform distribution of Φ(n) modulo a fixed M in each fixed progression of integers. It still does not imply joint shifted-neighbor independence there, or uniformity of actual primes in adaptively selected physical basins.
+
+The anti-concentration (9) concerns **actual prime births** on a growing macro population. It cannot be transferred automatically to the common short-cut Chen routes: even an affine-hyperplane bound on the full macro sample does not preclude locally selected intervals or transport basins having very biased color populations. Nor is it a joint zero-difference bound for Φ(v−1)−Φ(v+1) on all six-lattice centers, needed to contradict the density of genuine prime-bearing centers. The missing transport or true joint estimate is explicitly separate.

@@ -97,3 +97,59 @@ Multiply over the disjoint fixed K0 bands. By Cauchy--Schwarz applied using (8),
 ## 4. What changes and what does not
 
 This gives **positive density at the true prime level for every fixed finite profile** of the exact multiplicative descent map. In particular every fixed residue class of the leaf count can occur in an upper-shift genuine-prime population, and, under finite rank, every fixed residue vector of all the finitely many leaf coordinates occurs. It is stronger than treating only the integer model for these characters. It does not give equal limiting prime densities, and cannot be extrapolated by taking m to grow with X. The choice of Y, the transfer parameters, model variance constants, and the integer equidistribution itself depend on fixed m,r. It does not reach the exact zero vector, whose only positive integer source would be 1. An argument uniform at the scale needed to turn a residue zero into an exact leaf zero would require further work; this note is not such a proof.
+
+## 5. Stronger result: full equidistribution on both true prime sides at every fixed modulus
+
+The positive-support argument in sections 1--4 does not alone establish equal prime densities. A second use of its Cramér-model variance, followed by an average over sufficiently many distinct carrier-band collections, does give the stronger asymptotic
+\[
+ \#\{X<p\le 2X:\ p\equiv e\pmod6,\ 
+               \Phi(p)\equiv v\bmod m\}
+       = (1+o(1))\frac{X}{2m^r\log X}                         \tag{9}
+\]
+for either e=1 or -1, every fixed positive integer m>=2, and each v in (Z/mZ)^r. Again the selected r coordinates are fixed actual leaf types, not necessarily the entire set. The analytic input remains Hughes Theorems 12 and 36 as stated in the primary source; fixed-modulus prime distribution, fixed-modulus Halasz and elementary variance estimates are the other inputs. No model with growing modulus is assumed for the unweighted primes.
+
+**Carrier-weighted character cancellation.** Fix any nontrivial character psi of (Z/mZ)^r and put g(n)=psi(Phi(n) mod m) for (n,6)=1. Its complete multiplicativity and true prime identity g(p)=g(T(p)) are exact. Fix a permitted K0-subset of the low-start prime bands of Hughes Theorem 36 as in section 1. Use all prime multipliers a consisting of one prime q=1 mod 6 from each band, with no phase restriction. Write W_T(n) for the product of the counts of such prime divisors in the respective bands. We claim
+\[
+ \sum_{\substack{X<p\le2X\\p\equiv5\ (6)}}(\log p)\,
+                  g(p)\,W_T(p+2) = o(X).                    \tag{10}
+\]
+In every sum where p denotes a prime, it is a genuine ordinary prime.
+
+A term of W_T comes from a|p+2, so p=a h-2 with h=1 mod 6, and g(p)=g(a)g(h) by the exact prime relation and multiplicativity. The weight Xi(a)=∏_(q|a) g(q) 1_{q=1 mod 6} in the relevant bands is an allowed product weight. Hughes Theorem 12's second bound, using the low-start Theorem 36, replaces the actual von Mangoldt weight at a h-2 by Λ_w(a h-2) with total error O_D(X L^-D), even after restricting and weighting h by 1_{h=1 mod 6} g(h), because the source bound has the absolute value of the inner sum within the sum over h. Removing proper prime powers costs o(X): every output has at most X^o(1) multiplier representations and each log weight is O(L).
+
+For a careful common h interval partition use coordinates of ratio 1+epsilon in the multiplier bands, now selecting **all** split primes inside each such short box, not just their most frequent profile. As previously, there are O(H^K0) boxes with A<=a<=A(1+O_K0(epsilon)), N=|U|, and Σ_(boxes) N/A=O(1). In each box take the longest common intersection J of the intervals X<a h-2<=2X for all a. The remaining end fringes have total length O_K0(epsilon X/A) per a. The positive upper one-form block sieve, uniformly for those fringes, gives weighted model cost O_K0(epsilon X N/A) including the negligible CRT lattice errors (for a very short fringe one can enlarge to that full length). It is therefore sufficient to prove cancellation on this common J, then let epsilon tend to zero after X. The Hughes comparison is also valid for the box product weights; their O(H^K0) errors tend to zero in total after division by X.
+
+On J split h=1 mod 6 into each residue class modulo the fixed s=∏_(5<=q<=Y)q, with Y fixed. Here we allow EVERY residue at primes q<=Y and do not require h=0 there. Let U_0 be the selected multipliers whose forms pass all low tests on a particular residue class h_0; this is a fixed subset of U on that class. On this class form
+    F(h)=Σ_(a in U_0) g(a) Λ_w(a h-2).
+Because tests at primes q>Y are independent of those at q<=Y in CRT, and q>Y≤w remains coprime to all multipliers, the same uniform one-form estimate gives its mean
+    c_Y Σ_(a in U_0) g(a) + o(N c_Y)
+with the previous normalization c_Y=∏_(q<=Y)q/(q-1). Use the entire N=|U| in the error even if U_0 is tiny.
+
+The HIGH-part variance estimate strengthens to the complex centered sum:
+\[
+ {\mathbb E}_{h\equiv h_0}
+ \left|F(h)-c_Y\sum_{a\in U_0}g(a)\right|^2
+       \ll_{\epsilon} \frac{N^2 c_Y^2}{Y}
+                        +o(N^2 c_Y^2).                       \tag{11}
+\]
+Indeed expanding centered covariance pairs gives coefficients g(a) conjugate(g(a')) of absolute value one; replace by the absolute values of the covariances. For distinct a,a', their normalized local two-form ratio R_(a,a') is bounded above by the positive product in (5), and is bounded below by
+    ∏_(q>Y)(1-1/(q-1)^2) ≥ 1-O(1/Y),
+since every root collision only increases the ratio. The same truncated-divisor average from section 2, now on the entire full-split U, yields average upper 1+O_epsilon(1/Y)+o(1). Thus the average of |R_(a,a')-1| over all distinct pairs is O_epsilon(1/Y)+o(1). Its nonnegative sum bounds the sum restricted to U_0; no positive density of U_0 is required. The diagonal contribution is still O(H/N) after normalization. This proves (11) by the same product-model sieve approximation, with absolute errors negligible uniformly over all the finitely many low residue classes.
+
+The function g(h) has ordinary mean zero on each of these FIXED progressions within h=1 mod 6. To see this also for a nonunit progression h=h_0 (mod s), put d=gcd(h_0,s), write h=d h', and reduce to fixed unit congruences for h' modulo 6s/d. Complete multiplicativity factors out g(d). Character orthogonality in those fixed unit congruences and the rigidity theorem with Halasz give zero mean for any nonperiodic g. If g is the only possible nontrivial periodic exception chi12, the modulus 6s/d has exactly one factor of 2, and the two lifts of each odd residue modulo 4 have opposite chi12 values, so its mean is also zero. Every interval here has length comparable to its scale with all cofactor endpoints at least X/L^C; the zero-mean conclusion is uniform over the boxes, for the finitely many residue classes and fixed g,Y.
+
+Therefore the centered term in (11), multiplied by g(h), has total absolute contribution
+    O_epsilon(X N/A * c_Y/sqrt(Y)) + o(X N/A)
+by Cauchy--Schwarz (sum over the low progression classes). The constant mean in each progression contributes o(X N/A) by the just established cancellation of g there. This is the claimed cancellation of the model sum on the common interval, up to the displayed small error. Sum over all boxes, take X large first, then Y large since c_Y=O(log Y), and finally epsilon small to remove the fringes. This proves (10). It is important that Y is fixed while X grows; (11), not a uniform growing-modulus mean-value theorem for g, is what controls the remaining local tests.
+
+**Removing the positive carrier weights on the very same true prime set.** Fix any positive integer b, and use b disjoint collections T_1,...,T_b each of K0 of the actual bands allowed in Theorem 36. Such collections can be selected among its first b K0 bands: their low starts are fixed constant multiples of H, which remain admissible for all sufficiently large X, for every fixed b. Set W_j=W_(T_j) and let
+    μ_j=∏_(i in T_j) Σ_(q in band i, q=1 mod 6) 1/(q-1).
+The fixed-width logarithmic bands make μ_j bounded above and below by positive constants independent of b,j (K0 fixed). Use the normalized prime weight measure on the actual primes in [X,2X] congruent to 5 mod 6, whose total unnormalized log weight is asymptotic to X/2.
+
+For each j the first moment of W_j is μ_j+o(1). For different j,k their cross moment is μ_j μ_k+o(1), since all prime slots are disjoint. Their second moments are bounded above by an absolute constant depending only on fixed K0 and the relative band width. These statements follow simply by expanding the products: for each tuple its distinct primes have product d in a fixed logarithmic power range, and the true prime lies in the one reduced CRT class p=-2 mod d, p=5 mod 6. The fixed-power-log Siegel--Walfisz estimate (or ordinary BV) gives the main 1/phi(d); all errors are summable by taking arbitrarily great fixed log saving. In the diagonal moment, repeated primes in a slot contribute Σ1/(q-1) instead of its square, as in (8), keeping the bound uniform.
+
+Hence Wbar=(1/b)Σ_j W_j/μ_j has mean-square deviation from one of size O(1/b)+o(1). For every fixed b, each weighted character sum in (10) is o(X), so their normalized average is likewise o(X). Cauchy--Schwarz, using |g|=1, now shows that the limsup of the absolute UNWEIGHTED log-prime sum of g, divided by X, is O(1/sqrt(b)). Sending b to infinity proves it tends to zero.
+
+The argument for p=1 mod 6 uses the same split multipliers, h=-1 mod 6, shift ν=-2 (p=a h+2), and true T(p)=p-2. Its low tests at 2,3 still pass, at primes q>=5 the residue is -2/a, so the identical variance proof works. This gives cancellation of every nontrivial finite-profile character on both signed prime sides. Finite-character orthogonality and the ordinary PNT in those classes yield (9), with removal of log p by log p=L+O(1).
+
+**Limits.** Formula (9) is an actual fixed-profile asymptotic, stronger than (1). All order-of-limits restrictions are essential: b,m,r,Y,epsilon and the comparison parameters are fixed before X grows. It supplies no uniformity allowing a modulus comparable to log X. In particular the fact that Φ(p) has nonnegative coordinates and, under finite total rank, each coordinate is O(log p) cannot be combined with (9) at a growing modulus to deduce an exact zero. The additional simultaneous distribution or other arithmetic input at that resolution is still missing. No new twin-prime leaf is constructed by this argument.
