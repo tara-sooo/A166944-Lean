@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATHistory.CommonMask.masked_sorted' depends on axioms: [propext]
+'ATHistory.CommonMask.masked_head_least' depends on axioms: [propext]
+'ATHistory.CommonMask.exec_rough_iff_row_empty' depends on axioms: [propext]
+'ATHistory.CommonMask.common_mask_all_larger_budgets' depends on axioms: [propext, Quot.sound]
+'ATHistory.CommonMask.prefix_mask' depends on axioms: [propext]
+'ATHistory.CommonMask.exec_of_prefix' depends on axioms: [propext]
+'ATHistory.CommonMask.exec_prefix' does not depend on any axioms
+'ATHistory.CommonMask.common_mask_all_roots' depends on axioms: [propext, Quot.sound]
+'ATHistory.CommonMask.SmallActualReplay.allThree' depends on axioms: [propext, Quot.sound]
+Lean exit=0
