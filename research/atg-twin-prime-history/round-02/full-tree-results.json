@@ -1,0 +1,8 @@
+{
+  "different_j_one_sieve_fields": 332,
+  "different_j_zero_exceptional_fields": 60,
+  "different_j_zero_regular_fields": 272,
+  "different_small_modulus_hyperbola_point_tests": 313632,
+  "equal_shift_exact_small_modulus_cases": 2648,
+  "equal_six_form_fields": 48
+}

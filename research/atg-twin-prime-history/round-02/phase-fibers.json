@@ -1,0 +1,260 @@
+{
+  "72": {
+    "J": 174,
+    "boundary": [
+      186
+    ],
+    "non_singletons": {
+      "312": {
+        "nontrivial": {},
+        "reps": [
+          [
+            360
+          ],
+          [
+            390
+          ]
+        ]
+      }
+    },
+    "seeds": [
+      318,
+      360,
+      378,
+      390
+    ],
+    "torus_edge_occurrences": 10
+  },
+  "100": {
+    "J": 402,
+    "boundary": [
+      408
+    ],
+    "non_singletons": {
+      "462": {
+        "nontrivial": {
+          "7": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 6,
+            "rank": 3,
+            "sizes": [
+              2,
+              1,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "61": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 60,
+            "rank": 3,
+            "sizes": [
+              2,
+              1,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "reps": [
+          [
+            612
+          ],
+          [
+            648
+          ],
+          [
+            672
+          ],
+          [
+            678
+          ]
+        ]
+      }
+    },
+    "seeds": [
+      612,
+      630,
+      648,
+      672,
+      678,
+      690,
+      702
+    ],
+    "torus_edge_occurrences": 39
+  },
+  "140": {
+    "J": 612,
+    "boundary": [
+      630,
+      648,
+      672
+    ],
+    "non_singletons": {
+      "642": {
+        "nontrivial": {
+          "43": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 42,
+            "rank": 2,
+            "sizes": [
+              2,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "reps": [
+          [
+            948
+          ],
+          [
+            990
+          ],
+          [
+            1008
+          ]
+        ]
+      },
+      "672": {
+        "nontrivial": {
+          "41": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 40,
+            "rank": 1,
+            "sizes": [
+              2
+            ],
+            "smith": [
+              0,
+              1
+            ]
+          }
+        },
+        "reps": [
+          [
+            900
+          ],
+          [
+            942
+          ]
+        ]
+      },
+      "828": {
+        "nontrivial": {
+          "7": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 6,
+            "rank": 4,
+            "sizes": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "19": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 18,
+            "rank": 4,
+            "sizes": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "31": {
+            "ordered_pair_weight_numerator": 2,
+            "ram": 30,
+            "rank": 4,
+            "sizes": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "smith": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "reps": [
+          [
+            912
+          ],
+          [
+            918
+          ],
+          [
+            930
+          ],
+          [
+            960
+          ],
+          [
+            972
+          ]
+        ]
+      },
+      "882": {
+        "nontrivial": {},
+        "reps": [
+          [
+            978
+          ],
+          [
+            1002
+          ]
+        ]
+      }
+    },
+    "seeds": [
+      900,
+      912,
+      918,
+      930,
+      942,
+      948,
+      960,
+      972,
+      978,
+      990,
+      1002,
+      1008
+    ],
+    "torus_edge_occurrences": 58
+  }
+}
