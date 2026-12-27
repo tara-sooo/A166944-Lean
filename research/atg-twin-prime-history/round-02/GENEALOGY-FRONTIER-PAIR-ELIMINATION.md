@@ -22,7 +22,7 @@ Thus the exact inexpensive relation is
     ∆2=κ_(v,q)∆1,       κ_(v,q)=e(q)e(v) D(v)/q,
     a11−(1+κ_(v,q))a10+κ_(v,q)a00=0.                  (1)
 
-The integer κ is the signed product of the other actual children of v. At a selected distinct high q (q appears only once in this truncated tree), a00,a11,∆1,∆2,κ are all units at q, whereas a10 has valuation one. In particular a11≡−κ a00 mod q. This is an exact relation between the two adjacent replacements in the *same* input, not an identification of all sibling products with a global scalar. The condition q unique is relevant to these unit statements, not to the rational identity (1).
+The integer κ is minus the product of the signed values z_w=e(w)w of the other actual children of v. At a selected distinct high q (q appears only once in this truncated tree), a00,a11,∆1,∆2,κ are all units at q, whereas a10 has valuation one. In particular a11≡−κ a00 mod q. This is an exact relation between the two adjacent replacements in the *same* input, not an identification of all sibling products with a global scalar. The condition q unique is relevant to these unit statements, not to the rational identity (1).
 
 There is a genuinely common **parent spectral parameter** after the first exact elimination:
 
