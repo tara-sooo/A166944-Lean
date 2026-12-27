@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATHistory.LowWheel.supply_of_no_twins_after' depends on axioms: [propext, Quot.sound]
+'ATHistory.LowWheel.completed_low_run_ends_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.crossing_from_full_wheel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.exists_prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.small_prime_factor_of_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.band_hit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.neighbor_shift' depends on axioms: [propext, Quot.sound]
+'ATHistory.LowWheel.same_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.wheel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.reach_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.LowWheel.crossing_J_minus_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit=0

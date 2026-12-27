@@ -1,0 +1,59 @@
+{
+  "B": 200,
+  "M": 30030,
+  "T": 13,
+  "X": 1250074998,
+  "counts": {
+    "compared_gate_readouts": 129,
+    "completed_k_without_B": 5,
+    "first_B_readout": 45,
+    "individual_low_steps": 222,
+    "root_with_repeated_word_prime": 6
+  },
+  "examples": {
+    "archived": {
+      "a": 312971916,
+      "gate": 312971802,
+      "low_steps": [
+        7,
+        1,
+        0
+      ],
+      "s": 353,
+      "t": 886607,
+      "word": [
+        37,
+        17
+      ],
+      "x": 312972270
+    },
+    "completed": {
+      "a": 312940146,
+      "gate": 312939840,
+      "low_steps": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "s": 353,
+      "t": 886517,
+      "word": [
+        23,
+        17,
+        149,
+        53,
+        17
+      ],
+      "x": 312940500
+    }
+  },
+  "k": 5,
+  "mode": "actual_integer_finite_check_not_asymptotic",
+  "roots": 50,
+  "trials": 5159,
+  "w": 100003,
+  "wheel_translations_checked": 10010
+}
