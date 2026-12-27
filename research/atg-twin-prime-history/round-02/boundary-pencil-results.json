@@ -1,0 +1,169 @@
+{
+  "actual_suffix_labels": [
+    5,
+    7,
+    11,
+    13,
+    17,
+    23,
+    29,
+    31,
+    37,
+    43,
+    47,
+    53,
+    61
+  ],
+  "common_lifts_of_zero_residue": {
+    "7": {
+      "1": [
+        0
+      ],
+      "2": [
+        21
+      ],
+      "3": []
+    },
+    "17": {
+      "1": [
+        0
+      ],
+      "2": [
+        204
+      ],
+      "3": [
+        1360
+      ]
+    }
+  },
+  "constant_matrix": [
+    [
+      148,
+      -70,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      107,
+      -8,
+      0,
+      0
+    ],
+    [
+      -127,
+      0,
+      21,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      216,
+      0,
+      -21,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -74,
+      68,
+      0
+    ]
+  ],
+  "cut": 444,
+  "determinantal_divisors": [
+    1,
+    1,
+    1,
+    1,
+    599532026019416
+  ],
+  "ends": [
+    462,
+    522,
+    618,
+    642,
+    660
+  ],
+  "linear_matrix": [
+    [
+      612,
+      -594,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      630,
+      -624,
+      0,
+      0
+    ],
+    [
+      -588,
+      0,
+      636,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -642,
+      660
+    ],
+    [
+      678,
+      0,
+      -636,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -690,
+      708,
+      0
+    ]
+  ],
+  "rational_17adic_branch_root": "-17/177",
+  "rational_rank": 5,
+  "rational_rank_at_exact_branch_root": 4,
+  "roots": [
+    630,
+    636,
+    648,
+    666,
+    690,
+    714
+  ],
+  "simultaneous_T": 5117,
+  "two_site_vs_edge": {
+    "7": {
+      "edge_exponent": 1,
+      "edge_increment": 30709,
+      "maximal_minor_exponent": 2,
+      "residue_needed_for_order_two_edge": 7
+    },
+    "17": {
+      "edge_exponent": 1,
+      "edge_increment": 92123,
+      "maximal_minor_exponent": 2,
+      "residue_needed_for_order_two_edge": 272
+    }
+  },
+  "w": 90
+}

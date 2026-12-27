@@ -1,0 +1,29 @@
+{
+  "cut": {
+    "w": 160,
+    "J": 936,
+    "vertices": 80,
+    "edges": 132
+  },
+  "precision_range": [
+    1,
+    5
+  ],
+  "exact_edge_token_mod_checks": 660,
+  "diamond_places": [
+    1021,
+    1291,
+    1049,
+    1259
+  ],
+  "all_40_separate_place_walk_comparisons": true,
+  "nominal_plus_minus_commutator": [
+    0,
+    0,
+    0,
+    -2,
+    -28
+  ],
+  "whole_nominal_path_equality": false,
+  "all_global_path_products_equal": true
+}

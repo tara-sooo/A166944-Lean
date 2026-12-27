@@ -1,0 +1,75 @@
+[
+  {
+    "p": 5,
+    "lattice_period": 5,
+    "old_gates": 1,
+    "new_gates": 3,
+    "newly_colliding_old_gate_keys": 1,
+    "energy_increment_numerator": 4,
+    "joint_tables_checked": 10
+  },
+  {
+    "p": 7,
+    "lattice_period": 35,
+    "old_gates": 3,
+    "new_gates": 15,
+    "newly_colliding_old_gate_keys": 5,
+    "energy_increment_numerator": 40,
+    "joint_tables_checked": 24
+  },
+  {
+    "p": 11,
+    "lattice_period": 385,
+    "old_gates": 15,
+    "new_gates": 135,
+    "newly_colliding_old_gate_keys": 15,
+    "energy_increment_numerator": 392,
+    "joint_tables_checked": 135
+  },
+  {
+    "p": 13,
+    "lattice_period": 5005,
+    "old_gates": 135,
+    "new_gates": 1485,
+    "newly_colliding_old_gate_keys": 141,
+    "energy_increment_numerator": 5336,
+    "joint_tables_checked": 1163
+  },
+  {
+    "p": 17,
+    "lattice_period": 85085,
+    "old_gates": 1485,
+    "new_gates": 22275,
+    "newly_colliding_old_gate_keys": 1618,
+    "energy_increment_numerator": 94062,
+    "joint_tables_checked": 14231
+  },
+  {
+    "A": 11,
+    "B": 17,
+    "nearby_old_gates": 4641,
+    "newly_merged": 128,
+    "example": [
+      {
+        "A": 11,
+        "B": 17,
+        "starts": [
+          3342,
+          3348
+        ],
+        "changes": [
+          [
+            13,
+            3330,
+            3348
+          ],
+          [
+            17,
+            3330,
+            3330
+          ]
+        ]
+      }
+    ]
+  }
+]

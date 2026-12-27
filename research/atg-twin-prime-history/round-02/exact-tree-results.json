@@ -1,0 +1,61 @@
+{
+  "depth": 2,
+  "parents": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+  ],
+  "labels": [
+    211,
+    269,
+    181,
+    241,
+    359,
+    239
+  ],
+  "source_signs": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "mod6_signs": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "offsets": [
+    0,
+    210,
+    270,
+    390,
+    450,
+    630,
+    510
+  ],
+  "tested_cutoff": 129600,
+  "wheel_bits": 186484,
+  "real_origins": [
+    {
+      "bits": 186486,
+      "sha256_hex": "ad22a37ebc2d16a82dda937e77f63ac0f29d0db8700f863dbe7914b0bc2ce91a"
+    },
+    {
+      "bits": 186486,
+      "sha256_hex": "b18788dc26c0c0a138aa2cea0eecaeefc4dbe7d2b79e2a53051361a315458cd0"
+    }
+  ],
+  "physically_distinct_vertices": 14,
+  "all_outgoing_internal_verified": true,
+  "all_external_band_backward_links_excluded": true,
+  "all_leaves_rough_to_cutoff": true,
+  "polynomial_anchor_tested": false
+}
