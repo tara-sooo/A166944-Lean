@@ -1,0 +1,69 @@
+{
+  "euler": {
+    "Brun_input_upper": "2288513/1000000",
+    "degree_ge_8_upper_millionths": 39,
+    "finite_factor_upper_millionths": 1740174,
+    "log_tail_upper": "5988489279891/20000000000000",
+    "small_upper_terminals": 2587,
+    "tail_factor_upper_millionths": 1349083,
+    "tilt_upper_thousandths": 190472
+  },
+  "replay": {
+    "examples": {
+      "23": {
+        "M": 49,
+        "d": 2,
+        "det": {
+          "1": 23,
+          "2": 142,
+          "5": 1087
+        }
+      },
+      "37": {
+        "M": 49,
+        "d": 2,
+        "det": {
+          "1": 37,
+          "2": 170,
+          "5": 1157
+        }
+      },
+      "251": {
+        "M": 637,
+        "d": 3,
+        "det": {
+          "1": 251,
+          "2": 3406,
+          "5": 68479
+        }
+      },
+      "853": {
+        "M": 2401,
+        "d": 4,
+        "det": {
+          "1": 853,
+          "2": 24142,
+          "5": 1257661
+        }
+      }
+    },
+    "limit": 100000,
+    "partition": {
+      "multi": 4501,
+      "single": 2297,
+      "source": 1569,
+      "upper": 1223
+    }
+  },
+  "transfer": {
+    "checked_resolvent_inequalities": 51791740,
+    "max_on_units": 10000145321,
+    "min_on_units": 6860671067,
+    "modulus": 5005,
+    "units": 2880,
+    "vector_sha256_csv": "d44d89247d9b80635e630a71c5b7cee9de816544c769bab58024522a8bba9082",
+    "worst_ratio_upper": "4404740888/4568252797",
+    "worst_ratio_upper_millionths": 964207,
+    "worst_z": 2952
+  }
+}
