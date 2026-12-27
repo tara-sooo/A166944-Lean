@@ -1,0 +1,2 @@
+{"practical_ladder_tips": 4, "depth": 3, "label_cap": 40000, "legal_prefix_counts": [4, 8, 22, 33], "distinct_queried_physical_sites": 23, "other_tip_contact_pairs": 0, "own_pin_algebra_cases": 1395, "other_pin_algebra_cases": 7084}
+{"mode": "counted-label", "label_cap": 40000, "small_cap": 7, "counted_moves": 2, "reachable_set_sizes": [3, 4, 10, 10], "pairwise_intersections": 0}

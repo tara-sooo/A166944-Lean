@@ -1,0 +1,2 @@
+{"mode": "abstract", "tests": 300, "inequalities": 3538, "extracted_stars": 216}
+{"mode": "actual", "w": 187, "J": 1278, "K": 1, "n": 4, "m": 3, "r": 2, "D": 3, "roots": [1680, 1728, 1770, 1806], "all_tips": [1656, 1638, 1608, 1722, 1716, 1710, 1764, 1758, 1746, 1800, 1794, 1788], "common_stops": [[1290, 1290, 1608], [1722, 1698, 1290], [1290, 1290, 1290], [1290, 1290, 1788]], "self_contacts": 5, "stars": 0, "forced_absorption_lower_bound": 1, "exact_distinct_true_stops": 5}

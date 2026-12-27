@@ -1,0 +1,33 @@
+record 5 active 2 repeated 0 p_fires 2 example 5
+5 5 gates 3 mean_disp_sites 0.4 rms_disp 0.632456 max_disp 1 energy 1.8 uniform_gate 1.66667 max_mass 2
+ tail 1:0.4 
+ mass_tail 1:1 2:0.8 
+record 7 active 10 repeated 3 p_fires 13 example 15
+trace 90(7) 84(5) 78(7) 72
+7 35 gates 15 mean_disp_sites 0.971429 rms_disp 1.49284 max_disp 4 energy 2.94286 uniform_gate 2.33333 max_mass 5
+ tail 1:0.571429 2:0.228571 4:0.0571429 
+ mass_tail 1:1 2:0.914286 4:0.285714 
+record 11 active 70 repeated 0 p_fires 70 example 385
+11 385 gates 135 mean_disp_sites 1.52727 rms_disp 2.3488 max_disp 10 energy 3.96104 uniform_gate 2.85185 max_mass 10
+ tail 1:0.649351 2:0.368831 4:0.135065 8:0.0155844 
+ mass_tail 1:1 2:0.92987 4:0.519481 8:0.0519481 
+record 13 active 770 repeated 10 p_fires 780 example 847
+trace 5082(13) 5070(11) 5058(13) 5046(5) 5040
+13 5005 gates 1485 mean_disp_sites 2.09231 rms_disp 3.15488 max_disp 15 energy 5.02717 uniform_gate 3.37037 max_mass 15
+ tail 1:0.703297 2:0.465934 4:0.217782 8:0.0415584 
+ mass_tail 1:1 2:0.940659 4:0.652547 8:0.148651 
+record 17 active 10010 repeated 498 p_fires 10508 example 88
+trace 528(17) 510(7) 504(5) 498(7) 492(17) 474(5) 468(7) 462
+17 85085 gates 22275 mean_disp_sites 2.7642 rms_disp 4.20573 max_disp 27 energy 6.13268 uniform_gate 3.81975 max_mass 24
+ tail 1:0.738203 2:0.528765 4:0.300923 8:0.0882882 16:0.00584122 
+ mass_tail 1:1 2:0.950602 4:0.716742 8:0.258459 16:0.0322383 
+record 19 active 170170 repeated 7896 p_fires 178066 example 858
+trace 5148(19) 5130(7) 5124(5) 5118(7) 5112(19) 5094(5) 5088(7) 5082(13) 5070(11) 5058(13) 5046(5) 5040
+19 1616615 gates 378675 mean_disp_sites 3.43102 rms_disp 5.18346 max_disp 34 energy 7.25372 uniform_gate 4.26914 max_mass 30
+ tail 1:0.765761 2:0.578369 4:0.36843 8:0.137167 16:0.0165024 32:2.47431e-05 
+ mass_tail 1:1 2:0.957829 4:0.761882 8:0.357149 16:0.0769435 
+record 23 active 3233230 repeated 155761 p_fires 3393886 example 3960
+trace 23760(23) 23736(5) 23730(19) 23712(23) 23688
+23 37182145 gates 7952175 mean_disp_sites 4.12681 rms_disp 6.22899 max_disp 69 energy 8.38745 uniform_gate 4.67572 max_mass 54
+ tail 1:0.786129 2:0.615033 4:0.423349 8:0.187166 16:0.0330195 32:0.000639339 64:3.22736e-07 
+ mass_tail 1:1 2:0.961496 4:0.789206 8:0.443123 16:0.126951 32:0.00118759 

@@ -1,0 +1,950 @@
+{
+  "protected_case0_both_marks": {
+    "boundary_ends": [],
+    "edges": 493,
+    "label_free_ends": [
+      318926298,
+      318949722,
+      318965040,
+      318998682,
+      319020072,
+      319031760
+    ],
+    "lcm_bits": {
+      "318926298": 1306,
+      "318949722": 65,
+      "318965040": 30,
+      "318998682": 31,
+      "319020072": 200,
+      "319031760": 10
+    },
+    "nontrivial_at_observed_suffix_primes": {},
+    "rational_rank": 4,
+    "requested_local": {},
+    "roots": [
+      318971208,
+      318974940,
+      319002588,
+      319032618
+    ],
+    "terminal_order": [
+      318926298,
+      318949722,
+      318965040,
+      318998682,
+      319020072,
+      319031760
+    ],
+    "vertices": 499
+  },
+  "protected_case3_both_marks": {
+    "boundary_ends": [],
+    "edges": 465,
+    "label_free_ends": [
+      3398262450,
+      3398278488,
+      3398290368,
+      3398293992,
+      3398322972,
+      3398325912,
+      3398330028,
+      3398360352,
+      3398405082,
+      3398438232,
+      3398456532,
+      3398469888
+    ],
+    "lcm_bits": {
+      "3398262450": 364,
+      "3398278488": 40,
+      "3398290368": 149,
+      "3398293992": 336,
+      "3398322972": 73,
+      "3398325912": 154,
+      "3398330028": 31,
+      "3398360352": 18,
+      "3398405082": 180,
+      "3398438232": 288,
+      "3398456532": 45,
+      "3398469888": 162
+    },
+    "nontrivial_at_observed_suffix_primes": {},
+    "rational_rank": 6,
+    "requested_local": {},
+    "roots": [
+      3398295912,
+      3398344110,
+      3398356230,
+      3398374080,
+      3398464230,
+      3398478762
+    ],
+    "terminal_order": [
+      3398262450,
+      3398278488,
+      3398290368,
+      3398293992,
+      3398322972,
+      3398325912,
+      3398330028,
+      3398360352,
+      3398405082,
+      3398438232,
+      3398456532,
+      3398469888
+    ],
+    "vertices": 477
+  },
+  "w160_capped": {
+    "actual_arms": [
+      {
+        "forward_words": [
+          [],
+          []
+        ],
+        "marks": [
+          11,
+          43
+        ],
+        "origin": 1332,
+        "starts": [
+          1320,
+          1290
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            43
+          ],
+          [
+            5
+          ]
+        ],
+        "marks": [
+          7,
+          13
+        ],
+        "origin": 1338,
+        "starts": [
+          1332,
+          1326
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            13,
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "marks": [
+          5,
+          17
+        ],
+        "origin": 1344,
+        "starts": [
+          1338,
+          1326
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            19,
+            37,
+            43
+          ],
+          [
+            7,
+            11,
+            47,
+            13
+          ]
+        ],
+        "marks": [
+          7,
+          13
+        ],
+        "origin": 1392,
+        "starts": [
+          1386,
+          1380
+        ]
+      }
+    ],
+    "additive_forest_contrasts": [
+      0,
+      38,
+      13,
+      21
+    ],
+    "augmented_additive_rank": {
+      "19": 3,
+      "37": 3,
+      "Q": 4
+    },
+    "boundary_ends": [],
+    "determinantal_divisors": [
+      1,
+      1,
+      8436
+    ],
+    "edges": 9,
+    "initial_displacement_gaps": [
+      30,
+      6,
+      12,
+      6
+    ],
+    "label_free_ends": [
+      1290,
+      1302,
+      1320
+    ],
+    "lcm_bits": {
+      "1290": 10,
+      "1302": 4,
+      "1320": 4
+    },
+    "matrix": [
+      [
+        -703,
+        0,
+        13
+      ],
+      [
+        703,
+        0,
+        -13
+      ],
+      [
+        0,
+        0,
+        -12
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "nontrivial_at_observed_suffix_primes": {
+      "19": 2,
+      "37": 2
+    },
+    "rational_rank": 3,
+    "requested_local": {
+      "19": {
+        "free_components": [
+          [
+            1290,
+            1302
+          ]
+        ],
+        "pinned_terminals": [
+          1320
+        ],
+        "rank": 2
+      },
+      "37": {
+        "free_components": [
+          [
+            1290,
+            1302
+          ]
+        ],
+        "pinned_terminals": [
+          1320
+        ],
+        "rank": 2
+      }
+    },
+    "roots": [
+      1332,
+      1338,
+      1344,
+      1392
+    ],
+    "terminal_order": [
+      1290,
+      1302,
+      1320
+    ],
+    "vertices": 12,
+    "weighted_rows": [
+      [
+        1332,
+        1320,
+        1290,
+        13,
+        703
+      ],
+      [
+        1338,
+        1290,
+        1320,
+        703,
+        13
+      ],
+      [
+        1344,
+        1320,
+        1320,
+        1,
+        13
+      ],
+      [
+        1392,
+        1290,
+        1302,
+        1,
+        1
+      ]
+    ]
+  },
+  "w160_full": {
+    "actual_arms": [
+      {
+        "forward_words": [
+          [],
+          []
+        ],
+        "marks": [
+          11,
+          43
+        ],
+        "origin": 1332,
+        "starts": [
+          1320,
+          1290
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            43
+          ],
+          [
+            5
+          ]
+        ],
+        "marks": [
+          7,
+          13
+        ],
+        "origin": 1338,
+        "starts": [
+          1332,
+          1326
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            13,
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "marks": [
+          5,
+          17
+        ],
+        "origin": 1344,
+        "starts": [
+          1338,
+          1326
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            19,
+            37,
+            43
+          ],
+          [
+            7,
+            11,
+            47,
+            13
+          ]
+        ],
+        "marks": [
+          7,
+          13
+        ],
+        "origin": 1392,
+        "starts": [
+          1386,
+          1380
+        ]
+      }
+    ],
+    "additive_forest_contrasts": [
+      0,
+      38,
+      13,
+      21
+    ],
+    "augmented_additive_rank": {
+      "19": 3,
+      "37": 3,
+      "Q": 4
+    },
+    "boundary_ends": [],
+    "determinantal_divisors": [
+      1,
+      1,
+      1406
+    ],
+    "edges": 9,
+    "initial_displacement_gaps": [
+      30,
+      6,
+      12,
+      6
+    ],
+    "label_free_ends": [
+      1290,
+      1302,
+      1320
+    ],
+    "lcm_bits": {
+      "1290": 15,
+      "1302": 16,
+      "1320": 7
+    },
+    "matrix": [
+      [
+        -30229,
+        0,
+        65
+      ],
+      [
+        703,
+        0,
+        -13
+      ],
+      [
+        0,
+        0,
+        -12
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "nontrivial_at_observed_suffix_primes": {
+      "19": 2,
+      "37": 2
+    },
+    "rational_rank": 3,
+    "requested_local": {
+      "19": {
+        "free_components": [
+          [
+            1290,
+            1302
+          ]
+        ],
+        "pinned_terminals": [
+          1320
+        ],
+        "rank": 2
+      },
+      "37": {
+        "free_components": [
+          [
+            1290,
+            1302
+          ]
+        ],
+        "pinned_terminals": [
+          1320
+        ],
+        "rank": 2
+      }
+    },
+    "roots": [
+      1332,
+      1338,
+      1344,
+      1392
+    ],
+    "terminal_order": [
+      1290,
+      1302,
+      1320
+    ],
+    "vertices": 12,
+    "weighted_rows": [
+      [
+        1332,
+        1320,
+        1290,
+        65,
+        30229
+      ],
+      [
+        1338,
+        1290,
+        1320,
+        703,
+        13
+      ],
+      [
+        1344,
+        1320,
+        1320,
+        1,
+        13
+      ],
+      [
+        1392,
+        1290,
+        1302,
+        1,
+        1
+      ]
+    ]
+  },
+  "w78_capped": {
+    "actual_arms": [
+      {
+        "forward_words": [
+          [
+            7,
+            5,
+            7,
+            29
+          ],
+          [
+            5,
+            7,
+            29
+          ]
+        ],
+        "marks": [
+          5,
+          11
+        ],
+        "origin": 516,
+        "starts": [
+          510,
+          504
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            7,
+            5,
+            7,
+            29
+          ],
+          [
+            7,
+            29
+          ]
+        ],
+        "marks": [
+          17,
+          31
+        ],
+        "origin": 528,
+        "starts": [
+          510,
+          498
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            31,
+            7,
+            29
+          ],
+          []
+        ],
+        "marks": [
+          5,
+          13
+        ],
+        "origin": 534,
+        "starts": [
+          528,
+          522
+        ]
+      },
+      {
+        "forward_words": [
+          [],
+          [
+            29
+          ]
+        ],
+        "marks": [
+          5,
+          23
+        ],
+        "origin": 576,
+        "starts": [
+          570,
+          552
+        ]
+      }
+    ],
+    "additive_forest_contrasts": [
+      7,
+      12,
+      67,
+      -29
+    ],
+    "augmented_additive_rank": {
+      "29": 3,
+      "31": 3,
+      "Q": 4
+    },
+    "boundary_ends": [],
+    "determinantal_divisors": [
+      1,
+      1,
+      1798
+    ],
+    "edges": 6,
+    "initial_displacement_gaps": [
+      6,
+      12,
+      6,
+      18
+    ],
+    "label_free_ends": [
+      462,
+      522,
+      570
+    ],
+    "lcm_bits": {
+      "462": 18,
+      "522": 5,
+      "570": 1
+    },
+    "matrix": [
+      [
+        -186,
+        0,
+        0
+      ],
+      [
+        -1054,
+        0,
+        0
+      ],
+      [
+        35,
+        -29,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    "nontrivial_at_observed_suffix_primes": {
+      "29": 2,
+      "31": 2
+    },
+    "rational_rank": 3,
+    "requested_local": {
+      "29": {
+        "free_components": [
+          [
+            522,
+            570
+          ]
+        ],
+        "pinned_terminals": [
+          462
+        ],
+        "rank": 2
+      },
+      "31": {
+        "free_components": [
+          [
+            462,
+            522,
+            570
+          ]
+        ],
+        "pinned_terminals": [],
+        "rank": 2
+      }
+    },
+    "roots": [
+      516,
+      528,
+      534,
+      576
+    ],
+    "terminal_order": [
+      462,
+      522,
+      570
+    ],
+    "vertices": 9,
+    "weighted_rows": [
+      [
+        516,
+        462,
+        462,
+        31,
+        217
+      ],
+      [
+        528,
+        462,
+        462,
+        31,
+        1085
+      ],
+      [
+        534,
+        462,
+        522,
+        35,
+        29
+      ],
+      [
+        576,
+        570,
+        522,
+        1,
+        1
+      ]
+    ]
+  },
+  "w78_full": {
+    "actual_arms": [
+      {
+        "forward_words": [
+          [
+            7,
+            5,
+            7,
+            29
+          ],
+          [
+            5,
+            7,
+            29
+          ]
+        ],
+        "marks": [
+          5,
+          11
+        ],
+        "origin": 516,
+        "starts": [
+          510,
+          504
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            7,
+            5,
+            7,
+            29
+          ],
+          [
+            7,
+            29
+          ]
+        ],
+        "marks": [
+          17,
+          31
+        ],
+        "origin": 528,
+        "starts": [
+          510,
+          498
+        ]
+      },
+      {
+        "forward_words": [
+          [
+            31,
+            7,
+            29
+          ],
+          []
+        ],
+        "marks": [
+          5,
+          13
+        ],
+        "origin": 534,
+        "starts": [
+          528,
+          522
+        ]
+      },
+      {
+        "forward_words": [
+          [],
+          [
+            29
+          ]
+        ],
+        "marks": [
+          5,
+          23
+        ],
+        "origin": 576,
+        "starts": [
+          570,
+          552
+        ]
+      }
+    ],
+    "additive_forest_contrasts": [
+      7,
+      12,
+      67,
+      -29
+    ],
+    "augmented_additive_rank": {
+      "29": 3,
+      "31": 3,
+      "Q": 4
+    },
+    "boundary_ends": [],
+    "determinantal_divisors": [
+      1,
+      1,
+      1798
+    ],
+    "edges": 6,
+    "initial_displacement_gaps": [
+      6,
+      12,
+      6,
+      18
+    ],
+    "label_free_ends": [
+      462,
+      522,
+      570
+    ],
+    "lcm_bits": {
+      "462": 18,
+      "522": 5,
+      "570": 1
+    },
+    "matrix": [
+      [
+        -186,
+        0,
+        0
+      ],
+      [
+        -1054,
+        0,
+        0
+      ],
+      [
+        35,
+        -29,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    "nontrivial_at_observed_suffix_primes": {
+      "29": 2,
+      "31": 2
+    },
+    "rational_rank": 3,
+    "requested_local": {
+      "29": {
+        "free_components": [
+          [
+            522,
+            570
+          ]
+        ],
+        "pinned_terminals": [
+          462
+        ],
+        "rank": 2
+      },
+      "31": {
+        "free_components": [
+          [
+            462,
+            522,
+            570
+          ]
+        ],
+        "pinned_terminals": [],
+        "rank": 2
+      }
+    },
+    "roots": [
+      516,
+      528,
+      534,
+      576
+    ],
+    "terminal_order": [
+      462,
+      522,
+      570
+    ],
+    "vertices": 9,
+    "weighted_rows": [
+      [
+        516,
+        462,
+        462,
+        31,
+        217
+      ],
+      [
+        528,
+        462,
+        462,
+        31,
+        1085
+      ],
+      [
+        534,
+        462,
+        522,
+        35,
+        29
+      ],
+      [
+        576,
+        570,
+        522,
+        1,
+        1
+      ]
+    ]
+  }
+}

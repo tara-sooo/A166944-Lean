@@ -1,0 +1,30 @@
+{
+  "depth": 2,
+  "nonroot_vertices": 6,
+  "leaves": 4,
+  "prime_labels": [
+    4024021,
+    4084081,
+    4174171,
+    4264261,
+    4324321,
+    4414411
+  ],
+  "offsets": [
+    0,
+    4024020,
+    4084080,
+    8198190,
+    8288280,
+    8408400,
+    8498490
+  ],
+  "progression_bits": 3813,
+  "physically_distinct_nodes_three_origins": 21,
+  "cofactor_decodings_per_origin": {
+    "3": 6,
+    "5": 6,
+    "19": 6
+  },
+  "designated_leaf_avoids_both_neighbors_at_all_pin_primes": true
+}

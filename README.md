@@ -10,6 +10,8 @@ results and reproducible experiments, not a claimed proof of the open conjecture
 Parent research tracker and final integration gate: [Issue #1](https://github.com/tara-sooo/A166944-Lean/issues/1).
 Focused research tasks will use separately assigned child Issues as they are created. **No child Issue is implied to exist merely because a lane is proposed below.**
 
+**Designated ATG history branch:** the [current research checkpoint](research/atg-twin-prime-history/round-02/RESUME.md) distinguishes actual arithmetic results, tensor obstructions and the remaining twin-prime step.
+
 ## Current structure
 
 - `GATE_MAP.md` — the conditional entry points into `Target` and the edges between them, extracted mechanically.
