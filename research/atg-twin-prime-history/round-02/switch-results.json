@@ -1,0 +1,807 @@
+[
+  {
+    "mode": "potential",
+    "origins": 4,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 11
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 4,
+    "Y": 120,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 11
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 4,
+    "Y": 50000,
+    "counts": {
+      "clauses": 16,
+      "induced_root_sets": 11,
+      "no_repeat_sets": 9,
+      "self_complementary_induced_sets": 9
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318971208,
+          318974940
+        ],
+        "outgoing": [
+          997,
+          6053
+        ],
+        "incoming": [
+          997,
+          643
+        ],
+        "h": [
+          4086,
+          1326
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 4,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 11
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 4,
+    "Y": 120,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 11
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 4,
+    "Y": 50000,
+    "counts": {
+      "clauses": 3,
+      "induced_root_sets": 11
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 1456
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 30,
+    "counts": {
+      "clauses": 4,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 157,
+      "self_complementary_induced_sets": 157
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318969912,
+          318969870
+        ],
+        "outgoing": [
+          83,
+          59
+        ],
+        "incoming": [
+          83,
+          29
+        ],
+        "h": [
+          12,
+          18
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 120,
+    "counts": {
+      "clauses": 14,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 234,
+      "self_complementary_induced_sets": 234
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318969870,
+          318969912
+        ],
+        "outgoing": [
+          29,
+          83
+        ],
+        "incoming": [
+          29,
+          23
+        ],
+        "h": [
+          48,
+          12
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 300,
+    "counts": {
+      "clauses": 54,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 824,
+      "self_complementary_induced_sets": 824
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318969870,
+          318969912
+        ],
+        "outgoing": [
+          29,
+          83
+        ],
+        "incoming": [
+          29,
+          23
+        ],
+        "h": [
+          48,
+          12
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 1456
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 30,
+    "counts": {
+      "clauses": 2,
+      "induced_root_sets": 1456
+    },
+    "examples": {},
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 120,
+    "counts": {
+      "clauses": 4,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 157,
+      "self_complementary_induced_sets": 157
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318969870,
+          318969912
+        ],
+        "outgoing": [
+          59,
+          83
+        ],
+        "incoming": [
+          59,
+          23
+        ],
+        "h": [
+          78,
+          -18
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 300,
+    "counts": {
+      "clauses": 19,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 399,
+      "self_complementary_induced_sets": 399
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          318969870,
+          318969912
+        ],
+        "outgoing": [
+          59,
+          83
+        ],
+        "incoming": [
+          59,
+          23
+        ],
+        "h": [
+          78,
+          -18
+        ]
+      }
+    },
+    "cut": 318769122,
+    "w": 100003,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 6,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 50
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 6,
+    "Y": 120,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 50
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 6,
+    "Y": 50000,
+    "counts": {
+      "clauses": 19,
+      "induced_root_sets": 50,
+      "no_repeat_sets": 36,
+      "self_complementary_induced_sets": 36
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398295912,
+          3398344110
+        ],
+        "outgoing": [
+          3853,
+          19819
+        ],
+        "incoming": [
+          3853,
+          7541
+        ],
+        "h": [
+          44508,
+          -32232
+        ]
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 6,
+    "Y": 0,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 50
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 6,
+    "Y": 120,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 50
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "actual",
+    "origins": 6,
+    "Y": 50000,
+    "counts": {
+      "clauses": 0,
+      "induced_root_sets": 50
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "protected"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 0,
+    "counts": {
+      "clauses": 1,
+      "induced_root_sets": 1456
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 30,
+    "counts": {
+      "clauses": 6,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 157,
+      "self_complementary_induced_sets": 157
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398261778,
+          3398261790
+        ],
+        "outgoing": [
+          19,
+          53
+        ],
+        "incoming": [
+          19,
+          29
+        ],
+        "h": [
+          0,
+          24
+        ]
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 120,
+    "counts": {
+      "clauses": 18,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 299,
+      "reused_coefficient_0": 65,
+      "reused_coefficient_1": 65,
+      "reverse_complement_reused_coefficient_-1": 65,
+      "reverse_complement_reused_coefficient_0": 65,
+      "self_complementary_induced_sets": 364
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398260638,
+          3398260518
+        ],
+        "outgoing": [
+          113,
+          53
+        ],
+        "incoming": [
+          113,
+          31
+        ],
+        "h": [
+          -36,
+          60
+        ]
+      },
+      "reused_coefficient_0": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      },
+      "reused_coefficient_1": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "potential",
+    "origins": 14,
+    "Y": 300,
+    "counts": {
+      "clauses": 52,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 675,
+      "reused_coefficient_0": 133,
+      "reused_coefficient_1": 133,
+      "reverse_complement_reused_coefficient_-1": 133,
+      "reverse_complement_reused_coefficient_0": 133,
+      "self_complementary_induced_sets": 808
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398260302,
+          3398260518
+        ],
+        "outgoing": [
+          37,
+          53
+        ],
+        "incoming": [
+          37,
+          31
+        ],
+        "h": [
+          222,
+          -198
+        ]
+      },
+      "reused_coefficient_0": {
+        "roots": [
+          3398261550,
+          3398261778
+        ],
+        "outgoing": [
+          19,
+          83
+        ],
+        "incoming": [
+          19,
+          19
+        ],
+        "h": [
+          228,
+          -162
+        ],
+        "p": 19
+      },
+      "reused_coefficient_1": {
+        "roots": [
+          3398261550,
+          3398261778
+        ],
+        "outgoing": [
+          19,
+          83
+        ],
+        "incoming": [
+          19,
+          19
+        ],
+        "h": [
+          228,
+          -162
+        ],
+        "p": 19
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 0,
+    "counts": {
+      "clauses": 1,
+      "induced_root_sets": 1456
+    },
+    "examples": {},
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 30,
+    "counts": {
+      "clauses": 5,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 79,
+      "self_complementary_induced_sets": 79
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398262168,
+          3398262108
+        ],
+        "outgoing": [
+          89,
+          53
+        ],
+        "incoming": [
+          89,
+          17
+        ],
+        "h": [
+          12,
+          24
+        ]
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 120,
+    "counts": {
+      "clauses": 14,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 146,
+      "reused_coefficient_0": 67,
+      "reused_coefficient_1": 67,
+      "reverse_complement_reused_coefficient_-1": 67,
+      "reverse_complement_reused_coefficient_0": 67,
+      "self_complementary_induced_sets": 213
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398262108,
+          3398262168
+        ],
+        "outgoing": [
+          17,
+          89
+        ],
+        "incoming": [
+          17,
+          23
+        ],
+        "h": [
+          54,
+          12
+        ]
+      },
+      "reused_coefficient_0": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      },
+      "reused_coefficient_1": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  },
+  {
+    "mode": "actual",
+    "origins": 14,
+    "Y": 300,
+    "counts": {
+      "clauses": 26,
+      "induced_root_sets": 1456,
+      "no_repeat_sets": 333,
+      "reused_coefficient_0": 87,
+      "reused_coefficient_1": 87,
+      "reverse_complement_reused_coefficient_-1": 87,
+      "reverse_complement_reused_coefficient_0": 87,
+      "self_complementary_induced_sets": 420
+    },
+    "examples": {
+      "different": {
+        "roots": [
+          3398260518,
+          3398260638
+        ],
+        "outgoing": [
+          31,
+          113
+        ],
+        "incoming": [
+          31,
+          19
+        ],
+        "h": [
+          132,
+          -36
+        ]
+      },
+      "reused_coefficient_0": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      },
+      "reused_coefficient_1": {
+        "roots": [
+          3398262108,
+          3398262210
+        ],
+        "outgoing": [
+          17,
+          103
+        ],
+        "incoming": [
+          17,
+          17
+        ],
+        "h": [
+          102,
+          -18
+        ],
+        "p": 17
+      }
+    },
+    "cut": 3397658550,
+    "w": 300007,
+    "cohort": "extra"
+  }
+]

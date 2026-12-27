@@ -1,0 +1,30 @@
+{
+  "dictionary": {
+    "w": 160,
+    "J": 936,
+    "vertices": 80,
+    "edges": 132,
+    "denominator_bits": 107,
+    "precision": 2,
+    "distinct_at_high_precision_edges": 78
+  },
+  "twisted_diamond": {
+    "Q": 1000,
+    "top": 23346237453381830828327306820,
+    "w": 808513851887950,
+    "cut": 23346237453379809543697586940,
+    "labels_plus": [
+      1021,
+      1291
+    ],
+    "labels_minus": [
+      1049,
+      1259
+    ],
+    "physical_displacement": 2310,
+    "plus_integer_gain": 2312,
+    "minus_integer_gain": 2308,
+    "sign_holonomy": 4,
+    "min_label": 1021
+  }
+}

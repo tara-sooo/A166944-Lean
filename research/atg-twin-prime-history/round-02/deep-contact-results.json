@@ -1,0 +1,62 @@
+{
+  "J": 3397658550,
+  "R": 12,
+  "case": 8,
+  "cofactors": [
+    {
+      "cofactor": 82884371,
+      "p": 41,
+      "sigma": -1,
+      "tau": -2
+    },
+    {
+      "cofactor": 190369,
+      "p": 17851,
+      "sigma": -1,
+      "tau": 0
+    }
+  ],
+  "dictionary": {
+    "J": 912,
+    "edges": 133,
+    "largest_local_modulus": 2316349387845090586681,
+    "maximum_signal": 182991601639762156350203,
+    "precision": 2,
+    "vertices": 80,
+    "w": 160
+  },
+  "meeting": 3398259168,
+  "one_mark": true,
+  "rank_over_C": 3,
+  "residue_ranks": {
+    "41": 1,
+    "17851": 2
+  },
+  "routes": [
+    {
+      "distance": 252,
+      "landing": 3398259420,
+      "last": [
+        3398259210,
+        41,
+        3398259168
+      ],
+      "mark": 5477,
+      "moves": 10,
+      "origin": 3398264898
+    },
+    {
+      "distance": 18702,
+      "landing": 3398277870,
+      "last": [
+        3398277018,
+        17851,
+        3398259168
+      ],
+      "mark": 2591,
+      "moves": 36,
+      "origin": 3398280462
+    }
+  ],
+  "w": 300007
+}

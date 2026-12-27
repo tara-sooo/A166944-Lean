@@ -1,0 +1,74 @@
+{
+  "B": 200,
+  "actual_high_mark_edges": 2,
+  "actual_legal_low_edges": 8,
+  "backward_spine_reads": 2,
+  "bands": [
+    [
+      200,
+      600
+    ],
+    [
+      600,
+      1000
+    ],
+    [
+      1000,
+      2000
+    ],
+    [
+      2000,
+      4000
+    ],
+    [
+      4000,
+      7000
+    ],
+    [
+      8000,
+      14000
+    ],
+    [
+      16000,
+      24000
+    ],
+    [
+      28000,
+      40000
+    ]
+  ],
+  "high_labels": [
+    50021,
+    50503
+  ],
+  "labels_low_to_high": [
+    421,
+    631,
+    1471,
+    2521,
+    4201,
+    11131,
+    20161,
+    29611
+  ],
+  "local_prime_classes": 5135,
+  "mode": "finite_integer_control_nonasymptotic_knobs",
+  "relative_vertices": [
+    4620,
+    420,
+    0,
+    -6510,
+    -210,
+    -26670,
+    -1680,
+    -36120,
+    -2730
+  ],
+  "relay_decimal_digits": 21608,
+  "relay_sha256": "1b9c94f46c2fa92eba84c5c8c2eca191fe9b60150e337c4797ab7601c161c243",
+  "trials": 1,
+  "unique_forward_and_backward_divisibilities": 16,
+  "vertices": 9,
+  "wheel": 210,
+  "y": 50000
+}
