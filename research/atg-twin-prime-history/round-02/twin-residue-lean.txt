@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATHistory.TwinResidue.correlation_eq_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.TwinResidue.shifted_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.TwinResidue.congruent_eq_exact_add_alias' depends on axioms: [propext, Quot.sound]
+'ATHistory.TwinResidue.variance_eq_pair_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATHistory.TwinResidue.diagonal_not_shift_two' depends on axioms: [propext, Quot.sound]
+'ATHistory.TwinResidue.exact_zero_is_diagonal' depends on axioms: [propext, Quot.sound]
+'ATHistory.TwinResidue.twin_pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.134s
+user	0m1.295s
+sys	0m0.422s
+Lean exit=0
+170faf6d9df376283c83b2352e95b50288d1da80d43a40101c555e0ead07483d  TwinResidueVariance.lean
