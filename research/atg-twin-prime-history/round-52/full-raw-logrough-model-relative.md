@@ -1,0 +1,94 @@
+# A fixed-log-shift relative signed rough model on the full actual raw profile
+
+R52 companion to power-shift-full-profile-grh-correlation.md. This separates a genuinely tractable two-neighbor logarithmic rough model from the true prime and polynomial-shift relative comparisons. It uses the R51 strict free-product dyad for the positive gate error, but not its squared-profile overlap loss. The signed polynomial part retains the **entire actual source and target profiles**, with exact-count group weights. No arbitrary prime-tag-dependent endpoint weights or resampling is introduced.
+
+## 1. The actual raw graph and rough gate
+
+Use the R51 near-disjoint profile and exact distinct group counts, with bounded separated row coefficients, source z=a g t, target z'=z+kD=b g' t', row rough factors a,b~U, raw shared anchor D, and actual e=(a-b)/(2k)>0 with the integer determinant reconstruction
+
+    h=z/(aD),        h'=(a h+k)/b,
+    n=(2eh+1)/b,     Q=2eh+3,     Q'=2eh'+3 .
+
+Retain coprime row factors; for group-coprime k below the actual row rough cutoff this follows from the real arithmetic, since their common prime would divide k. The true whole-integer Q tag can be used without assuming Q prime: given z,a,Q, the exact ratio e/D=(Q-3)a/(2z) determines its reduced positive numerator and denominator, since genuine e is group-free and gcd(e,D)=1. The target's own Q' has the identical property. This is an exact raw-label fact, not a claim about the nonraw homogeneous replacement.
+
+In the signed rough model here we sum the original raw edges once, over all eligible whole-value rough tags, with their original endpoint coefficients and phases. We do not assign arbitrary new coefficients depending on the other endpoint tag. In particular the operator expression after summing the tags is precisely the literal raw correlation with its actual coupled Q,Q' mask.
+
+Fix w_0=L^A (fixed 0<A<20, or more generally below the actual minimum prime of every ordinary/group/rough slot of both endpoints). Define
+    I_w(Q,Q') = 1_(p does not divide Q Q' for every prime p<=w_0).
+The numbers Q,Q' remain their true reconstructed integers. We compare this logarithmic rough model, not a replacement by a prime indicator. Write V_w=prod_(p<=w_0)(1-1/p). A normalized model that compensates V_w^2 can multiply the eventual estimates by that same fixed normalization.
+
+For the positive approximation error assume the R51 high-h dyad
+    X>=U^3 x^c,    U>=x^c0,
+with fixed margin, the same small special-slot top and low-tail product cutoff, and k<=U x^-c2 for some fixed c2>0. Here X is physical root height z, all parameters polynomial. The signed application below is only to fixed-log-power k, and thus this latter k margin is automatic there. The support carries the genuine source and target ordinary/rough coefficients b_h(t), b_h(t'), not the paired squares used in R51. Group weights are the exact-count physical state measure, with A=prod_g binom(J+ell,ell), G_raw=prod_g V_g^ell/ell!, and raw per-anchor coefficient C_raw/A with C_raw=G_raw^-1. These are the actual list factors. (A fixed retained bounded pattern coefficient may multiply the result.)
+
+## 2. Positive linear profile bound: no overlapping-square penalty
+
+For an absolute upper one may keep each actual source representation t=v r as its own ordinary-slot tuple with its normalized factorial coefficient and the true near-disjoint rough r. Fix r and all low ordinary slots, the source group g<=x^kappa and true anchor D. Leave **all common high source ordinary slots free**, now of a single source tuple (no source paired square). Thus t=C_t W where C_t is the fixed low product times r, and C=(g/D)C_t gives h=CW. The free high prime slots are fixed in number, exceed x^zeta, and are coprime to the row rough factors and to any opposite low pin. Their product height T_W=X/(ag C_t)>=U^2 x^c' for a fixed c'>0 by the same small-parameter choice as R51. The actual free product AP estimate of R50/R51 therefore applies.
+
+To keep the target weight in this *positive error bound*, enumerate its actual low ordinary multiset P' and its actual ell unshared group-prime product G' disjoint from D. Its pin T'=P'G' divides h'. The remaining high ordinary profile has only a fixed number of slots of primes >x^zeta. For a given target remaining integer of polynomial height there are O_zeta(1) possible choices of its high prime occurrences, including repetitions, by the bounded multiplicity of prime factors above x^zeta; the residual rough integer is then determined. Thus the actual linear coefficient b_h(t') is bounded by a fixed factor times the sum of its possible low pins satisfying the necessary residual rough condition. This is a positive upper **with the actual profile retained on the left**, not a change of the signed target sequence; the finite high choices cost no power of log log x. Use the same necessary target residual condition as R51: p not dividing D T' in the actual S_x cannot divide h'. Target group powers need not be individually pinned.
+
+The target support harmonic sums of P' and G' are bounded by H_low G_raw comparable to H_ord G_raw, with pin law C^Omega(d)/d, as in R51 §3. For the single source tuple there is no pair-overlap factor: its full harmonic sum is H_h=H_ord H_r, and fixing a divisor costs C^Omega(d)/d by the labelled factorial law and the rough quotient harmonic upper; the group/anchor sum is at most A with the same source group pin law. The localization M_W(J_W)<<T_W H_high/L is obtained by one free high prime in a fixed-ratio window. The common-divisor loss gcd(C,T') in the actual AP modulus b T'/gcd(C,T') is treated by the exact gcd identity and the two harmonic pin laws of R51 §4. All such shared pin primes are >=L^20; gcd(C,T')|k on every actual row. Hence their sum over u|k costs 1+o(1). The proof here has no paired ordinary mismatch sum and no Hlog overlap inflation.
+
+At small primes away from the exceptional data, the two true neighboring roots in W are the ones of R51, distinct from each other and from the target residual h'=0 root. At primes dividing the actual C,T',D, a,b the reciprocal omission cost is 1+o(1) (these prime divisors all exceed L^20 or the row rough cutoff). Other omitted primes are among 6 e k (a+2b)(2a+b); their singular Euler costs will be averaged below. At a p<=w_0 outside 6k, the two Q,Q' roots may disappear (e nonunit, or zero residue on the W units), but there are at most two allowed pin roots; they are never counted twice as independent restrictions. In addition, if the error is being bounded on the smaller true-n-prime support (or small-power n-rough support), we may impose the further genuine n root -1/(2eC) at a sufficiently small fixed-power sieve cutoff. It is distinct from both Q roots and the h' root at good primes; its possible collisions are among the same fixed exceptional data (or primes dividing 2ab). This gives one positive L^-1 density in that error upper. It will NOT be used to assert a signed correlation with a true n restriction.
+
+## 3. Full two-neighbor rough polynomial and relative omission bound
+
+Treat primes dividing 6k in the logrough gate exactly; their product divides 6 rad(k). They can be included as an additional exact periodic mask when |k| is a log power (or as the fixed-shift e-residue conditions of the power-shift note). For the other primes <=w_0 define X_p=1_(p divides Q Q'), so X_p is a literal 0/1 hit even if both values are divisible.
+
+As in the earlier R44 logrough gate, partition primes into geometrically shrinking logarithmic blocks, with log w_j=2^-j log w_0, and a fixed bottom block. Each block reciprocal mass is bounded by an absolute constant. Use even Bonferroni degree 2K_j, K_j=K+j, and its consecutive lower odd polynomial. Write U_j,L_j for the two polynomials in the X_p, G_j=U_j-L_j for their nonnegative gap and I_j for the exact block indicator. Then the single upper and lower polynomials
+
+    P^+=prod_j U_j,
+    P^-=prod_j U_j - sum_j G_j prod_(i!=j)U_i
+
+bracket the exact gate on the remaining primes. Their positive errors are bounded pointwise by
+
+    sum_(nonempty S) |S| prod_(j in S)G_j prod_(j notin S) I_j.  (1)
+
+Every term pins at most r_j=2K_j+1 distinct primes in its selected block, hence has integer pin modulus <=L^{C_K}; expand X_p as 1_(p|Q)+1_(p|Q')-1_(p|Q,Q'). Consequently the signed polynomials themselves are finite sums of log-power many simultaneous Q,Q' divisor pin terms with total absolute coefficient mass a fixed log power. Indeed sum_j r_j=O_K((log log w_0)^2) aside the fixed bottom block, while sum_j r_j log w_j=O_K(log w_0). The shared-prime term is the same actual common divisor, not a new independent pin.
+
+We bound (1) on the actual raw graph. For a selected block pin d, use the actual free-product AP at b T'/gcd(C,T') times d, with at most two possible W roots per pin prime. All d primes are below the actual source/target slot minima, so disjoint from b,T',C,a,D; if a pin is incompatible it has zero contribution. The independent AP upper sieve for the remaining conditions uses:
+- target residual h'=0 roots at p in its actual S_x;
+- both Q,Q' roots at primes <=w_0 in UNselected blocks;
+- if requested for the positive error only, the additional n prime/rough root to its small fixed-power level.
+
+Use a sufficiently small upper sieve cutoff and level, containing S_x, and omit the exceptional primes described in §2 and the selected pin primes from the residual sieve. Everything is tested on unit W residues. At good unselected primes the local effect of the target residual root is V_S, and of the two Q roots V_w^2 (the ratios of the at-most-three root factors to their separated products differ by a convergent O(p^-2) product). The possible extra n root gives L^-1. Dropping one selected block costs a bounded factor by its harmonic mass. Dropping residual/exact exclusion at a selected pin prime costs at most 1+C/p, and imposing that hit costs at most 2/(p-1). Thus the pin's upper factor is at most prod_(p|d) C/p, with a uniform fixed C. At exceptional primes dividing e k (a+2b)(2a+b) pay a factor R of that product, where R(v)=prod_(p|v)(1+C/p) with a fixed sufficiently large C. This produces a positive upper of the same form as R51 (1), with extra V_w^2 and the indicated pin/block factors. The AP/sieve error is still power-small after the sum over all actual fixed parts, b, target pins, and at most L^{C_K} gate terms. This is the same free-product height margin as R51; choosing K fixed after the desired relative tolerance does not enlarge any polynomial exponent. One can also impose actual fixed-log-power class restrictions in the gate; in bounding the error it suffices to drop them with a fixed class-dependent loss.
+
+## 4. Averaging the remaining singular factors, without a loglog loss
+
+We keep the actual e-integrality relation in this positive upper: b=a-2k e with e positive in a containing interval of length O(U/|k|), b~U Rrough. We may enlarge e to all such positive integers, or optionally retain a small-fixed-power rough e. For each fixed a,k in this range,
+
+    sum_eligible b R(e)R(a+2b)R(2a+b)/phi(b)
+        << R_1(k) / (|k| L^(1+epsilon_e)),                  (2)
+
+where epsilon_e=0 or 1 depending on whether the extra e rough condition is imposed, and R_1 is some fixed singular Euler factor of k. The count can be bounded on the actual linear e progression as follows.
+
+Expand each R(v)=sum_(d|v, squarefree) prod_(p|d) C/p. Its divisor tail d>x^delta is uniformly power-small for any fixed small delta>0: multiply by d^(1/2), use prod_(p|v)(1+C/sqrt p)=x^o(1) for any polynomial-height v. Truncate all three divisor variables at that tiny exponent. Their pin forms in e are
+    e,    3a-4ke,    3a-2ke.
+For p not dividing 6ka, the three roots are distinct. For p|k but p not dividing 6a, the last two are nonzero constants; an e pin still gives one class. Since a is Rrough and the pins are in a smaller positive-power range, all their prime factors other than 2,3 are coprime to a. Thus any compatible pin tuple specifies at most one class modulo its lcm (up to a fixed small-prime constant). On that actual progression upper sieve the linear b form and, if requested, the e form; these two roots are distinct at good primes. Omit primes dividing the lcm, 2k, and the fixed small exception set; their singular product is bounded by R_1(k)R_1(lcm), and the level and truncated pins can be made below the free interval margin U/|k|. The resulting count is O(U R_1(k) R_1(lcm)/( |k| lcm L^(1+epsilon_e))) with negligible power error. Since b is Rrough, 1/phi(b)<<1/U. Sum the divisor coefficients: the lcm denominator at each nonconstant prime gives an absolutely convergent 1+O(1/p^2) Euler factor (also when allowing incompatible overlaps for an upper). This proves (2); no pointwise Hlog sup is charged. The fixed factor R(k) from the W sieve can be absorbed into R_1(k). Its harmonic average sum_(k~K) R_1(k)/|k| is bounded by a fixed constant, by the same elementary squarefree divisor expansion. This is the appropriate common-k natural local factor, rather than a hidden growing loss.
+
+We can now sum the positive main estimates of §3. The source local H_h/L and target H_low V_S~H_h/L (since V_S~H_r/L), the actual a rough reciprocal 1/L, (2)'s b/e reciprocal, and the group/anchor normalization cancellation give, **for each fixed k**, natural upper scale
+
+    M(k)= X H_h^2 V_w^2 /
+                  (|k| L^(4+epsilon_e+epsilon_n)),          (3)
+
+where epsilon_n=1 only if true n prime or small-power n roughness was explicitly retained in the positive error count. The factor R_1(k) is external to M(k). Specifically, summing the source group/anchor reciprocal mass A and the target G_raw cancels the raw C_raw/A exactly once. The source and target low/profile harmonic sums are genuine; the common pin divisor average is 1+o(1) as in §2. We do not insert a second e/n density already paid in a Cauchy normalization.
+
+Within each selected block, the sum of the r_j pin reciprocals is <=C_2^r_j/r_j! from the bounded block harmonic mass. Include its bounded omitted-block factor in C_2. Hence summing (1) costs at most exp(sum_j b_j) sum_j b_j, b_j=C_3^r_j/r_j!. This tends to zero as the fixed K tends to infinity, uniformly in the number of blocks. We obtain, for every fixed eta>0 after choosing K,
+
+    sum_actual raw positive linear envelope |P^+-I_w|
+      (and similarly |P^--I_w|)
+             << eta R_1(k) M(k) + negligible power error.    (4)
+
+The sum includes the exact periodic exclusions at primes dividing 6k in both the polynomial and ideal gate. The omitted very-large source group g tail is negligible by the same Rankin argument as R50/R51: for log-shift k this super-log saving is immediately relative; for polynomial k retain the actual 1/|k| b-progression density in the separate positive tail upper (otherwise do not claim the uniform power-k relative tail). In the present signed application k is a fixed log power, so this caveat is immaterial. The source profile and opposite profile in (4) are the actual original positive LINEAR coefficients, not a substitute proxy; only the allowed one-sided upper was relaxed. This is why (4) has no paired-square Hlog inflation.
+
+## 5. Signed full-profile consequence in the fixed-log-k range
+
+For |k|<=L^C and the original smooth e,n windows, apply power-shift-full-profile-grh-correlation.md (5),(6) in its fixed-log-shift subcase, including the exact-count q_gbl=0 extension. Each polynomial term is a finite log-power Q,Q' pin on the literal raw determinant; impose the true e-integrality and its finite residue via the shifted-target unit-character average in that note §6. The remaining w residue gauge, actual source/target profile and smooth windows have the source's verified full shifted-correlation comparison. The original centered alpha (or the fixed centered B and separately aggregate centered density part of R49) satisfies its required discrepancy by the actual fixed-rough GRH estimates. This is NOT a factorwise cofactor centering after conditioning on a secretly changed endpoint profile.
+
+The signed polynomial correlation is O(X L^-D) in the counting normalization, for every fixed D after the polynomial coefficients/cutoffs are fixed. To relate the unlifted theorem to the fixed physical dyad, strip each true shared D_R and average its reciprocal-labelled mass, with the additional smooth factor Psi(D_R w/X); on overlapping actual w support its derivative and norm bounds are uniform. The exact-count shared-overlap correction was verified in the power-shift note. Do not insert any polynomial number of shift classes here; even after summing the fixed-log-power k range all costs are fixed log powers.
+
+Combining with (4) gives a signed relative rough-model estimate with arbitrary prescribed fixed relative accuracy, against the natural unmasked or rough-gated scale (3) with epsilon_e=epsilon_n=0 in the signed raw expansion. The normalized logrough model multiplies (3),(4) by its own normalization as appropriate. Indeed H_h is at worst a fixed log power, V_w is logarithmic in L, and |k| is a fixed log power, so choose D after all these costs. The harmonic average of R_1(k) controls a whole fixed-log-power dyad. This is the precise small-relative signed result with the entire actual unlifted profiles and the two literal raw rough neighboring values.
+
+If an original linear Type II sum retains true prime n in beta, it may first use the actual Cauchy outer n support, then a legal PSD enlargement of the inner n support to its smooth interval, just as in R44/R42. In that version the above signed comparison belongs to the enlarged inner model; it does not erase the true outer prime. If the inner signed raw expression itself insists on true n prime, (4) is still a positive gate-error bound with epsilon_n=1 but the signed polynomial evaluation has not estimated that prime filter. Similarly e/n positive-power roughness in the signed inner needs its own approximation/argument; the positive extra densities in (3) cannot be taken after the signed theorem as if already proved there. Fixed-log-power e/n residue or rough-polynomial masks may be handled with appropriately verified finite pins.
+
+The whole-tag raw matching was used only for its exact numerical interpretation and the same positive support count. Replacing the two true neighbor primes by logrough masks has eliminated that specific arithmetic obstacle for the fixed-log-shift signed model, but does not give a true-prime comparison. At polynomial k the theorem of the companion R52 note remains absolute, so (4) by itself cannot convert O(X L^-D) into the required o(M(k)) containing 1/|k|. The surviving true-prime or parity-sensitive relative comparison and the polynomial k aggregation are distinct explicit limitations. No result here gives twin-prime infinitude.
