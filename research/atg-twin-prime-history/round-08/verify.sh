@@ -18,7 +18,7 @@ for mod in Colours Fibre Wedges Four
 do
     build ../round-07 "$mod"
 done
-for mod in TrialSix ScaleOne Nested Cancellation ScaleShift TwoColumns
+for mod in TrialSix ScaleOne Nested Cancellation ScaleShift TwoColumns GridTwo MatchedSums
 do
     build . "$mod"
 done
@@ -27,4 +27,6 @@ g++ -std=c++17 -Wall -Wextra -Werror -O3 census.cpp -o "$out/census"
 cmp census.txt "$out/census.txt"
 python3 -B check_tensor.py > "$out/replay.json"
 cmp replay.json "$out/replay.json"
+python3 -B check_grid.py > "$out/grid.json"
+cmp grid.json "$out/grid.json"
 echo 'Round 08 finite checks passed.'

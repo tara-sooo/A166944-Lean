@@ -37,7 +37,7 @@ It checks primality by division, recursively constructs the history polynomials,
 
 On the six rows of §1 the shifted binary monomial matrix has rank 6. Replace two rows by two of label $1321/1303$ from the same family, using $25a^2u-2$ for $a=1033,1051$ and $u=1303,1321$. The shifted rank drops to 5 while the raw rank stays 6. The code compares greedy Newton orders with every determinantal divisor and least-valuation rational pivots at 2 and 3.
 
-For the four outside legs grouped together, use columns indexed by $0\le i,j\le 2D$ with entries $(b+2)^{2D-i}(c+2)^i(p+2)^{2D-j}(q+2)^j$ on disjoint rows with different labels, $D=5$. This removes duplicate monomials. The first example gives six rows and rank 6, with orders $(0,1,3,3,4,4)$ at 2 and $(0,1,1,2,6,7)$ at 3. The repeated-label test gives 18 rows and rank 10. This second test uses a restricted set of edges. The [output](replay.json) includes these computations and 1,969 spacing tests on small sets of integers.
+For the four outside legs grouped together, use columns indexed by $0\le i,j\le 2D$ with entries $(b+2)^{2D-i}(c+2)^i(p+2)^{2D-j}(q+2)^j$ on disjoint rows with different labels, $D=5$. This removes duplicate monomials. The first example gives six rows and rank 6, with orders $(0,1,3,3,4,4)$ at 2 and $(0,1,1,2,6,7)$ at 3. The repeated-label test gives 18 rows and rank 10. This second test uses a restricted set of edges. The [output](replay.json) includes these computations and 1,969 spacing tests on small sets of integers. The [grid calculation](grid-price.md#5-why-the-auxiliary-factor-matters-at-2) and [triangular test](forbidden-pairs.md#5-first-scale) use [check_grid.py](check_grid.py) and [grid.json](grid.json).
 
 ## 4. Reproduction and scope
 
@@ -45,4 +45,4 @@ From this directory with the repository's Lean 4.33.1 on PATH, Python 3.10+ and 
 
     sh verify.sh
 
-The script builds the small dependencies and the six local Lean modules with warnings as errors in a fresh directory. It runs both computations and compares their output byte for byte. The Lean modules use only core imports and earlier rounds. The asymptotic arguments, the general matrix calculation, the search minimum, and the twelve-root example are outside these kernel checks. No proof of twin-prime infinitude is claimed.
+The script builds the small dependencies and the eight local Lean modules with warnings as errors in a fresh directory. It runs all three computations and compares their output byte for byte. The Lean modules use only core imports and earlier rounds. The asymptotic arguments, the general matrix calculation, the search minimum, and the twelve-root example are outside these kernel checks. No proof of twin-prime infinitude is claimed.
