@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.PivotSlots.positivePart_lip' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.mag_triangle' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.perturb' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.leftRay' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.rightRay' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.oppositeRays' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.totalPerturb' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.idealLeft' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.idealRight' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.idealOpposite' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.idealSeparation' depends on axioms: [propext, Quot.sound]
+'ATG.PivotSlots.separated' depends on axioms: [propext, Quot.sound]
+
+real	0m5.522s
+user	0m5.817s
+sys	0m0.672s
+exit=0

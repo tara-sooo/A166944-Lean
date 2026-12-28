@@ -1,0 +1,57 @@
+{
+  "Q": 6,
+  "actual_triples": 20,
+  "axis_sizes": [
+    8,
+    7
+  ],
+  "cells": 19,
+  "degree_pairs": [
+    {
+      "D": [
+        7,
+        6
+      ],
+      "axis_word_checks": 3078,
+      "full_support_types": 21,
+      "horizontal_orders": 123,
+      "least_positive_gap_exponent_in_Q": 2,
+      "nonuniform_types": 1559,
+      "raw_norm_strictly_larger": true,
+      "strict_positive_gap_types": 1503,
+      "types": 1560,
+      "vertical_orders": 85
+    },
+    {
+      "D": [
+        14,
+        14
+      ],
+      "axis_word_checks": 3078,
+      "full_support_types": 21,
+      "horizontal_orders": 123,
+      "least_positive_gap_exponent_in_Q": 2,
+      "nonuniform_types": 1559,
+      "raw_norm_strictly_larger": true,
+      "strict_positive_gap_types": 1503,
+      "types": 1560,
+      "vertical_orders": 85
+    },
+    {
+      "D": [
+        9,
+        8
+      ],
+      "axis_word_checks": 3078,
+      "full_support_types": 21,
+      "horizontal_orders": 123,
+      "least_positive_gap_exponent_in_Q": 2,
+      "nonuniform_types": 1559,
+      "raw_norm_strictly_larger": true,
+      "strict_positive_gap_types": 1503,
+      "types": 1560,
+      "vertical_orders": 85
+    }
+  ],
+  "roots_from_R09": 6
+}

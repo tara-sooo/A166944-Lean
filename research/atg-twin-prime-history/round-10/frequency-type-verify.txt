@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.FrequencyType.same_direction_isolate' depends on axioms: [propext, Quot.sound]
+'ATG.FrequencyType.later_is_min' depends on axioms: [propext]
+'ATG.FrequencyType.min_exponent_bound' depends on axioms: [propext, Quot.sound]
+'ATG.FrequencyType.sorted_exponent_eq' depends on axioms: [propext, Quot.sound]
+'ATG.FrequencyType.sorted_exponent_bound' depends on axioms: [propext, Quot.sound]
+'ATG.FrequencyType.denominator_residual_nonpositive' depends on axioms: [propext, Quot.sound]
+Frequency type finite checks passed.
