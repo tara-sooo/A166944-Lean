@@ -1,0 +1,15 @@
+Source SHA256: 586ef21a0eea3edab9125659326c6174cb37ec7ba13ec74b9c5cedb8bd55b167
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Options: -DwarningAsError=true -E hasSorry
+'ATG.FiniteFactorCountGate.list_prod_ge_power' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.congruent_count_ge' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.count_one_of_bound' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.power_forces_one_factor' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.long_list_has_small_factor' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.false_count_gate_factor_in_band' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.singleton_factor_value' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.all_factor_residues_prod' depends on axioms: [propext]
+'ATG.FiniteFactorCountGate.cyclic_forcing_via_count' depends on axioms: [propext, Quot.sound]
+'ATG.FiniteFactorCountGate.narrow_band_selector_value' depends on axioms: [propext]
+'ATG.FiniteFactorCountGate.narrow_band_selector_composite' depends on axioms: [propext]
+Exit code: 0
