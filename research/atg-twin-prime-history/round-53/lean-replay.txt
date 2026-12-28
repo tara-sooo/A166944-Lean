@@ -1,0 +1,30 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.Envelope.history_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.genuine_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.envelope_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.same_fibre_max' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.prime_at_max_is_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.two_prime_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TrialSix.sound' depends on axioms: [propext, Quot.sound]
+'ATG.TrialSix.no_small' depends on axioms: [propext, Quot.sound]
+'ATG.TrialSix.prime' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.certified' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.composite' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.children' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.found' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.absent' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.covered' does not depend on any axioms
+'ATG.PrimeGraph.checked' depends on axioms: [propext]
+'ATG.PrimeGraph.graph' depends on axioms: [propext, Quot.sound]
+'ATG.Boundary.onlyMajor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary.graft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Boundary.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Frontier.original' does not depend on any axioms
+'ATG.Frontier.capacity' depends on axioms: [propext, Quot.sound]
+'ATG.Frontier.degree' depends on axioms: [propext, Quot.sound]
+'ATG.Frontier.noRepeat' depends on axioms: [propext, Quot.sound]
+'ATG.Frontier.direct' depends on axioms: [propext, Quot.sound]
+'ATG.Frontier.directDegree' depends on axioms: [propext, Quot.sound]
+Python 3.12.16
+Round 53 finite checks passed.
