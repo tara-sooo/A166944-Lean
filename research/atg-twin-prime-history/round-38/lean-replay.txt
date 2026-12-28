@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.HolonomyPrimitiveKernel.chain_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.chain_den_product' depends on axioms: [propext]
+'ATG.HolonomyPrimitiveKernel.chain_num_product' depends on axioms: [propext]
+'ATG.HolonomyPrimitiveKernel.closed_chain_holonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.nonzero_closed_chain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.scaled_map_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.scaled_map_abs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.scaled_primitive_length' depends on axioms: [propext, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.tensor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.tensor_abs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.tensor_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.primitive_product_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.primitive_product_signed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.primitive_product_absolute_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.triangle_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.nonzero_holonomy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.shared_denominator_cross_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.dvd_nonzero_natAbs_ge' depends on axioms: [propext, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.shared_denominator_nonzero_cross_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.HolonomyPrimitiveKernel.cylinder_cross_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.cylinder_short_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.cylinder_coprime_cross_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.scaled_primitive_mass' depends on axioms: [propext, Quot.sound]
+'ATG.HolonomyPrimitiveKernel.scaled_primitive_absolute_mass' depends on axioms: [propext, Quot.sound]
+
+CLI exit 0. All 24 #print axioms results use only subsets of [propext, Classical.choice, Quot.sound].
