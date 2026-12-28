@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.HighTagFourCycleKernel.closed_word_linear_coefficients' depends on axioms: [propext, Quot.sound]
+'ATG.HighTagFourCycleKernel.closed_word_constant_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HighTagFourCycleKernel.closed_word_polynomial_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.HighTagFourCycleKernel.closed_word_same_holonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.HighTagFourCycleKernel.nondegenerate_no_fixed_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.HighTagFourCycleKernel.nondegenerate_root_product_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.HighTagFourCycleKernel.repeated_forward_root' depends on axioms: [propext, Quot.sound]
+'ATG.HighTagFourCycleKernel.repeated_reverse_root' depends on axioms: [propext, Quot.sound]
+'ATG.HighTagFourCycleKernel.affine_root_pair_step' depends on axioms: [propext, Quot.sound]
