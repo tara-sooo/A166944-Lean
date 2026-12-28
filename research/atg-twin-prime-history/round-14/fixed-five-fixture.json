@@ -1,0 +1,137 @@
+[
+  {
+    "n": 5,
+    "twin": true,
+    "v5_product_j0_through_j6": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "soft_weight_j3_lambda1": "1/390625",
+    "passes_every_depth": false
+  },
+  {
+    "n": 11,
+    "twin": true,
+    "v5_product_j0_through_j6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "soft_weight_j3_lambda1": "1",
+    "passes_every_depth": true
+  },
+  {
+    "n": 17,
+    "twin": true,
+    "v5_product_j0_through_j6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "soft_weight_j3_lambda1": "1",
+    "passes_every_depth": true
+  },
+  {
+    "n": 23,
+    "twin": false,
+    "v5_product_j0_through_j6": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "soft_weight_j3_lambda1": "1/152587890625",
+    "passes_every_depth": false
+  },
+  {
+    "n": 29,
+    "twin": true,
+    "v5_product_j0_through_j6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "soft_weight_j3_lambda1": "1",
+    "passes_every_depth": true
+  },
+  {
+    "n": 47,
+    "twin": false,
+    "v5_product_j0_through_j6": [
+      0,
+      2,
+      6,
+      14,
+      30,
+      62,
+      126
+    ],
+    "soft_weight_j3_lambda1": "1/6103515625",
+    "passes_every_depth": false
+  },
+  {
+    "n": 83,
+    "twin": false,
+    "v5_product_j0_through_j6": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "soft_weight_j3_lambda1": "1/390625",
+    "passes_every_depth": false
+  },
+  {
+    "n": 167,
+    "twin": false,
+    "v5_product_j0_through_j6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "soft_weight_j3_lambda1": "1",
+    "passes_every_depth": true
+  },
+  {
+    "n": 221,
+    "twin": false,
+    "v5_product_j0_through_j6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "soft_weight_j3_lambda1": "1",
+    "passes_every_depth": true
+  }
+]
