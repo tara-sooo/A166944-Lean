@@ -1,0 +1,26 @@
+Source SHA256: 870c406c4aa59135386d79e007db56635bc453adcfdb364e442e482590c968f6
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Options: -DwarningAsError=true -E hasSorry
+'ATG.ActualDeterminantColumnKernel.common_column_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.derive_h_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.derive_m_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.column_dvd_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.column_mask_dvd_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.common_column_bezout_n_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.compatible_e_mod_n_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.e_m_affine_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.e_mask_affine_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.both_rows_from_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.determinant_em' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.determinant_emmprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.determinant_m_mprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.raw_determinant_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.ActualDeterminantColumnKernel.edge_literal_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.raw_literals_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.nonraw_literals_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ActualDeterminantColumnKernel.constant_external_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit code: 0
