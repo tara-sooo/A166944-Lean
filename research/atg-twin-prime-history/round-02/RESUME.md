@@ -2,7 +2,12 @@
 
 Target: prove arbitrarily high x for which x−1 and x+1 are prime, in the arithmetic history model. This round does **not** prove it. See [scale and stopping conventions](../../twin-prime-sparse-gate-transfer/setup.md) and the [round index](README.md). On a good cut, X is comparable to w², L=log X, H=log log X, and at most O(w/L³) physical boundary stops are paid. The base branch's abstract Lean certificate is not the required all-scales inequality.
 
-### Current checkpoint · The exact observable on one real starting prime
+### Current checkpoint · From one actual root to a full-trace prime partner
+
+* [Round 12 and reproduction](../round-12/README.md): the primitive numerator R(p) of the same physical row decides exact agreement. A large cohort on certified scales has many distinct high-denominator partners in this actual fibre; all those prime partners occur at the very same start. This does not imply many new terminal colours.
+* [A single three-site, 2-adic price](../round-12/fixed-place-content-pressure.md) detects even arbitrarily sparse infinitude by unbounded P/log log B. Its finite-colour benchmark and the integer equality test are explicit, but the fixed adelic comparison alone gives no lower estimate exceeding every such benchmark. [Last-trace near misses](../round-12/physical-pivot-recovery.md) pass arbitrarily prescribed polylogarithmic moduli in the stated range.
+ 
+### Previous checkpoint · The exact observable on one real starting prime
 
 * [Round 11 and reproduction](../round-11/README.md): the gcd of the true neighbour and its history envelope is the exact upper-supported part. The [capped mean](../round-11/one-root-content.md) has degree R in log B under R finite colours, at least degree 102 on current certificates, and exceeds every fixed log power if and only if the palette is infinite. The mean of its logarithm equals the true upper-twin logarithmically weighted reciprocal sum in the limit; divergence has **not** been shown.
 * [Actual false pivot pairs](../round-11/ONE_RESIDUAL_TRACE_PIVOT_MASS.md) meet all other conditions at any interior separation and miss just the final residual trace by a tiny, nonzero signed amount at almost full physical counting exponent. The [joint branch comparison](../round-11/real-pivot-geometric-surplus.md) genuinely reads pairs from the same root, and a positive finite weighted example replays; there is no population-scale strict excess.

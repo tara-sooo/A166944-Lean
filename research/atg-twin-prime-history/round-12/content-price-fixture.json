@@ -1,0 +1,55 @@
+{
+  "physical_window": [
+    257,
+    512
+  ],
+  "starts": [
+    263,
+    293,
+    353,
+    383,
+    443,
+    503
+  ],
+  "E": [
+    1,
+    1,
+    1,
+    7,
+    1,
+    1
+  ],
+  "Y_8": [
+    {
+      "tag": 1,
+      "roots": 5,
+      "dyadic_exponent": 9,
+      "exp_price_term": "sqrt(5/512)"
+    },
+    {
+      "tag": 7,
+      "roots": 1,
+      "dyadic_exponent": 6,
+      "exp_price_term": "sqrt(1/64)"
+    }
+  ],
+  "Y_3": [
+    {
+      "tag": 1,
+      "roots": 5,
+      "dyadic_exponent": 9,
+      "exp_price_term": "sqrt(5/512)"
+    },
+    {
+      "tag": 3,
+      "roots": 1,
+      "dyadic_exponent": 7,
+      "exp_price_term": "sqrt(1/128)"
+    }
+  ],
+  "relative_pairs_checked": 30,
+  "matching_pairs_by_fixture": [
+    0,
+    15
+  ]
+}

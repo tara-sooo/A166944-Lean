@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.RelativeContent.gcd_cross_left' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.gcd_cross_right' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.gcd_cross_product' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.full_content_iff_dvd' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.cross_divisible_iff' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.residual_dvd' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.residual_one_iff' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.residual_eq_iff' depends on axioms: [propext, Quot.sound]
+'ATG.RelativeContent.common_factor_iff' depends on axioms: [propext, Quot.sound]
+
+real	0m1.172s
+user	0m0.910s
+sys	0m0.391s
+exit=0
