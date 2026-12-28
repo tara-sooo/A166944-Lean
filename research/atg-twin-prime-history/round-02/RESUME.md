@@ -2,7 +2,12 @@
 
 Target: prove arbitrarily high x for which x−1 and x+1 are prime, in the arithmetic history model. This round does **not** prove it. See [scale and stopping conventions](../../twin-prime-sparse-gate-transfer/setup.md) and the [round index](README.md). On a good cut, X is comparable to w², L=log X, H=log log X, and at most O(w/L³) physical boundary stops are paid. The base branch's abstract Lean certificate is not the required all-scales inequality.
 
-### Current checkpoint · From one actual root to a full-trace prime partner
+### Current checkpoint · One fixed small-place rule, no primality label at either input
+
+* [Round 13 and reproduction](../round-13/README.md): on all integers in the dyadic window with n=5 modulo 6, a nonnegative correlation of **the same completely multiplicative function** at n and n+2 differs from the true twin count by O(B/((log B)² log log B)). Its prime rule uses only a fixed small congruence wheel at each scale, not a list of twin primes. The [Cramér-model main term and missing one-sided transfer](../round-13/positive-two-point-transfer.md) concern exactly this rule. They do not prove a lower bound for the true correlation beyond its composite background.
+* On the [real recursive history](../round-13/two-generation-archimedean-readout.md), the ratio of the products of its lower and upper ends attains its calibrated maximum exactly on true twins. [Lean](../round-13/TwoEndCalibration.lean) checks the exact arithmetic, not the distribution theorem.
+
+### Previous checkpoint · From one actual root to a full-trace prime partner
 
 * [Round 12 and reproduction](../round-12/README.md): the primitive numerator R(p) of the same physical row decides exact agreement. A large cohort on certified scales has many distinct high-denominator partners in this actual fibre; all those prime partners occur at the very same start. This does not imply many new terminal colours.
 * [A single three-site, 2-adic price](../round-12/fixed-place-content-pressure.md) detects even arbitrarily sparse infinitude by unbounded P/log log B. Its finite-colour benchmark and the integer equality test are explicit, but the fixed adelic comparison alone gives no lower estimate exceeding every such benchmark. [Last-trace near misses](../round-12/physical-pivot-recovery.md) pass arbitrarily prescribed polylogarithmic moduli in the stated range.

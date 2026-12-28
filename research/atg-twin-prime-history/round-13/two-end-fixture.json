@@ -1,0 +1,128 @@
+[
+  {
+    "p": 11,
+    "children": [
+      13
+    ],
+    "lower": [
+      11
+    ],
+    "upper_product": 13,
+    "E": 13,
+    "R": 1,
+    "W": "1",
+    "Gamma_neighbour": 143,
+    "accepted_at_cutoff": {
+      "5": 1,
+      "7": 1,
+      "11": 0
+    }
+  },
+  {
+    "p": 23,
+    "children": [
+      5,
+      5
+    ],
+    "lower": [
+      5,
+      5
+    ],
+    "upper_product": 49,
+    "E": 1,
+    "R": 25,
+    "W": "625/1127",
+    "Gamma_neighbour": 1225,
+    "accepted_at_cutoff": {
+      "5": 0,
+      "7": 0,
+      "11": 0
+    }
+  },
+  {
+    "p": 47,
+    "children": [
+      7,
+      7
+    ],
+    "lower": [
+      5,
+      5
+    ],
+    "upper_product": 49,
+    "E": 49,
+    "R": 1,
+    "W": "25/47",
+    "Gamma_neighbour": 1225,
+    "accepted_at_cutoff": {
+      "5": 0,
+      "7": 0,
+      "11": 0
+    }
+  },
+  {
+    "p": 89,
+    "children": [
+      7,
+      13
+    ],
+    "lower": [
+      5,
+      11
+    ],
+    "upper_product": 91,
+    "E": 91,
+    "R": 1,
+    "W": "55/89",
+    "Gamma_neighbour": 5005,
+    "accepted_at_cutoff": {
+      "5": 0,
+      "7": 0,
+      "11": 0
+    }
+  },
+  {
+    "p": 257,
+    "children": [
+      7,
+      37
+    ],
+    "lower": [
+      5,
+      5,
+      5
+    ],
+    "upper_product": 343,
+    "E": 7,
+    "R": 37,
+    "W": "4625/12593",
+    "Gamma_neighbour": 45325,
+    "accepted_at_cutoff": {
+      "5": 0,
+      "7": 0,
+      "11": 0
+    }
+  },
+  {
+    "p": 263,
+    "children": [
+      5,
+      53
+    ],
+    "lower": [
+      5,
+      5,
+      11
+    ],
+    "upper_product": 637,
+    "E": 1,
+    "R": 265,
+    "W": "72875/167531",
+    "Gamma_neighbour": 102025,
+    "accepted_at_cutoff": {
+      "5": 0,
+      "7": 0,
+      "11": 0
+    }
+  }
+]
