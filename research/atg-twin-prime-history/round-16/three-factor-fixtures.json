@@ -1,0 +1,50 @@
+{
+  "known_pairs": 102,
+  "swaps_with_three_prime_factors": [
+    {
+      "lower_factors_index": [
+        5,
+        11,
+        11
+      ],
+      "n": 845,
+      "F(n)": 847
+    },
+    {
+      "lower_factors_index": [
+        29,
+        59,
+        59
+      ],
+      "n": 107909,
+      "F(n)": 107911
+    },
+    {
+      "lower_factors_index": [
+        107,
+        179,
+        269
+      ],
+      "n": 5248457,
+      "F(n)": 5248459
+    },
+    {
+      "lower_factors_index": [
+        659,
+        1319,
+        1319
+      ],
+      "n": 1149982019,
+      "F(n)": 1149982021
+    },
+    {
+      "lower_factors_index": [
+        809,
+        1619,
+        1619
+      ],
+      "n": 2125761569,
+      "F(n)": 2125761571
+    }
+  ]
+}
