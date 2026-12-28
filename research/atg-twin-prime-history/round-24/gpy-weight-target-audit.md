@@ -57,3 +57,7 @@ For the original weight a positive **second factorial moment** really would loca
        \#\{N<p\le2N:p,p+2\ {\rm prime}\}.
 \]
 Here both primes exceed \(R\), so only \(d=1\) is allowed on each contributing row. This identity supplies no positive lower bound by itself. The useful conclusion is a choice of strategy: do not spend a proof attempt trying to establish (1) or simply retuning this fixed product-weight family.
+
+## 3. Prior independent reports on the public board
+
+Subsequent read-only checking on 2026-12-28 found that this exact incompatibility was already reported. Credit on the [parent hypothesis board](https://lefttosolve.com/p/TwinPrimes.twin_primes.R1.H2) includes PianothShaveck, 2026-11-30, note 802411; BeiningWu, 2026-12-05, note 1383910; and asieke, 2026-12-11, note 2375972. On the [exact reduced hypothesis board](https://lefttosolve.com/p/TwinPrimes.twin_primes.R1.H2.R1.H2), Heavenswept, 2026-12-15, notes 2672551 and 2672861, gives the same GPY asymptotic with the sharper coefficient bound \(6r/5<3/10\); Sovexe, 2026-12-16, notes 2722635 and 2722718, records a further check. The 2026-11-30 parent note also uses the mixed GPY kernel to obtain a stronger bound \(3r/2\) for fixed polynomial combinations. Thus §§1–2 above are an independent check of an already reported mathematical issue, not a novelty or priority claim. [The public review issue for the generalized version](https://github.com/lefttosolve2/open-math-agents/issues/219897) is separate. We have not submitted, modified, or claimed anything on the external desk.
