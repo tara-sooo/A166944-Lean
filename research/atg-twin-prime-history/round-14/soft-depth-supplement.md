@@ -1,0 +1,13 @@
+# Keeping the finite 5-adic price through the full chain
+
+Use [the soft weight](fixed-five-soft-pressure.md) and [the true largest-factor chain](fixed-depth-twin-window.md). Write L=log B. For any fixed j≥2, λ>0 and δ=(1−5^(−λ))/4 there exists c>0 such that absence of twin endpoints between B^c and 2B implies
+```
+Σ_{B/2<n≤B, n≡5 (6)} w_j(n) w_j(n+2) ≪_{j,λ} B/L^(j+δ).
+```
+This is a finite-λ statement on the original, unmasked physical pair, not just on hard-gate members. In particular j=3,λ=1 gives exponent 16/5 in this twin-free window. Without the assumption the existing absolute false bound is O(B/L³). No lower bound at either threshold is claimed.
+
+Choose a composite side m=a₀q₀, keep the other side m+s (s=±2) with w_j unchanged, and split D(q_i)=a_(i+1)q_(i+1) up to q_k, k=j−2, as in the hard proof. All q_i are actual largest primes. At successive stages w_h(q)=w_(h−1)(q)w_(h−1)(D(q)). Dropping factors bounded by 1 leaves the product of the cofactor weights w_(j−i)(a_i)≤w₂(a_i), the partner weight w_j(m+s) and the final w₁(D(q_k)). The twin-free window ensures a_i≥5 on each retained chain and distinct linear forms with the same determinant bounds as in that proof.
+
+At a first small-maximum failure keep the weight of its unexpanded composite input, which is ≤w₂(input), not 1. The weighted Rankin argument for w₂ has a finite reciprocal sum with any fixed log moment smaller than δ. Its proof is the same finite Euler tilt as in the soft note, using the tail O((log Y)^(−δ)) on prime reciprocals. It discards O_j(B/L^K) for any fixed required K after taking the branch scale exponent sufficiently small. Preceding cofactor reciprocals are summed with weights w₂(a_i).
+
+On a surviving chain fix all cofactors and signs. The last prime t=q_k parametrizes k+1 distinct prime linear forms; the two further, rationally distinct forms are m+s and D(t). To upper-bound their multiplicative weights, test divisibility by small primes with two independent *auxiliary* Bernoulli masks, having inclusion probabilities 1−w_j(ell) and 1−w₁(ell) respectively. One check per ell per form only increases the weights when a prime power occurs. The uniform upper sieve is valid for every mask before averaging, as in the soft note. Outside the prime divisors of the fixed nonzero form determinant, the first of these two extras supplies one more logarithm up to a bounded Euler factor, since Σ w_j(ell)/ell is finite. The second supplies exponent at least δ, by the two fixed classes 7,23 modulo 30. Together with k+1 actual prime roots this gives exponent k+2+δ=j+δ. Singular corrections are at most a fixed power of 1+log log(9∏a_i), summable against ∏w₂(a_i)/a_i by the positive reciprocal log moment. No uniformity in j, λ or the window exponent is asserted.

@@ -1,0 +1,72 @@
+[
+  {
+    "n": 1,
+    "input_core": 1,
+    "F_fixed": true,
+    "double_iterate": 1,
+    "is_square": true
+  },
+  {
+    "n": 5,
+    "input_core": 5,
+    "F_fixed": false,
+    "double_iterate": 1225,
+    "is_square": true
+  },
+  {
+    "n": 35,
+    "input_core": 35,
+    "F_fixed": true,
+    "double_iterate": 1500625,
+    "is_square": true
+  },
+  {
+    "n": 143,
+    "input_core": 143,
+    "F_fixed": true,
+    "double_iterate": 418161601,
+    "is_square": true
+  },
+  {
+    "n": 167,
+    "input_core": 167,
+    "F_fixed": false,
+    "double_iterate": 577132127,
+    "is_square": false
+  },
+  {
+    "n": 169,
+    "input_core": 1,
+    "F_fixed": false,
+    "double_iterate": 418161601,
+    "is_square": true
+  },
+  {
+    "n": 221,
+    "input_core": 221,
+    "F_fixed": false,
+    "double_iterate": 2133423721,
+    "is_square": true
+  },
+  {
+    "n": 223,
+    "input_core": 223,
+    "F_fixed": false,
+    "double_iterate": 2276332487,
+    "is_square": false
+  },
+  {
+    "n": 6875,
+    "input_core": 11,
+    "F_fixed": false,
+    "double_iterate": 46048599862890625,
+    "is_square": true
+  },
+  {
+    "n": 6877,
+    "input_core": 13,
+    "F_fixed": false,
+    "double_iterate": 10145651531640625,
+    "is_square": true
+  }
+]
