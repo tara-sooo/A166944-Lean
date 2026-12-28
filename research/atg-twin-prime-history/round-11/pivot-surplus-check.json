@@ -1,0 +1,56 @@
+{
+  "fixture": "R09 six roots, already certified",
+  "B": 68719476736,
+  "Q": 6,
+  "cap": 29143,
+  "distance_threshold": 64,
+  "blocks": [
+    {
+      "pivot": 39558124673,
+      "k": 5,
+      "groups": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "pivot": 42084519173,
+      "k": 4,
+      "groups": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "pivot": 42180762773,
+      "k": 3,
+      "groups": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "pivot": 42973214573,
+      "k": 2,
+      "groups": [
+        1,
+        1
+      ]
+    },
+    {
+      "pivot": 45717715073,
+      "k": 1,
+      "groups": [
+        1
+      ]
+    }
+  ],
+  "m3_geometric_surplus_positive": true,
+  "m4_local_prime": 2,
+  "m4_lambda": 30,
+  "m4_local_surplus_strict_lower": "583/6400"
+}

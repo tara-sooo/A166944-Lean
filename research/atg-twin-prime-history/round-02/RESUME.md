@@ -2,7 +2,12 @@
 
 Target: prove arbitrarily high x for which x−1 and x+1 are prime, in the arithmetic history model. This round does **not** prove it. See [scale and stopping conventions](../../twin-prime-sparse-gate-transfer/setup.md) and the [round index](README.md). On a good cut, X is comparable to w², L=log X, H=log log X, and at most O(w/L³) physical boundary stops are paid. The base branch's abstract Lean certificate is not the required all-scales inequality.
 
-### Current checkpoint · Shared starting primes and sharply separated denominators
+### Current checkpoint · The exact observable on one real starting prime
+
+* [Round 11 and reproduction](../round-11/README.md): the gcd of the true neighbour and its history envelope is the exact upper-supported part. The [capped mean](../round-11/one-root-content.md) has degree R in log B under R finite colours, at least degree 102 on current certificates, and exceeds every fixed log power if and only if the palette is infinite. The mean of its logarithm equals the true upper-twin logarithmically weighted reciprocal sum in the limit; divergence has **not** been shown.
+* [Actual false pivot pairs](../round-11/ONE_RESIDUAL_TRACE_PIVOT_MASS.md) meet all other conditions at any interior separation and miss just the final residual trace by a tiny, nonzero signed amount at almost full physical counting exponent. The [joint branch comparison](../round-11/real-pivot-geometric-surplus.md) genuinely reads pairs from the same root, and a positive finite weighted example replays; there is no population-scale strict excess.
+
+### Previous checkpoint · Shared starting primes and sharply separated denominators
 
 * [Round 10 and reproduction](../round-10/README.md) continues at the fixed Round 09 head e4f788e. With 102 already verified colours, the [same 98 labels](../round-10/repeated-separated-shapes.md) can be realized jointly at many different true prime starts in one cluster, with all 99 reduced denominators (including 1) at a fixed separation. [Any two](../round-10/COMMON_STAR_DRC.md) from a selected growing family can share a growing set of actual starts.
 * [The fixed-width packing criterion](../round-10/anchored-denominator-packing.md) distinguishes an arbitrarily sparse infinite supply from every finite palette, without varying the separation. [The sharp pivot count](../round-10/pivot-mass-spectrum.md) quantifies how much a *single* shape can already achieve, and gives the conditional matching exponent for the union of shapes. An unconditional power excess over the finite-colour pivot ceiling would imply a positive twin-prime counting exponent; this excess is **open**.
