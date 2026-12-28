@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.AnchorTagCayleyKernel.dvd_eq_zero_of_natAbs_lt' depends on axioms: [propext, Quot.sound]
+'ATG.AnchorTagCayleyKernel.homogeneous_cross_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.raw_neighbor_anchor_common_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.raw_neighbor_private_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.whole_tag_anchors_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.homogeneous_literal_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.literal_and_homogeneous_common_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATG.AnchorTagCayleyKernel.literal_and_homogeneous_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.raw_tag_dvd_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.cross_dvd_tag_of_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.fixed_shift_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.AnchorTagCayleyKernel.shifted_target_unique_mod_of_bezout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
