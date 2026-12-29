@@ -1,0 +1,12 @@
+# Round 98 — actual reverse extraction and the exact relaxed/true terminal separation
+
+Two independently paper-audited results on the same actual prime and moving precursor framework. The original and new moving carriers remain separately preserved.
+
+1. Reverse extraction on the actual common residue class C (u=2 mod 3) of the moving marked carrier A_ell gives positive true upper-neighbor prime N2=2u+3 with lower neighbor N1=2u+1 y-rough. The proof uses the literal +3 determinant and the 3k shift, the actual unit congruence and fixed phase costs, the existing moving Type-II estimate, and corrected initial, unbalanced and balanced local boxes. The same positive lower holds relative to the fixed permitted superlog product pins in the rough neighbor. The even squarefree predecessor constraint is on 2u=N2−3, not N2−1. Consequently on this SAME carrier the reverse model's genuine N2-prime atom has natural mass comparable to X_C/L^2. The remaining true/model cold comparison has an explicit sufficient one-sided sign at scale c X_C/L^2; the spurious composite contamination is o(X_C/L^2) after division by c for c=H^-2. The high complementary prime gate remains unproved.
+2. The relaxed terminal set including actual balanced Chen semiprime neighbors has a genuine positive harmonic supply from Lewulis's external version of Chen's theorem. The relaxed boundary pressure therefore behaves differently from the true terminal pressure. The exact strong-Markov continuation term from the extra relaxed endpoints to true terminals is asymptotic, as positive z decreases to zero, to a finite nonzero endpoint measure times z^2. Thus the relaxed positive supply does not establish a positive true zero-temperature limit. No assumption that there are finitely many actual twin primes is made in that continuation identity.
+
+The above proofs use published Dirichlet GRH, the original #011 arithmetic framework, and the previously documented external Hughes/Lewulis inputs as applicable. They were independently checked at paper level. No further Lean proof, new twin endpoint, proof of classical Collatz, or general implication between the two conjectures is asserted.
+
+SHA256:
+- reverse-moving-prime-extraction-and-cold-atom-comparison.md: ed93033299fb3f1fe51ce1e0afae740c0114d6d165a92724ed8dd20c8bd9e84c
+- relaxed-chen-stopping-and-true-pressure-separation.md: 26116da0126f817fa443044b84981b76d2462ad8c494665bd3a4e4dda9f7267c
