@@ -1,0 +1,18 @@
+# Round 100 — exact same-carrier normalization, polynomial-pin disintegration, and actual conditional covariance
+
+Five independent paper-audited manuscripts. These strengthen the unfinished positive and signed components without changing any prior physical carrier.
+
+- The forward and reverse genuine prime/rough counts now have the same explicitly determined main coefficient in the submaximal moving cutoff regime log y=o(ell H²). This uses two-sided initial and unbalanced sieve estimates and an independent balanced error; each auxiliary accuracy parameter is fixed before the height limit. The true three-prime-factor switched candidate count before imposing opposite primality also has its exact Buchstab integral coefficient, by the actual middle-prime separation. Thus the precise normalization needed in the weighted Chen comparison is available for that **candidate model**, not its opposite true-prime gate.
+- A genuine polynomial rough upper follows from the actual free-Q0 three-root upper sieve for small fixed polynomial cutoffs and pins. A single one-sided lower-sieve deficit on the same actual prime cohort, and explicit weighted Chen combined deficits and sharp switched upper, would suffice for positive bounded-factor or two-factor neighbors, respectively. Their signed polynomial-level hypotheses remain unproved; numerical constants and conditional margin are specified.
+- Single polynomial q raw opposite pins have an exact q² residue/common-label disintegration. This obtains the natural reciprocal modulus scale and handles actual Wrough overlaps and genuine free-product congruences at the stated strict margins. The signed one-complete-side comparison depends on the separately specified true free-product character input. This is not the full opposite ordinary endpoint or full polynomial-mask Type-II estimate.
+- The actual physical reciprocal isometry exposes the sqrt(p)-weighted unshared covectors; tiny ideal degree-J projections alone do not control them. The genuine cofactor map and exact conditional mean/covariance split remove the source conditional mean at every real path at full length, even for an arbitrary opposite profile, leaving the common-cofactor covariance as the actual residual.
+- The complete opposite ordinary profile has a concrete residual norm even after pooling all W-smooth modes: the original designated high ordinary slot gives a fixed loss, and a legal alternative allocation reserving one existing slot per suitable band strengthens it to a vanishing retained fraction. This changes neither the underlying carrier nor its true slots, and gives no signed lower.
+
+Analytic inputs include external published GRH, the original #011 framework, and the stated prior sieve/transfer theorems. The weighted Chen lower requires additional new genuine signed estimates; it is explicitly not claimed. New twin-prime supply and classical Collatz remain unproved. All five proofs were independently checked on paper; no new Lean theorem is asserted.
+
+SHA256:
+- polynomial-rough-upper-and-weighted-chen-transfer-on-exact-stubs.md: ba1bc4c17f01ff99a0e0b403e1e406cae2e0c0685e7d418f6d4aee3348e29433
+- precise-forward-reverse-mass-and-true-triple-carrier-density.md: 1eb3aac7cf85697786281d143b10d25120d24177aab9ce518f294529990ac594
+- polynomial-pin-root-label-disintegration-and-Wrough-overlap.md: 53678cd5903c5dcc1a49d8e11e08515e5290df9468ba2db043a77fbf6eee4045
+- physical-reciprocal-intertwiner-and-pathwise-covariance.md: b3f5c415c844efb86b62690610428d3a8bd00a6cf8092119a8d80c7ba26531db
+- reserved-ordinary-slots-and-wsmooth-pooled-norm-residual.md: 43512784309a54626d633ba9202a5cb0eaff291a73c0e5fa08c5a8eb4c66ebd3
