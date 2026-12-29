@@ -1,0 +1,4 @@
+'ATG.ResidueTreeGuard.child_residue_replacement' depends on axioms: [propext, Quot.sound]
+'ATG.ResidueTreeGuard.guard_residue' depends on axioms: [propext, Quot.sound]
+'ATG.ResidueTreeGuard.forbidden_pair_mod_five' does not depend on any axioms
+'ATG.ResidueTreeGuard.guard_multiset_step' depends on axioms: [propext, Quot.sound]

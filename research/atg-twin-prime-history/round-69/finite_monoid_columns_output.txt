@@ -1,0 +1,31 @@
+finite direct sum checks M35: convolution max error 1.1250259982868252e-14 power pushforward max error 0.0
+M 5 primes [5] Z 1.0100409850065653 L_A total 3.003228999258996
+comb unit columns min/max/mean (numerical) (1.6941177346515022, 1.7939077956843146, 1.7392929612413512)
+comb_B reachable_seed last rates 1.76043377,1.76043377,1.76043377,1.76043377,1.76043377
+lower_distinguishable_1_over_kfact iterations 3 total sequence 0.908151,3.97956,129.007 last 129.00700224221927 sec 0.0
+upper_internal_repeat_bound iterations 3 total sequence 0.908151,4.29884,226.152 last 226.15207212610198 sec 0.0
+M 35 primes [5, 7] Z 1.0100409850065653 L_A total 3.003228999260381
+comb unit columns min/max/mean (numerical) (1.3009691071774923, 1.6492161097580345, 1.5213637251321244)
+comb_B reachable_seed last rates 1.55223541,1.55223541,1.55223541,1.55223541,1.55223541
+lower_distinguishable_1_over_kfact iterations 3 total sequence 0.828611,3.15396,47.3006 last 47.30057082069245 sec 0.0
+upper_internal_repeat_bound iterations 3 total sequence 0.828611,3.38146,72.487 last 72.48701454692959 sec 0.0
+M 385 primes [5, 7, 11] Z 1.0100409850065653 L_A total 3.0032289992604433
+comb unit columns min/max/mean (numerical) (1.0317228361884572, 1.5854721342550746, 1.386981855960043)
+comb_B reachable_seed last rates 1.41792943,1.41792943,1.41792943,1.41792943,1.41792943
+lower_distinguishable_1_over_kfact iterations 3 total sequence 0.774856,2.68374,26.0774 last 26.077448813298183 sec 0.0
+upper_internal_repeat_bound iterations 3 total sequence 0.774856,2.86927,37.4829 last 37.482850115027304 sec 0.0
+M 5005 primes [5, 7, 11, 13] Z 1.0100409850065653 L_A total 3.0032289992604575
+comb unit columns min/max/mean (numerical) (0.8538693996722406, 1.5404002758707536, 1.2829775494196627)
+comb_B reachable_seed last rates 1.31278815,1.31278815,1.31278815,1.31278815,1.31278815
+lower_distinguishable_1_over_kfact iterations 4 total sequence 0.738814,2.39048,17.5321,7.39658e+07 last 73965807.42526226 sec 0.0
+upper_internal_repeat_bound iterations 3 total sequence 0.738814,2.55031,24.2266 last 24.22657317557093 sec 0.01
+M 85085 primes [5, 7, 11, 13, 17] Z 1.0100409850065653 L_A total 3.0032289992604575
+comb unit columns min/max/mean (numerical) (0.7236224328361615, 1.5137079046788935, 1.207533779327886)
+comb_B reachable_seed last rates 1.23532366,1.23532366,1.23532366,1.23532366,1.23532366
+lower_distinguishable_1_over_kfact iterations 4 total sequence 0.710624,2.18307,13.1285,850658 last 850658.3186237944 sec 0.1
+upper_internal_repeat_bound iterations 4 total sequence 0.710624,2.31911,17.5173,1.744e+08 last 174400113.85671887 sec 0.11
+M 1616615 primes [5, 7, 11, 13, 17, 19] Z 1.0100409850065653 L_A total 3.0032289992604566
+comb unit columns min/max/mean (numerical) (0.6252143506802272, 1.4903053036982716, 1.1444653311359134)
+comb_B reachable_seed last rates 1.17116984,1.17116984,1.17116984,1.17116984,1.17116984
+lower_distinguishable_1_over_kfact iterations 4 total sequence 0.697257,2.05779,10.8291,80794.6 last 80794.62789132935 sec 2.22
+upper_internal_repeat_bound iterations 4 total sequence 0.697257,2.18401,14.2222,5.13408e+06 last 5134076.935952078 sec 3.9
