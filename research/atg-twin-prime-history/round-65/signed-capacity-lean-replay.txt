@@ -1,0 +1,6 @@
+'ATG.SignedCapacity.negative_member' depends on axioms: [propext]
+'ATG.SignedCapacity.affine_child_ratio' depends on axioms: [propext, Quot.sound]
+'ATG.SignedCapacity.affine_slope_growth' depends on axioms: [propext, Quot.sound]
+'ATG.SignedCapacity.negative_step' depends on axioms: [propext, Quot.sound]
+'ATG.SignedCapacity.positive_step' depends on axioms: [propext, Quot.sound]
+'ATG.SignedCapacity.positive_step_general' depends on axioms: [propext, Quot.sound]
