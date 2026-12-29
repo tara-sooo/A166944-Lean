@@ -1,0 +1,12 @@
+# Round 79 — recursive near-full real certificates and actual mixed-cross removal
+
+This round extends the R78 two-ended reachability comparison while continuing the genuine two-prime arithmetic problem.
+
+- **Lead, recursive coverage:** almost all ordered genuine leaf tuples in any supplied inverse-log-density family lift to an injective near-full actual selected tree with prescribed residues. Frontier counting uses the exact high-part child recovery, so the marker height cancels the option count and the density loss does not depend on the chosen accuracy exponent. There is also a fixed-number-of-joins, growing-arity factorial-budget extension.
+- **Lead, common singular factor:** an explicit conditional true-prime-parent versus actual ordinary marker-candidate comparison, to arbitrarily small fixed relative tolerance, on the same real high labels or general six-unit outer cofactors. Its normalized incidence law has the familiar exact local shifted-prime valuation probabilities; it is not the uniformly sampled original true prime-root law.
+- **Routing:** KL control of correlated endpoint laws and near-full joins, the nonzero unavoidable logarithmic entropy price, actual GRH repair for exceptions at a larger height, and the genuine fixed-temperature Gibbs super-log entropy obstruction.
+- **Tensor:** exact whole high skeleton in a genuine history, simultaneous residue and direct-terminal-valuation repertoire on the same base labels, conditional Gaussian flows, and finite exact terminal-vector table fibres with many different placements/states. No inference of new terminal colours.
+- **Sieve:** exact real square-weighted outside/inside-support pin moments and genuine false-row removal in conditional columns. For the investigated uniform bands and finite-moment removal, the extra level cost defeats the original square optimization.
+- **Arithmetic:** actual shifted live × prime-proxy cross removal in the strict unbalanced raw sector with genuine slot weights, exact product CRT modulus, positive gap and opposite selected off-palette divisor-polynomial aggregation. This is a physical mixed term rather than merely a long-cell linear estimate; actual live × live, balanced and nonraw residuals are not established.
+
+All six manuscripts were independently reviewed as paper mathematics; the named external inputs are not independently rebuilt. No new Lean kernel or twin-prime infinitude is claimed here.
