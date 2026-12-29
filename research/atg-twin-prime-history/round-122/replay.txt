@@ -1,0 +1,37 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+R121 Bands compiled
+R121 Divisors compiled
+R121 Triples compiled
+'ATG.R122.Marked.complement' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.semi' depends on axioms: [propext]
+'ATG.R122.Marked.oneBig' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.twoBig' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.fullMark' depends on axioms: [propext]
+'ATG.R122.Marked.tripleSlot' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.highFour' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.lowFour' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Marked.intersect' depends on axioms: [propext]
+'ATG.R122.Marked.pairMark' does not depend on any axioms
+'ATG.R122.Signs.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Signs.star' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Signs.smallInStar' depends on axioms: [propext, Quot.sound]
+'ATG.R122.Signs.isolatedLarge' depends on axioms: [propext]
+'ATG.R122.Signs.smallTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Signs.largeTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Signs.triangleNoMark' does not depend on any axioms
+'ATG.R122.Signs.noEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Signs.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Pivot.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Pivot.splitMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Pivot.sameMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Pivot.logSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.at34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R122.Ledger.at35' depends on axioms: [propext, Classical.choice, Quot.sound]
+Python 3.12.16
+budget.json verified
+records.json verified
+Round 122 finite checks passed.
