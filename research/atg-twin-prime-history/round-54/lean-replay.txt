@@ -1,0 +1,42 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.Envelope.history_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.genuine_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.envelope_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.same_fibre_max' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.prime_at_max_is_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.two_prime_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TrialSix.sound' depends on axioms: [propext, Quot.sound]
+'ATG.TrialSix.no_small' depends on axioms: [propext, Quot.sound]
+'ATG.TrialSix.prime' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.certified' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.composite' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.children' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.found' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.absent' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeGraph.covered' does not depend on any axioms
+'ATG.PrimeGraph.checked' depends on axioms: [propext]
+'ATG.PrimeGraph.graph' depends on axioms: [propext, Quot.sound]
+'ATG.Residual.original' does not depend on any axioms
+'ATG.Residual.decorate' does not depend on any axioms
+'ATG.Residual.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Residual.seven' depends on axioms: [propext, Quot.sound]
+'ATG.Residual.forced' depends on axioms: [propext, Quot.sound]
+'ATG.Residual.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Residual.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Balance.rowFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Balance.colFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Balance.marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Balance.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Balance.supportedHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Amplification.many' depends on axioms: [propext, Quot.sound]
+'ATG.Amplification.power' depends on axioms: [propext, Quot.sound]
+'ATG.Amplification.simultaneous' depends on axioms: [propext, Quot.sound]
+'ATG.DeepExample.rowA' depends on axioms: [propext, Quot.sound]
+'ATG.DeepExample.rowB' depends on axioms: [propext, Quot.sound]
+'ATG.DeepExample.rowC' depends on axioms: [propext, Quot.sound]
+'ATG.DeepExample.paths' does not depend on any axioms
+'ATG.DeepExample.noDirect' depends on axioms: [propext]
+'ATG.DeepExample.reciprocal' does not depend on any axioms
+'ATG.DeepExample.overlap' does not depend on any axioms
+Python 3.12.16
+Round 54 finite checks passed.
