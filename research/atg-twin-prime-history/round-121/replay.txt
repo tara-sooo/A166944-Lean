@@ -1,0 +1,33 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.R121.Bands.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Bands.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Bands.total' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Bands.pascalPrefix' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Bands.shortBound' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Bands.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Bands.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Bands.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Divisors.difference' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Divisors.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Divisors.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Divisors.antichain' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Divisors.singleRank' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Divisors.coarse' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Divisors.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Divisors.exchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Phase.multiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Phase.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Phase.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Phase.normProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Phase.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R121.Triples.below' depends on axioms: [propext]
+'ATG.R121.Triples.above' depends on axioms: [propext]
+'ATG.R121.Triples.twoLarge' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Triples.oneLeft' depends on axioms: [propext]
+'ATG.R121.Triples.nonneg' depends on axioms: [propext, Quot.sound]
+'ATG.R121.Triples.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Python 3.12.16
+certify.json verified
+fourier.json verified
+records.json verified
+Round 121 finite checks passed.
