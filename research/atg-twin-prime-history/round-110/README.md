@@ -1,0 +1,12 @@
+# Round 110: an actual least neighbor prime and only two or three factors at the original cutoff
+
+Unconditionally, take genuine primes q with x^.12500<q<=x^.12501. Except for primes of total reciprocal weight smaller than any fixed inverse power of log x, each q has at least c x/[(q-1)(log x)^2] distinct genuine prime parents p in the half-slab such that p+2 is squarefree, q is its smallest prime, and the rest has **one or two prime factors**, all at least x^.12502. This gives a positive population of size at least a fixed multiple of x/(log x)^2 with exactly two or three factors in p+2. It neither proves a separate positive supply with exactly two nor implies twin-prime infinitude.
+
+The proof uses the classical fixed-residue Bombieri--Friedlander--Iwaniec theorem for the actual direct sieve and ordinary half-level distribution for actual sorted triples on the switched side. A lower cutoff in the Chen subtraction requires pricing **both** sorts of remaining triples. In the common normalization the leading direct coefficient exceeds 0.78221, and the full switched upper coefficient is below 0.77115. A strictly positive limiting margin remains. The exact rational program `python3 verify-hard-cutoff-margin.py` was run independently by the lead and auditor. This checks the numerical margin; the analytic argument was independently reviewed on paper, not proved in Lean. No GRH is assumed here and the moving exact predecessor profile is not claimed.
+
+The two companion papers answer two potential misreadings. The old Chen 1/2-factor population can remain positive even after excluding the whole narrow band that supports the new 2/3-factor population, so their common two-factor alternative need not be positive by intersection. Also dividing out an actual factor does not transfer the true prime gate to the same-sign shift: on a positive subfamily the supposed same-sign candidate is identically divisible by three. Correctly choosing the eligible sign does transfer a stated small-prime roughness test, not primality.
+SHA256:
+- genuine-factor-removal-orientation-and-positive-local-roughness-transfer.md: 4facd10823b04220af9075673b3100c52bf621503f21cadfc3d6e8d15351b51d
+- hard-cutoff-prescribed-least-prime-with-only-two-or-three-neighbor-factors.md: a3b8eea68e9e7ffd4d41faa4b05cf15c6732b3136b901ba9a5c5214759278249
+- two-positive-chen-alternatives-disjoint-support-and-pinned-sign.md: c2c8b83031b1ed1d9bcec62c07f8d22c931b946d51960acb5498b461dba5ddbe
+- verify-hard-cutoff-margin.py: 43669013d329d7eb3c0fde458fc70cdaf45b5973817a5fb083ef2fdf26402807
