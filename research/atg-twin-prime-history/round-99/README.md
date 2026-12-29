@@ -1,0 +1,12 @@
+# Round 99 — true full Wrough character cancellation and actual full-length observable projection
+
+The following two independently paper-audited results sharpen the genuine arithmetic carrier's existing centered-row projection.
+
+- The exact full factorization expansion of a Wrough integer (with literal prime powers and the distinct-label partition Möbius formula) proves a square-root-times-subpower GRH bound for its actual nonprincipal character sum. Unlike the earlier largest-prime bound this does not lose a square root of W. The centered prime/rough row estimates support the full original path length proportional to L^0.52, under the stated strict modulus and parameter margins. The actual discrete DFT near-rational observable subspace can be controlled as a whole, with exact principal cell-centering and a positive squared omission-gap estimate that is paid once and does not multiply by the number of modes. At zero path length the indicated small polynomial major modes have a power saving; at positive full path lengths the total bound includes the subpower necessary damping approximation error. Macro-prime denominators are allowed only in the specifically controlled sparse cases.
+- The pooled actual rational Fourier projection is rigorous on each genuine fixed-list progression and height cell. It is distinct from the unrestricted span of continuous Mellin exponentials, which can be full rank on finite support. The true active-birth incidence is sparse at a fixed root and is not a smooth Mellin observable. If the pooled denominators avoid a specified genuine ordinary-prime gap palette, the full opposite ordinary endpoint's projection retains only a small fraction of its squared norm. This last result is not asserted for denominator families that include those gap primes. The exact remaining signed covariance is separated, without inferring a lower or upper from the residual norm alone.
+
+The full opposite ordinary profile, the natural-scale signed high-complement prime comparison, and a polynomial-size weighted opposite mask estimate remain unresolved. Published Dirichlet GRH and the original #011 physical graph and arithmetic inputs are explicitly retained; this is paper-level verification, not a Lean proof. No new twin endpoint or proof of either conjecture.
+
+SHA256:
+- full-Wrough-character-and-long-observable-dft-projection.md: c836d97aa9ab26874fdfe2936cf0685505f53185e8440d47a7db16d9d646503b
+- pooled-actual-fourier-projection-and-ordinary-support-residual.md: bebbee66c892280bc50384f32d8a71e5228d949ffa9f1439ff35cdc1af494c35
