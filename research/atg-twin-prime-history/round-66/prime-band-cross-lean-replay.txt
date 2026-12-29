@@ -1,0 +1,5 @@
+'ATG.PrimeBandCross.odd_proper_factor_below' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeBandCross.proper_factor_below' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeBandCross.override_prod_below' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeBandCross.extracted_common_factor' depends on axioms: [propext, Quot.sound]
+'ATG.PrimeBandCross.adjacent_cross' depends on axioms: [propext, Quot.sound]
