@@ -1,0 +1,55 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+R121 and R122 dependencies compiled
+'ATG.R123.Four.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.wideNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.wideOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.wideCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.oneEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.twoEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.trianglePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.twoSmallMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.triangleHasEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Four.trianglePayment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.wideAtMostOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.fiveSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.fiveSemi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.fivePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.sixPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.ShortTriple.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.value' depends on axioms: [propext, Quot.sound]
+'ATG.R123.Pairs.one' depends on axioms: [propext, Quot.sound]
+'ATG.R123.Pairs.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.fiveLower' depends on axioms: [propext, Quot.sound]
+'ATG.R123.Pairs.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.wideSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.smallFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.twoSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Pairs.oneRatio' depends on axioms: [propext, Quot.sound]
+'ATG.R123.Pairs.multiplicity' depends on axioms: [propext, Quot.sound]
+'ATG.R123.Witness.products' does not depend on any axioms
+'ATG.R123.Witness.cutoffs' does not depend on any axioms
+'ATG.R123.Witness.before' does not depend on any axioms
+'ATG.R123.Witness.after' does not depend on any axioms
+'ATG.R123.Credit.fourPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.fourPayment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.twoLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.oneLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.neitherLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.threeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Credit.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.compareCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.at37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.at38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.at39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R123.Balance.noDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Python 3.12.16
+pair_budget.json verified
+credit.json verified
+pair_records.json verified
+Round 123 finite checks passed.
