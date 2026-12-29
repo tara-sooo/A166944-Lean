@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ATG.Envelope.history_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.genuine_leaves' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.envelope_bound' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.same_fibre_max' depends on axioms: [propext, Quot.sound]
+'ATG.Envelope.prime_at_max_is_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Envelope.two_prime_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Visits.erase' does not depend on any axioms
+'ATG.Visits.lift' does not depend on any axioms
+'ATG.Visits.cutoff' depends on axioms: [propext, Quot.sound]
+'ATG.Visits.below' depends on axioms: [propext, Quot.sound]
+'ATG.Visits.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Visits.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Window.exactCalls' depends on axioms: [propext, Quot.sound]
+'ATG.Window.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Window.inUnits' depends on axioms: [propext, Quot.sound]
+'ATG.Window.inPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Window.inPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Window.small' does not depend on any axioms
+'ATG.Window.negative' does not depend on any axioms
+'ATG.Covariance.splitForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.zeroRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.localSurplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Covariance.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Python 3.12.16
+Round 55 finite checks passed.
