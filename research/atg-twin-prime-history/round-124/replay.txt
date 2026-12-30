@@ -1,0 +1,50 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+R121 and R122 dependencies compiled
+'ATG.R124.Product.bound' depends on axioms: [propext, Quot.sound]
+'ATG.R124.Product.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Product.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Product.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Product.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Product.room' does not depend on any axioms
+'ATG.R124.Pin.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.disjointGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.oneSparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.oneFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.twoSparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.twoPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.twoFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.lateMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Pin.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.twoTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.upperTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.wideOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.fourTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.offPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Transfer.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.commonTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Margin.atForty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.R124.Rows.products' does not depend on any axioms
+'ATG.R124.Rows.cutoffs' does not depend on any axioms
+'ATG.R124.Rows.fiveSlots' does not depend on any axioms
+'ATG.R124.Rows.sixSlots' does not depend on any axioms
+Python 3.12.16
+geometry.json verified
+product_cost.json verified
+pin_budget.json verified
+actual.json verified
+grid.json verified
+Round 124 finite checks passed.

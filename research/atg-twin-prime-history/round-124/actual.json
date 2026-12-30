@@ -1,0 +1,395 @@
+{
+  "examples": [
+    {
+      "amark": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "f": 2,
+      "g": 2,
+      "kind": "A",
+      "m": 3446283695,
+      "new": -1,
+      "old": 1,
+      "pair_A_twice": 10,
+      "pair_P": 1,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": -1,
+      "ps": [
+        5,
+        47,
+        103,
+        173,
+        823
+      ],
+      "raw": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 3446283697,
+      "ys": [
+        71,
+        48539207
+      ]
+    },
+    {
+      "amark": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "f": 2,
+      "g": 2,
+      "kind": "P",
+      "m": 3472750805,
+      "new": -1,
+      "old": 1,
+      "pair_A_twice": 10,
+      "pair_P": 1,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": -1,
+      "ps": [
+        5,
+        47,
+        107,
+        167,
+        827
+      ],
+      "raw": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 3472750807,
+      "ys": [
+        3472750807
+      ]
+    },
+    {
+      "amark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f": 3,
+      "g": 0,
+      "kind": "A",
+      "m": 3455976035,
+      "new": 1,
+      "old": 0,
+      "pair_A_twice": -16,
+      "pair_P": -2,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": 1,
+      "ps": [
+        5,
+        47,
+        53,
+        59,
+        4703
+      ],
+      "raw": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 3455976037,
+      "ys": [
+        1951,
+        1771387
+      ]
+    },
+    {
+      "amark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f": 3,
+      "g": 0,
+      "kind": "P",
+      "m": 3491248595,
+      "new": 1,
+      "old": 0,
+      "pair_A_twice": -16,
+      "pair_P": -2,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": 1,
+      "ps": [
+        5,
+        47,
+        53,
+        59,
+        4751
+      ],
+      "raw": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 3491248597,
+      "ys": [
+        3491248597
+      ]
+    },
+    {
+      "amark": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f": 10,
+      "g": 0,
+      "kind": "A",
+      "m": 3541218055,
+      "new": 1,
+      "old": -1,
+      "pair_A_twice": -120,
+      "pair_P": -15,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": 1,
+      "ps": [
+        5,
+        47,
+        53,
+        59,
+        61,
+        79
+      ],
+      "raw": [
+        -6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 3541218053,
+      "ys": [
+        157,
+        22555529
+      ]
+    },
+    {
+      "amark": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "f": 10,
+      "g": 0,
+      "kind": "P",
+      "m": 4086473045,
+      "new": 1,
+      "old": 1,
+      "pair_A_twice": -120,
+      "pair_P": -15,
+      "pin": true,
+      "pmark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post": 1,
+      "ps": [
+        5,
+        47,
+        53,
+        59,
+        67,
+        83
+      ],
+      "raw": [
+        -6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top": true,
+      "transfer_A": 0,
+      "transfer_P_twice": 0,
+      "wide": false,
+      "y": 4086473047,
+      "ys": [
+        4086473047
+      ]
+    }
+  ],
+  "power": 32,
+  "segments": [
+    {
+      "counts": {
+        "below_099": 41,
+        "f_0": 2,
+        "f_1": 8,
+        "f_2": 21,
+        "f_3": 10,
+        "new_six": 13,
+        "outside_5": 1619,
+        "outside_6": 164,
+        "pinned_5_A": 30,
+        "pinned_5_P": 11,
+        "turned": 768,
+        "turned_offset": 758,
+        "turned_pin": 10
+      },
+      "n_max": 33685503,
+      "n_min": 33554432,
+      "power": 26,
+      "sample": {
+        "m": 33556215,
+        "new": -1,
+        "old": 1,
+        "pair_A_twice": 25,
+        "pair_P": 4,
+        "pin": false,
+        "post": 1,
+        "ps": [
+          3,
+          5,
+          7,
+          11,
+          17,
+          1709
+        ],
+        "transfer_A": -180,
+        "transfer_P_twice": -72,
+        "y": 33556213,
+        "ys": [
+          67,
+          500839
+        ]
+      }
+    },
+    {
+      "counts": {
+        "cap_checked": 45,
+        "f_0": 7,
+        "f_1": 19,
+        "f_2": 12,
+        "f_3": 7,
+        "new_six": 158,
+        "outside_5": 3066,
+        "outside_6": 865,
+        "pinned_5_A": 33,
+        "pinned_5_P": 12,
+        "turned": 1044,
+        "turned_offset": 1037,
+        "turned_pin": 7,
+        "turned_pin_top": 7
+      },
+      "n_max": 17592186044414,
+      "n_min": 17592185913343,
+      "power": 44,
+      "sample": {
+        "m": 17592185914401,
+        "new": -1,
+        "old": 1,
+        "pair_A_twice": 65,
+        "pair_P": 10,
+        "pin": false,
+        "post": 1,
+        "ps": [
+          3,
+          7,
+          17,
+          37,
+          227,
+          5867107
+        ],
+        "transfer_A": -300,
+        "transfer_P_twice": -120,
+        "y": 17592185914399,
+        "ys": [
+          188609,
+          93273311
+        ]
+      }
+    }
+  ]
+}
