@@ -1,0 +1,61 @@
+# Critical root cancellation without a midpoint zero
+
+Let \(x/2\le n\le x-2\) be odd, \(N=n(n+2)\), \(M=\Pi_2x/(\log x)^2\), and \(V_b(n)\) the [R143 combined half](../round-143/combined-product-critical-half.md). For **every fixed polynomial** \(b\), including \(b(1/2)\ne0\),
+\[
+             \sum_n V_b(n)={b''(0)\over4}M+o_b(M).                  \tag{1}
+\]
+This time no vanishing of \(b\), or of any derivative, at the cutoff is assumed. In particular the linear row has arbitrarily many log savings from its zero principal derivatives; the symmetric quadratic row has its full natural main. The new input is signed cancellation of CRT root discrepancies in the last product-divisor annulus. An absolute count in that annulus would not suffice here. Everything in (1) is an ordinary arithmetic average on the actual fixed difference; it is not equidistribution of two independently constrained true primes.
+
+## 1. The dyadic root estimate
+
+We give the details, including the edge with one very small endpoint slot. Write \(L=\log x\), fix a desired log saving \(P\), and truncate the squarefree masks at \(a,b_0\le L^C\) and the packed modulus at \(D=x/L^B\), with first \(C=C(P)\) and then \(B\) sufficiently large. The small-modulus proof and the large-square tail are those of R143 with the requested log precision. If \(D<de\le x\) pack the odd coprime squarefree half-divisor slots \(d\mid n, e\mid n+2\) with coefficients \(\mu(d)\mu(e)\). For fixed mask indices and values of \((d,a^2),(e,b_0^2)\) put
+\[
+           A=[d,a^2]=c_1d,\qquad B_1=[e,b_0^2]=c_2e.
+\]
+Here \(c_1,c_2\) are positive integers of polylog size. Keep \((A,B_1)=1\); incompatible terms are zero both in the count and the principal sum. Within these restrictions the two signed coefficients, also as functions of \(A,B_1\), remain separate. For one root write \(n=A(2j+1)\). Its condition at \(B_1\) is \(j\equiv-\overline2-\overline A\bmod B_1\); consequently the discrepancy in an interval with endpoints \(X_1,X_2\) is the difference of the two sawtooth values at
+\[
+                 {X_i\over 2AB_1}+\tfrac12+{\overline A\over B_1}.
+                                                                    \tag{2}
+\]
+This formula uses odd moduli, actual shift \(+2\), and endpoint convention \(n\le X_i\). At \(B_1=1\) the inverse fraction is taken to be zero. For the lower endpoint \(n\ge de\), use \(X=de-1/2\); the constant change in principal length from continuous \(de\) is negligible in the final sum. When that endpoint is larger than the bottom of the slab its \(de/(AB_1)=1/(c_1c_2)\) is constant. All other endpoints are a common real \(X\asymp x\).
+
+**Bulk slots.** On dyadic boxes set \(U=\max(\mathrm{size}(A),\mathrm{size}(B_1))\), \(V=\min(\mathrm{size}(A),\mathrm{size}(B_1))\); then \(x/L^{O(1)}\ll UV\ll xL^{O(1)}\). For \(V>L^J\) approximate the signed sawtooth by the [Vaaler, Theorem 18](https://doi.org/10.1090/S0273-0979-1985-15349-2) trigonometric polynomial of degree \(H_0=L^{J_0}\). The absolute pointwise error is bounded by a constant times the Fejér kernel divided by \(H_0\), including jumps with the indicated one-sided convention. Its constant term gives \(O(UV/H_0)\) per box; all nonzero harmonics in either the signed polynomial or the unsigned majorant have coefficients \(O(1/|h|+1/H_0)\). In the latter use the **absolute separate** arithmetic coefficients, not cancellation of \(\mu\). Smooth endpoint factors or the product gate on which the approximation is used can first be separated, or majorized by the entire dyadic box in this error term. The positive Fejér kernel retains its own phase (2).
+
+For \(1\le |h|\le H_0\), the reduced bilinear fraction after removing the separate smooth endpoint factor is \(e(h\overline m/l)\) with coprime variables of sizes \(U,V\). Exchange the roles if needed, using \(\overline A/B_1+\overline {B_1}/A\equiv1/(AB_1)\bmod1\). Any new phase \(e(O(h(X+1)/(AB_1)))\) costs only \(L^{O(1)}\) by two-variable partial summation on these boxes, since \(x/(AB_1)\ll L^B\). Coefficients of either sign (or nonnegative coefficients in the majorant), restricted to intervals independently in the two variables, are allowed in the following bounds.
+
+* If \(V\ge x^{.24}\), the [Duke–Friedlander–Iwaniec bilinear Kloosterman-fraction bounds, Theorems 1–3](https://www.math.ucla.edu/~wdduke/preprints/bilinear.pdf) give a fixed power saving over \(UV\) for bounded separate coefficients. For example Theorem 3 is \(\|\alpha\|_2\|\beta\|_2(|h|+UV)^{14/29}(U+V)^{1/58+\eta}\); with sufficiently small fixed \(\eta\) the normalized bound is \(O(V^{-1/58}x^{2\eta})\). Negative \(h\) follows by conjugation. No cancellation in arbitrary coefficient arrays across the two variables is claimed.
+* If \(L^J<V<x^{.24}\), use the fraction with the **short** denominator \(l\) and Cauchy on the unrestricted long variable \(m\), after removing its bounded coefficient. The diagonal of the opened square is \(O(UV)\). For \(l_1\ne l_2\), write \(g=(l_1,l_2)\), \(l_i=g b_i,\ (b_1,b_2)=1\). The fraction in \(m\) has denominator \(Q=[l_1,l_2]=g b_1 b_2\), unit restriction \((m,Q)=1\), and numerator \(h(b_2-b_1)\bar m\). Its complete sum in a period is a Ramanujan sum bounded by \(|h|g\), since \((b_2-b_1,b_1b_2)=1\). On an interval of length \(O(U)\) the bound is \(O(U|h|g/Q+Q)\) by complete periods and a trivial incomplete remainder. Summing \(\sum_{l_1,l_2\asymp V}(l_1,l_2)^2\ll V^3\), and taking the square root, gives a normalized bound
+\[
+                \ll \big((1+|h|)/V+V^2/U\big)^{1/2}.
+\]
+Here \(V^2/U\ll x^{-.27}\) after a harmless log factor. Taking \(J\) sufficiently large after \(J_0\) and the fixed losses yields the requested saving.
+
+All sharp hyperbolic conditions \(D<de\le Z\) in the bulk may be separated with the elementary truncated Perron formula at a half-integer threshold for the **integer** \(de\). For instance use real part \(1/L\) and truncation \(x^{10}\); on this range the distance of a half-integer threshold from any \(de\) is at least \(1/2\), giving power-small aggregate truncation error and \(O(L)\) Mellin coefficient norm. The twists of \(A\) and \(B_1\) are separate bounded coefficients. Hard dyad endpoints and the two possible lower-interval choices are also allowed. Choose \(J_0\) first to pay the zero-frequency error including mask multiplicity, log weights and the number of boxes; choose \(J\) after all the frequency and smooth losses. No loss of the form \(x^\eta\) is applied in the polylog-small \(V\) regime.
+
+**Tiny slots.** For \(V\le L^J\), do **not** use the unsigned Vaaler majorant. Fix the small slot. By reciprocity if necessary, the exact sawtooth in (2) is a periodic residue factor inside the argument plus a rational phase with a common numerator \(X/2+O(1)\) divided by \(AB_1\); for the moving lower endpoint the portion \(de/(2AB_1)\) is constant. On each residue class of the long slot modulo the small one, the resulting sawtooth as a function of that long variable on its dyad has total variation \(O(1+L^B)\), including its jumps. The sharp product condition is now just an interval. The long slot retains its **specified Möbius coefficient**. For example, with long \(e\) put \(v=(e,b_0^2)\mid b_0\), write \(e=v e_0,\ B_1=b_0^2e_0,\ (e_0,b_0)=1\), and \(\mu(e)=\mu(v)\mu(e_0)\). After splitting the reduced class at \(A\), all extra unit conditions on \(e_0\) concern polylog moduli; cells involving an incompatible fixed prime are zero. The symmetric case for long \(d\) is identical. The Möbius Siegel–Walfisz estimate in polylogarithmic reduced classes and ordinary partial summation bound these long sums with arbitrarily many log savings. The large variable has length scale \(x/L^{O(1)}\); all small slot, lift, residue and mask multiplicities cost fixed log powers. This argument would not hold for arbitrary long-slot weights in these tiny boxes. In particular the positive Fejér error there was not paid by a signed estimate.
+
+## 2. Reassembly and exact finite supports
+
+For \(D<k=de\le x\), integrate the CRT count with weight \(w_k(t)=b(\log k/\log(t(t+2)))\) over the interval \(n\in[x/2,x-2],\,n\ge k\). Integration by parts reduces to (2) at the endpoint(s) and uniformly at intermediate \(X\), restricted by \(k\le X+O(1)\). The polynomial's powers of \(\log k=\log d+\log e\) separate, its coefficients and the integral of the absolute derivatives in the common \(X\)-variable cost only fixed logs. At a lower endpoint \(k+O(1)\), \(w_k(k+O(1))=b(1/2)+O_b(1/(kL))\); its replacement error is negligible by the absolute root/mask count even without signed cancellation. Integrals differing at \(k-1/2\) versus \(k\) cost only polylogs in the density principal. Summing §1 shows that the **whole critical annulus**, with its signed root discrepancies rather than its absolute incidences, can be replaced by its ordinary density with \(O_P(x/L^P)\) error. Together with \(k\le D\), the exact two squarefree masks and the single-cutoff double zero of \(\zeta(1+s)^{-2}\) in [R143](../round-143/combined-product-critical-half.md) now give (1). Use the Möbius hyperbola argument there uniformly at each polynomial-sized cutoff \(k\le t\) in the principal integral; only after the log moments are taken is \(\log N\) replaced by \(2L+O(1)\). For linear \(b\) there are no surviving higher log derivatives or leading term, giving the arbitrary-log assertion.
+
+In particular put \(U=V_{1-2t}\) and \(V=V_{(1-2t)^2}\). On this once-counted odd slab
+\[
+             \sum U=O_P(x/L^P),\qquad \sum V=2M+o(M).
+\]
+If \(N\) is squarefree of odd degree at least three then \(U=0\) by the antisymmetric half/full identity. If its degree is even and at least four then \(V=0\) by the symmetric identity. Both are zero on squareful \(N\). For degree two the two actual endpoints must both be prime; writing \(w=2\log n/\log N\),
+\[
+            U(n)V(n)=w^2(2-w)\,1_{\{n,n+2\ {\rm prime}\}}.       \tag{3}
+\]
+This is an exact simultaneous detector in finite arithmetic, not a lower bound on how often its factors are both nonzero. Knowing both separate means does **not** determine the mean of their product. A direct expansion of that product contains the extra common-modulus interaction of two packed divisors of size nearly \(x\), not the one-annulus bilinear sum proved above.
+
+There is a reduction solely to composite opposite values. For a prime endpoint \(p\) and the other endpoint \(q\), each proper divisor of \(q\) lies below the cutoff; the two exceptional endpoints \(p\) or \(q\) themselves are at height \(1/2+O(1/(xL))\) and cost \(o(M)\) altogether. Other divisors containing \(p\) are above it. Thus for either normalized polynomial the value on this row agrees, up to \(O(1/(xL))\), with the **full** divisor transform on \(q\) at its true combined log scale, which vanishes for degree above the polynomial degree. In particular \(U\) on a prime opposite any composite is \(o(1)\) with the indicated uniform absolute error (squareful rows zero). \(V\) there is nonzero to leading order only on an actual distinct semiprime with smaller log height \(a\), of value \(2a(1-a)+O(1/(xL))\). On a pair of genuine distinct-prime semiprimes with respective smaller heights \(a,b\), the linear half score is \(-2\min(a,b)+O(1/(xL))\) by enumerating singletons and the pairs across the two ends; the positive-part expression is Lipschitz across ties. We obtain two *different* identities:
+\[
+ \begin{aligned}
+ T&=M^{-1}\!\!\sum_{\rm AA,\ once}2\min(a,b)
+    -M^{-1}\!\!\sum_{\substack{\text{both composite}\\\Omega(N)\ {\rm even}\ge6}}U(n)+o(1),\\
+ T+\tfrac12 C(P,A_g)&+
+     M^{-1}\!\!\sum_{\substack{\text{both composite}\\\Omega(N)\ {\rm odd}\ge5}} V(n)=2+o(1),
+ \qquad A_g(a)=4a(1-a).
+ \end{aligned}                                                    \tag{4}
+\]
+In the second formula \(C(P,A_g)\) uses the earlier two orientations and counts each mixed physical pair once. The real remaining composite–composite weights in (4) need not have one sign. These identities eliminate unknown *prime* partner sectors from the first right side but do not evaluate its signed difference or establish positivity, and are not an argument from positional coincidence in an abstract model.
