@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'R125.sameBad' depends on axioms: [propext, Quot.sound]
+'R125.allLabels' depends on axioms: [propext, Quot.sound]
+'R125.oddPlus' depends on axioms: [propext, Quot.sound]
+'R125.oddMinus' depends on axioms: [propext, Quot.sound]
+'R125.evenPlus' depends on axioms: [propext, Quot.sound]
+'R125.evenMinus' depends on axioms: [propext, Quot.sound]
+'R125.bothClocks' depends on axioms: [propext, Quot.sound]
+Python 3.12.16
+00 10 537 [((243, 128), (243, 128)), ((2187, 1154), (2187, 1154))]
+10 10 535 [((243, 128), (2187, 1144)), ((243, 128), (243, 128))]
+01 11 315 [((243, 38), (243, 38)), ((243, 38), (59049, 9152))]
+11 12 345 [((2187, 188), (729, 62)), ((729, 62), (2187, 188))]
+11 12 3649 [((243, 217), (729, 650)), ((243, 217), (729, 650))]
+clock differences 0..256, k=1..6, two clocks, alternatives per clock 10794
+u in [32768,65536), deadline, first, second, both, product/N (comparison only)
+12 32768 32768 32768 32768.000
+16 32768 32768 32768 32768.000
+24 26224 26224 26224 20986.883
+32 24496 24496 24496 18312.195
+64 21683 21683 21683 14347.915
+128 12013 12013 12013 4404.058
+256 135 135 135 0.556
+512 0 0 0 0.000
